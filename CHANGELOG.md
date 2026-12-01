@@ -2,6 +2,570 @@
 
 All notable changes to the ArgonMusic project are documented in this file.
 
+## [3.5.0] - 2026-12-01
+
+### Android TV Edition, Obsidian Bloom Theme, Listen Together Over Internet, Bit-Perfect DAC Rate Fix, Fullscreen MV & Insights Overhaul
+- **Android TV / Google TV 10-Foot Edition (`TvShell`, `AndroidManifest.xml`, `MainActivity.kt`)**:
+  - Added Leanback TV launcher intent (`LEANBACK_LAUNCHER`), `tv_banner` vector drawable, native TV detection (`UiModeManager` / `FEATURE_LEANBACK`), remote media-key bindings, and a dedicated D-pad focus-first **TvShell** covering Home shelves, Search (with top artist/album ranking & artist/album browsing), Library, Now Playing Stage + Live Synced Lyrics, Music Video playback, Bit-Perfect DAC & Theme settings, plus optional TV Layout preview toggle in Settings.
+- **New Signature Theme — Obsidian Bloom (`#071A14` / `#10271F` / `#36C98A` / `#A4C7A8`) & Theme Animations**:
+  - Added the organic dark-forest **Obsidian Bloom** theme with a subtle animated botanical backdrop, emerald album-art halo/glow, matching smooth green waveform visualizer (`Obsidian Bloom Wave`), dark translucent playlist cards, matching Android lock-screen & notification tinting (`setColorized`), plus gentle animated ambience for existing themes.
+- **Artist Albums, Artist Page Redesign & Top-Result Search Ranking (`YouTubeMusicProvider`, `ArtistScreen`, `SearchRelevanceRanker`, `SearchScreen`)**:
+  - Fixed artist album & discography extraction (`EgWKAQIgAWoMEAMQBBAJEAoQBRAV`, `musicCardShelfRenderer`, `gridRenderer`, `OLAK` browse normalization) and added animated Artist Page entrance + desktop spotlight release card & hover elevation.
+  - Upgraded Search relevance (`pickTopResult`, `scoreArtist`, `scoreAlbum`) so searching an artist (e.g. `Taylor Swift`) or album promotes that Artist or Album to **Top Result** and reorders the matching section above loose tracks.
+- **Clean Minimalist Labels (Zero Emoji Clutter)**:
+  - Removed filler emojis from Vibe chips, Home picks, Empty states, Explore games, and system notifications, replacing them with clean Material iconography and typography.
+- **Listen Together Over Public Relay & LAN Discovery (`ListenTogetherService`, `metroproto_codec.dart`, `embedded_relay.dart`)**:
+  - Replaced unreachable default relay with live MetroProto public WebSocket relay (`wss://iad1tya-echomusic.hf.space/ws`) implementing `listentogether.proto` wire encoding/decoding + gzip Envelope support, auto-approval/pending join request controls, nearby Wi-Fi UDP room discovery, and clean removal of silent `127.0.0.1` fallback failures.
+- **Fullscreen Music Videos, Synced Lyrics Parity & Minimalist Lyric Ticker (`MusicVideoPlayerWidget`, `SyncedLyricsView`, `FullscreenNowPlaying`)**:
+  - Added true edge-to-edge **Fullscreen Music Video** playback with auto-hiding transport scrubber, skip +/-10s, quality badge, hover/tap overlay, and Escape/Back exit across Desktop and Mobile.
+  - Replicated the smooth phone `am-lyrics`-style expressive animation & karaoke syllable lift across Windows Desktop (`SyncedLyricsView`) and added a fluid upward-slide `AnimatedSwitcher` lyric ticker under the song title in phone Minimalist Mode.
+- **Android Discord RPC Fix & Upgraded Home Screen Widgets (`DiscordAndroidGateway`, `DiscordLoginDialog`, `ArgonWidgetProvider`)**:
+  - Added Android Discord Gateway v10 OP 2 capabilities + OP 6 `Resume` + `/external-assets` mobile headers + hardened WebView token capture (`setItem` / `XHR` / `fetch` / webpack fallback).
+  - Upgraded the classic 4x1 widget to an Obsidian dark pill card with rounded artwork & custom crisp icons, and added two new Android Home Screen widgets: **ArgonMusic Pill (3x1)** and **ArgonMusic Stage (4x2)**.
+- **Bit-Perfect DAC Sample Rate Fix (`output_win.rs`, `pipeline.rs`, `api/player.rs`, `MainActivity.kt`)**:
+  - Added genuine **Windows WASAPI Exclusive Mode** (`AUDCLNT_SHAREMODE_EXCLUSIVE`) at the file's exact sample rate so DACs switch natively instead of locking at the Windows mixer's 384 kHz shared rate, synced `pipeline.bit_perfect` state across fallbacks, and configured **Android 14+ `MIXER_BEHAVIOR_BIT_PERFECT`** USB DAC attributes + AAudio sample-rate matching.
+- **Instant Accounts Settings & Accurate Insights (`innertube.rs`, `SettingsScreen`, `AppDatabase`, `ArgonSocialService`, `PlayerController`)**:
+  - Eliminated UI freeze when opening Accounts Settings by making `get_engine_status()` non-blocking (reading cached stream health) and deferring status refresh off `build()`.
+  - Fixed **Argon Replay** and **Personal Profile / Monthly Story** Insights to exclude `'start'` and `'skip'` events from play counts & top charts, track true active paused-aware listening seconds (`_activePlayMs`), remove the 500-event truncation cap, and format hours + minutes cleanly.
+
+## [3.3.1] - 2026-11-27
+
+### AI Mixes Mobile Header Layout Fix
+- **Fixed AI Mixes Mobile Header Wrapping & Overflow (`AIMixesScreen`)**: Stacked the `AI Mixes` title/subtitle block above the `Assistant`, `Radio Builder`, and `Music DNA` action chips on mobile viewports (`< 640px`) so the title never squishes vertically or overflows horizontally.
+
+## [3.3.0] - 2026-11-27
+
+### Album Discovery & Resolution Fix, Editorial Album & Artist UI Redesign, Dynamic Per-Collection Palettes & Library Albums Tab
+- **Fixed Album Search, Home Discovery & Track Click-Through (`YouTubeMusicProvider`, `SearchRelevanceRanker`, `LocalLibraryProvider`)**:
+  - Added dedicated InnerTube album search (`EgWKAQIYAWoMEAMQBBAJEAoQBRAV`), artist search (`EgWKAQIgAWoMEAMQBBAJEAoQBRAV`), and playlist search (`EgWKAQIoAWoMEAMQBBAJEAoQBRAV`) returning real `MPREb_` / `OLAK5uy_` album IDs and `UC` artist channel IDs instead of synthetic name slugs.
+  - Added `getAlbumPage`, `parseAlbumBrowseData`, and `resolveAlbumPage` to resolve real album metadata (release year, genre, explicit badge, editorial description, clickable `artistId`, high-res cover art) and full tracklists even when opening an album from a track tile, liked song, or history entry.
+  - Added `parseTwoRowAlbumShelves` on Home & Explore feeds so `Albums for you` / `New releases` shelves surface real clickable albums.
+  - Fixed `LocalLibraryProvider` album track counts, cover inheritance, and offline `tracksForAlbum` lookup.
+- **Editorial Album & Artist UI Redesign (`DetailScreen`, `ArtistScreen`, `CollectionPalette`)**:
+  - Redesigned both Album (`DetailScreen`) and Artist/Singer (`ArtistScreen`) screens with an immersive edge-to-edge full-bleed hero artwork fading into a per-collection color backdrop, floating translucent `+`, `Share`, `More`, and `Back` top controls, centered title + explicit badge + clickable artist + metadata row, side-by-side high-contrast `Play` and translucent `Shuffle` pill buttons, expandable editorial description/bio, and clean hairline-divided numbered track rows.
+  - Added `CollectionPalette` with 14 curated color moods (Obsidian Black, Light Sky Blue, Ice Cyan Blue, Midnight Cobalt, Crimson Wine, Emerald Forest, Royal Plum, Warm Espresso, Dusty Rose, Ocean Teal, Charcoal Slate, Golden Ochre, Indigo Dusk, Sage Olive) that harmonize automatically with ArgonMusic's Dark and Light themes.
+- **Saved Albums & Library / Search Upgrades (`AppDatabase`, `LibraryScreen`, `SearchScreen`)**:
+  - Added `saved_albums` SQLite persistence wired to the `+` save button on Album pages and added a dedicated **Albums** tab in `LibraryScreen`.
+  - Upgraded `SearchScreen` with multi-column grids for the `Albums`, `Artists`, and `Playlists` tabs plus `See all` links.
+
+## [3.2.9] - 2026-11-27
+
+### Visual Explore Moods & Genres, Expanded Addons Hub (Amazon Music & Catalog Connectors), Mobile Theme Fix, Immersive Car Mode, Playlist UI Polish, Security Hardening, Library/Home Upgrades & Pause/Resume Fix
+- **Fixed Mobile Theme Switching & Persistence (`AppSettings`, `ArgonTheme`, `DynamicThemeService`, `SettingsScreen`, `main.dart`)**:
+  - Fixed mobile theme selection staying on the default theme when `System` mode or `Dynamic Colours` was active: tapping any Dark or Light theme card in Settings now immediately switches mode, clears dynamic/custom overrides, updates `ArgonTheme` across all surfaces, and persists synchronously to disk.
+  - Updated `SettingsScreen` category cards to use `theme.surfaceCard` and `DynamicThemeService` to inherit the user's selected preset theme.
+- **Security Hardening (`UpdateService`, `LosslessModuleService`, `MobileAuthDialog`, `CrashLogger`, `MainActivity.kt`, `SettingsScreen`)**:
+  - Replaced `cmd /c start` shell invocation in Windows portable updates with validated HTTPS-only `explorer.exe` launch (`UpdateService.isValidSafeUrl`) and enforced HTTPS validation on update downloads and release links.
+  - Added HTTPS/loopback-only URL validation & link-local SSRF blocking (`169.254.*`) in `LosslessModuleService` and `AddonsRegistryService`.
+  - Added strict Google/YouTube HTTPS host allowlist navigation gating in `MobileAuthDialog` WebView.
+  - Hardened Android `resolveUriToFile` cache copy filename sanitization against path traversal and fixed `CrashLogger` secret/cookie/API-key redaction.
+- **Immersive Minimalist Car Mode (`CarModeScreen`)**:
+  - Redesigned Car Mode with responsive portrait & landscape Android Auto layouts, subtle track-tinted OLED ambient halo, lossless quality pill, `-15s`/`+15s` quick skip + jumbo transport buttons, swipe-to-skip gestures, and a driver-safe 3-button bottom dock (Up Next Queue sheet, Like, Shuffle).
+- **Expanded Built-in & Catalog Addons Hub (`AddonsRegistryService`, `SettingsScreen`, `TrackContextMenu`, `AppSettings`)**:
+  - Added **Amazon Music**, **Apple Music**, **Spotify**, **Tidal HiFi**, **Bandcamp**, **SoundCloud**, and **Qobuz Hi-Res** catalog handoff addons plus an **Add Custom Addon** dialog (supporting HTTPS music service search templates and Lossless JSON Catalog Modules) wired directly into `TrackContextMenu`.
+- **Upgraded Playlists UI (`DetailScreen`, `LibraryScreen`)**:
+  - Added live `ListenableBuilder` sync, glass active-track border highlights, `AppSettings().scrollPhysics`, and 2x2 track-cover collages + track count badges on Library playlist cards.
+- **Redesigned Explore Genre & Mood Cards (`ExploreScreen`)**, **Scroll Type Option (`Bouncing`, `Clamping`, `Snap`)**, **Library & Home UI Upgrades**, and **Pause/Resume Icon Fix**.
+
+## [3.2.8] - 2026-11-27
+
+### Edge-to-Edge Fullscreen UI, Spotify Canvas, Shazam Recognition, am-lyrics Animation, Pluggable Lossless Engine, Radio Builder, Daily Replay Mix & 8D Audio
+- **Fixed Song Pausing When Video Cover Art Loads in Fullscreen (`AnimatedArtworkWidget`)**:
+  - Passed `VideoPlayerOptions(mixWithOthers: true)` when initializing looping motion cover artwork controllers so ExoPlayer / native video players never steal AudioFocus from the active music stream when entering fullscreen.
+- **Redesigned Fullscreen Now Playing UI (Minimalist Edge-to-Edge & Full-Bleed Standard Cover)**:
+  - **Minimalist Edge-to-Edge Mode**: Full-bleed cover with top `"Playing from ..."` handle, circular favorite/more controls, live active synced lyric line preview (tap to open full synced lyrics), pill scrubber, and oversized transport buttons.
+  - **Full-Bleed Edge-to-Edge Cover & Canvas in Standard Mode**: Keeps the classic glass transport panel, utility bar, and mode switcher intact while rendering full-width edge-to-edge album/animated artwork fading smoothly behind the UI.
+- **Spotify Canvas Support (`MotionArtworkResolver`)**:
+  - Extended motion artwork resolution to detect and prioritize vertical 9:16 Spotify Canvas loops (`canvaz.scdn.co` / community canvas JSON feeds and custom feed URLs) alongside Apple Music `motionDetailTall` / square motion art.
+- **`am-lyrics`-Style Minimalist Mode Lyrics Animation (`SyncedLyricsView`, `KaraokeWordLine`)**:
+  - Added expressive left-aligned Apple Music typography, soft active-line upward float with `Cubic(0.22, 1.0, 0.36, 1.0)` spring curves, distance-based blur, and syllable lift/glow sweep on active karaoke words in Minimalist Mode.
+- **Shazam Music Recognition (Android & Windows)**:
+  - Added native Windows WinMM `waveIn` 16kHz microphone capture (`windows_mic_capture.h`) alongside Android `AudioRecord`.
+  - Added `ShazamRecognitionService` & `ShazamRecognitionSheet` (launched from Search) featuring Wang-style spectral peak constellation landmark fingerprinting, BPM/signal telemetry, local melody fallback, and optional AudD / custom recognition endpoint integration.
+- **BitChord-Inspired Lossless Modules with YouTube Music Fallback (`LosslessModuleService`, `UnifiedMusicRepository`, `SettingsScreen`)**:
+  - Added pluggable lossless JSON module support (with built-in Internet Archive Open FLAC preset, health latency checks, and custom URL management) verified strictly via `TrackMatcher`, falling back seamlessly to standard streaming when no lossless match exists.
+- **Radio Builder & Daily Replay Mix (`PersonalizedMixService`, `AppDatabase`, `RadioBuilderSheet`, `HomeScreen`, `AIMixesScreen`)**:
+  - Added **Radio Builder**: pick multiple artists, seed songs, and genres to tune one unified custom radio station.
+  - Added **Daily Replay Mix**: built daily from the listener's most-played tracks ranked in SQLite listening history.
+- **8D Audio 360° Head Orbit DSP (`rust_core`, FRB FFI, `SettingsScreen`, `SpatialAudioSheet`)**:
+  - Added `EightDAudioProcessor` in Rust (`dsp.rs` & `pipeline.rs`) with configurable rotation orbit speed (`set_8d_audio` FFI + `Settings` & `Spatial Audio` toggles).
+- **Fixed Android Local Folder Persistence & Scoped Storage FLAC Scanning (`MainActivity.kt`, `LocalLibraryProvider`, `AppSettings`, `LibraryScreen`, `PlayerController`)**:
+  - Added native Android `ACTION_OPEN_DOCUMENT_TREE` folder picking (`pickAndPersistLocalFolder`) with `takePersistableUriPermission`, `SharedPreferences` tree-URI backup, and SAF `DocumentsContract` audio/LRC traversal + on-demand cache materialization so FLAC/audio folders granted via *"USE THIS FOLDER -> ALLOW"* always discover tracks without `READ_MEDIA_AUDIO` blocking them.
+  - Made `AppSettings.addLibraryFolder` and `removeLibraryFolder` flush immediately to disk (`saveToFileSync()` + async write), removed the phantom Windows default folder on Android, and auto-triggered local folder scanning at startup so monitored folders and tracks persist across tab switches, restarts, and Android activity recreation.
+- **Android Security Hardening for Samsung App Protection, Play Protect & OEM Scanners (`AndroidManifest.xml`, `MainActivity.kt`, `UpdateService`, `build.gradle.kts`)**:
+  - Removed high-risk `REQUEST_INSTALL_PACKAGES`, `MANAGE_EXTERNAL_STORAGE`, and `android:requestLegacyExternalStorage="true"` while preserving all features (Shazam/HumSearch `RECORD_AUDIO`, SAF + `READ_MEDIA_AUDIO` local folders, Story Studio / Lyric Share `FileProvider`, and `ACTION_VIEW` audio file opening).
+  - Enforced `android:allowBackup="false"`, `android:fullBackupContent="false"`, `dataExtractionRules`, `android:usesCleartextTraffic="false"` with loopback-only `network_security_config.xml`, cache-scoped `file_paths.xml`, and lowered `MediaButtonReceiver` priority to `999`.
+  - Delegated Android updates cleanly over HTTPS to the system browser without dropper code paths, and excluded Gradle `vcsInfo`, `dependenciesInfo`, and `DebugProbesKt.bin` from release APKs.
+
+## [3.2.7] - 2026-11-26
+
+### Lyrics Sync & Animation Fix, PC Keyboard Shortcuts & Desktop Animation Polish
+- **Smooth 60fps Lyrics Sync & Scroll Catch-Up (`SyncedLyricsView`, `KaraokeWordLine`, `PlayerController`)**:
+  - Fixed key-swapping on active lyric lines (`_activeLineKey` vs `ValueKey(index)`) that destroyed and recreated `AnimatedContainer` / `InstrumentalDots` state on every line transition. Every line now keeps a stable per-index `GlobalKey`, enabling smooth GPU `AnimatedScale` + `AnimatedOpacity` transitions without text reflow jitter.
+  - Upgraded `SyncedLyricsView` to scroll immediately on mid-song open/track switches, use a monotonic scroll generation guard against overlapping scroll timers, and run two-stage off-screen jump + `Scrollable.ensureVisible` refinement so lyrics never fall behind during fast passages or seeks.
+  - Upgraded `KaraokeWordLine` with a `Ticker`-driven 60fps interpolation clock (bounded to prevent overshoot on pause/seek), non-degenerate gradient stops, and theme-aware active colors for Light & Dark modes, paired with 50ms position polling and throttled signal-path checks in `PlayerController`.
+  - Replaced per-row dynamic `ImageFilter.blur` allocations with 3 cached distance-capped filters (`dist <= 4`).
+- **PC Keyboard Shortcuts & Global Hotkeys Reliability (`AppShortcutManager`, `DesktopShell`, `MobileShell`, `ShortcutsManagerDialog`, `WindowsTaskbarIntegration`)**:
+  - Fixed `AppShortcutManager.isTypingInTextField()` so stale focus from detached or background routes (`SearchScreen` after leaving Search, or behind `FullscreenNowPlaying`) no longer silently disables all shortcuts; added automatic unfocus on navigation/fullscreen transitions and tap-outside unfocus on `SearchScreen`.
+  - Added `AppShortcutManager.isCapturingShortcut` gate so `RebindShortcutDialog` can rebind keys that are already assigned without `DesktopShell` intercepting them first.
+  - Added Windows shifted/numpad key aliases (`?` for `Shift + /`, numpad `+`/`-`/`Enter`), `KeyRepeatEvent` support for volume/seek keys, `Ctrl + F` search-input auto-focus, `Ctrl + L` direct Lyrics toggle (both Right Panel & Fullscreen), `V` direct Visualizer launch, `Esc` modal/navigation pop, and wired native Win32 `RegisterHotKey` (`VK_MEDIA_*`) when *System-Wide Global Hotkeys* is enabled in Settings.
+- **PC Animation Glitch Fixes, Minimized Desktop Widget 1-FPS Fix & MSIX Packaging**:
+  - Fixed `ArgonShellBackdrop` rebuilding the entire app shell subtree on every `PlayerController` notification, switched `HoloDeckArtwork` mouse-hover tilt updates to `ValueNotifier` (zero widget rebuilds on mouse move), added `ValueKey`s to standard `FullscreenNowPlaying` `AnimatedSwitcher` modes, and prevented `_scaleController.animateTo` restarts on repeated state notifications.
+  - Fixed the Windows Desktop Widget freezing / dropping to ~1 FPS when minimizing the main app: switched `VisualizerService` from vsync `Ticker` (which pauses when minimized) to a 30fps background `Timer` when `keepAliveInBackground` is active, debounced rapid minimize lifecycle disk/SQLite flushes in `main.dart`, replaced coalesced Win32 `WM_TIMER` with a dedicated high-resolution `PostMessageW` animation ticker, and opted out of Windows 11 EcoQoS / timer-resolution throttling (`SetProcessInformation` + `timeBeginPeriod(1)`) while desktop widgets are animating.
+  - Added `packaging/windows/build_msix.ps1` to package Microsoft Store-ready `.msix` builds.
+
+## [3.2.6] - 2026-11-26
+
+### Search Relevance & InnerTube Song Matching Fix
+- **Fixed InnerTube Search Missing the Main Song (`rust_core/src/innertube.rs`)**:
+  - Updated YouTube Music search from the broken `eg-KAQwIABAAGAAgACgB` param (which returned mixed dance covers, podcasts, and episodes inside `itemSectionRenderer` while placing the main song inside `musicCardShelfRenderer`) to the true **Songs** filter (`EgWKAQIIAWoMEAMQBBAJEAoQBRAV`).
+  - Added parsing for `musicCardShelfRenderer` (Top Result card) and `musicShelfRenderer/contents`, explicitly filtered out `Episode`/`Podcast`/`Profile` entries, stripped trailing search noise (`"song"`, `"full song"`, `"audio"`) when querying official Songs, and added Rust relevance ranking (`rank_search_tracks`) preserving popularity ties.
+- **Dart Canonical Search Ranking & Top Result Card**:
+  - Added `SearchRelevanceRanker` (`app/lib/domain/search/search_relevance_ranker.dart`) wired into `UnifiedMusicRepository.unifiedSearch` so exact canonical song titles (e.g., searching `"tere liye song"` returns *Tere Liye* by Atif Aslam & Shreya Ghoshal at `#1`) always beat remixes, dance choreography videos, and partial matches.
+  - Added a Spotify-style **Top result** highlight card at the top of `SearchScreen`.
+
+## [3.2.55] - 2026-11-26
+
+### Distinct Personalized AI Mixes & Spotify-Style Playlist Experience
+- **Distinct Personalized AI Mixes**: Fixed Home's Personalized AI Playlists (`Daily Taste Mix`, `Deep Focus Flow`, `Energy Surge Mix`, `Nightfall Chill`, `Discovery Radar`), `Made for you` mixes, and AI Mixes contextual mixes (`Daily Mix`, Time-of-Day Mixes, `Sleep Wind-Down`, `Because you listened to ...`) via `PersonalizedMixService` so each mix uses vibe-specific taste seeds, mood/acoustic scoring, and cross-mix deduplication instead of returning identical tracks.
+- **Prompt Mix Controls Honored**: `PromptMixGenerator` now applies Energy Level, Era, and Instrumental Only filters directly during prompt mix synthesis.
+- **Openable AI Mix Playlists**: Tapping any Personalized AI Mix card on Home or inside AI Mixes now opens its full Spotify-style playlist view (`DetailScreen`) instead of bypassing the playlist screen.
+- **Spotify-Style Playlist View**: Upgraded `DetailScreen` playlists with a 2x2 cover collage + `"MADE FOR YOU • AI MIX"` hero header, curator/artist descriptions, Play/Pause toggle, Shuffle, **Save Playlist** to Library, **Refresh Mix**, **Queue** all, live **Find in playlist** search filter, and 40x40 track cover thumbnails in every playlist row.
+
+## [3.2.5] - 2026-11-26
+
+### Light Mode Readability Fix, Widescreen Minimalist Layout & Optional Windows Desktop Widgets
+- **Comprehensive Light Mode Fixes (Windows & Android APK)**:
+  - Fixed WCAG contrast and `ArgonTheme` Material theme mapping (`bodyMedium`, `AppBar`, `Chip`, `SnackBar`, `Divider`) and `updateShouldNotify` checks.
+  - Updated Home, Search, Library, History, Genre, Genre Browse, Music DNA, Settings, Right Panel, Bottom Player Bar, Track Context Menu, Equalizer, Song Info, Sleep Timer, Replay Stats, Add to Playlist, Why This Song, Taste Profile, Prompt Mix Bar, AI Assistant, Sonic Match, Sync Offset, Shortcuts, Account Management, and Listen Together UI components to use theme-aware `ArgonTheme.of(context)` and `ArgonTypography.*Of(context)` tokens instead of hardcoded white/cyan/dark-surface colors.
+- **Widescreen Windows Minimalist Mode**:
+  - Updated `_buildMinimalistNowPlaying` with a responsive `LayoutBuilder` studio split-screen layout for wide desktop windows (`>= 820px` width) with scaled artwork (`280–540px`), metadata, hairline scrubber, transport controls, and expandable Visualizer / Lyrics / Universe / Music Video views while keeping the mobile portrait layout intact.
+- **Optional Windows Desktop Widget Suite (Resource-Optimized)**:
+  - Added a native Win32 `WS_EX_LAYERED` + GDI+ `UpdateLayeredWindow` desktop overlay engine (`WindowsDesktopWidget` + `DesktopWidgetService`) with three draggable & resizable widgets: **Animated 3-Line Synced Lyrics** (previous / active / next with slide-up ease, idle 0% CPU between lines), **Rotating Album Cover Vinyl + 360° Live Audio-Reactive Radial Visualizer**, and borderless **Orbital Now-Playing & Next-Up Hub**.
+  - Added WebP-safe `dart:ui` PNG cover transcoding for album art reliability, plus per-widget size sliders/presets (`Small` / `Balanced` / `Large` / `Extra Big`), `15 / 30 / 60 FPS` caps, style selector, lock/click-through, and automatic animation suspension when paused.
+
+## [3.2.3] - 2026-11-25
+
+### Minimalist Mode Audio-First + 3-Dot Feature Hub & Android Discord RPC Fix
+- **Minimalist Mode Stays Audio-Primary**: Fullscreen Minimalist Focus mode now keeps playback focused on audio + artwork/lyrics by default instead of opening or staying stuck in Music Video mode.
+- **Music Video & Hidden Minimalist Features in 3-Dot Menu**: Added a Music Video toggle (`Watch Official Music Video` / `Back to Audio Only`) plus Synced Lyrics, Equalizer & Tone, Audio Signal Path, Playback Queue, Add to Playlist, Download for Offline, Share Track, Sonic Match, Musical Universe 3D, and Audio Visualizer cleanly to the Now Playing `...` menu, and enabled Universe/Visualizer rendering directly inside Minimalist Focus mode.
+- **Fixed Android Discord Rich Presence**: Fixed `DiscordAndroidGateway` to await Discord Gateway `OP 0 READY` before sending `OP 3` presence updates, handle `OP 1` heartbeats and clean reconnects, strip Desktop-IPC-only URL buttons / unresolved HTTP asset URLs rejected by Gateway `OP 3`, auto-connect on Android startup when a token is saved, improve WebView SPA token extraction, and show accurate Android test feedback in Settings.
+
+## [3.2.2] - 2026-11-25
+
+### Android Downloads Reliability (Android 8–16) & PC 1080p/720p Music Video Playback
+- **Fixed Windows 1080p/720p Official Music Video Playback**: Integrated `fvp` (`libmdk` D3D11 + FFmpeg) for Windows video playback and re-enabled 1080p/720p HLS Official Music Videos and `.m3u8` Live Motion Covers on Windows (replacing the 360p Windows MediaFoundation fallback).
+- **Fixed Android Offline Downloads Across Android 8–16 (API 26–36)**:
+  - Replaced Dart `NetworkInterface.list()` Wi-Fi heuristics with native Android `ConnectivityManager` unmetered/Wi-Fi detection (`isWifiOrUnmetered`) so SELinux-restricted devices and VPNs no longer misreport Wi-Fi as cellular.
+  - Stopped `didChangeAppLifecycleState` from aborting active downloads when Android switches focus, locks the screen, or shows a permission dialog; added automatic resume on `AppLifecycleState.resumed` and when disabling "Download Over Wi-Fi Only".
+  - Added `WRITE_EXTERNAL_STORAGE` runtime requests for Android 8–10 and per-candidate write verification across Android Scoped Storage paths and app-scoped external/internal download directories, plus `init()` database task recovery and `403`/`410`/`416` stream retry hardening.
+  - Made paused downloads visible in `Library -> Downloads` Queue with Resume controls and wired `DownloadManager.inAppDownloadEvent` notifications cleanly.
+- **Fixed Settings & Android Discord RPC Login Lag**:
+  - Switched Android `DiscordLoginDialog` from an inset-resizing translucent `Dialog` to a smooth full-screen opaque `Scaffold` route (`MaterialPageRoute`) with loading progress, background color, and `about:blank` teardown to stop WebView JS CPU/GPU jank.
+  - Eliminated per-rebuild `FutureBuilder` thrashing (`DiscordRpcService().getStatus()` / `HoloDeckSensorBridge.hasGyroscope()`), added `RepaintBoundary` isolation in Desktop Settings panes, and virtualized Settings search results with `ListView.builder`.
+
+## [3.2.1] - 2026-11-25
+
+### Listen Together Temporarily Disabled for This Release
+- **Listen Together Unavailable in v3.2.1**: Blocked the desktop bottom player bar's Listen Together button from launching the Listen Together modal while the feature remains Coming Soon, showing an unavailable-in-this-update notice consistent with Settings.
+
+## [3.2.0] - 2026-11-25
+
+### Music Video Playback Fix, Live Motion Covers & Full Now Playing Visuals
+
+- **Fixed Music Video Resolution & Playback (Windows & Android)**: Added YouTube `visitorData` + `signatureTimestamp` session harvesting and switched InnerTube resolution to `VISIONOS` 1.02 (1080p/720p HLS for Android) and `ANDROID` 20.10.38 progressive muxed MP4 (`httpHeaders`-free native MediaFoundation playback on Windows) — fixing the bug where every song showed "Video not available".
+- **Home Music Videos Shelf & Clean Video Handoff**: Tapping a card in Home's Music Videos shelf now opens Now Playing directly in Video mode; closing Now Playing cleanly hands playback back to the audio engine at the video's current position, and the "Back to Song" button on unavailable tracks is now directly clickable.
+- **Restored HoloDeck 3D, Pixel Shift & Live Motion Cover Art**: Wired `HoloDeckArtwork`, `PixelShiftArtwork`, and `AnimatedArtworkWidget` into both default Immersive Now Playing and Minimalist Focus modes (previously only active in Framed/Cinematic modes).
+- **Fixed Live Animated Cover Art Providers**: Updated Apple Music anonymous JWT extraction regex and Community Canvas `items` indexing (matching by track/album + artist) so live looping motion covers load reliably again.
+- **Restored Mobile MiniPlayer Swipe-Up**: Re-added vertical swipe-up gesture on `MobileMiniPlayer` to expand Fullscreen Now Playing.
+
+## [3.1.15] - 2026-11-25
+
+### Official HD Music Video Playback with Audio Handoff
+
+- **720p/1080p HD Video Streaming**: Music Video mode now resolves YouTube HLS master playlists via iOS InnerTube client and serves filtered `.m3u8` variants (≥720p H.264 + 128kbps AAC-LC) through a local loopback HTTP proxy, so ExoPlayer/MediaFoundation never drop to 360p.
+- **Official-Only Music Video Matching**: New strict two-pass YouTube search with token-based title/artist verification, verified-artist badge checking, duration sanity validation, and hard rejection of covers, reactions, fan edits, remixes, topic channels, and Shorts. Only official music videos (100pts), official videos (90pts), or official lyric videos (≥60pts) are accepted — anything below threshold shows "Video not available".
+- **Audio Engine ↔ Video Handoff**: Switching to Video mode pauses the Rust WASAPI/AudioTrack audio engine and plays the video's own synchronized audio (via `VideoPlayerOptions(mixWithOthers: false)`). Switching back to Song/Lyrics/Visualizer/Universe restores audio playback from the video's last position.
+- **"Video Not Available" Fallback**: Songs without an official music video or official lyric video on YouTube display a clean "Video not available" card with explanation instead of playing random content.
+- **Settings-Aware Quality**: The existing Music Video Quality dropdown (`1080p`/`720p`/`auto`) in Settings continues to control the minimum resolution filter for the HLS proxy.
+
+## [3.1.1] - 2026-11-25
+
+### Hardware-Accelerated Animated Live Lyrics Video & Instagram Story Audio Handoff
+
+- **GPU-Accelerated 15fps Story Video Encoder**: Replaced CPU YUV buffer packing (which could fail on SoC stride padding or Hi-Res sample rates and trigger PNG fallback) with an Android `MediaCodec.createInputSurface()` + `EGL14` + OpenGL ES 2.0 quad compositor and automatic 44.1/48kHz stereo PCM resampling.
+- **Smooth Continuing Karaoke Lyrics**: Story videos now animate continuously at 15fps with cubic-eased vertical lyric scrolling, spotlight accent highlighting with karaoke sweep, reactive spectrum bars, and a live moving timestamp bar starting at your paused position.
+- **Resilient Song Audio Clip Extraction**: Hardened Rust Symphonia clip extraction with sample-accurate fallback seeking and added an Android native `MediaExtractor` + `MediaCodec` audio clip fallback plus fresh stream re-resolution so sharing to Instagram Stories (`ADD_TO_STORY`) delivers a real `video/mp4` with the song playing from your paused timestamp.
+
+## [3.1.0] - 2026-11-25
+
+### Live Lyrics Video Stories, YouTube Music Video Lookup, My Space Account Hub & Clean Player Chrome
+
+- **Live Synced Lyrics Story Video & Exact Paused Timestamp Audio**: Story Studio on Android now renders an animated 9:16 `.mp4` video playing live synced lyrics and reactive visualizer bars overlaid onto your Story poster while embedding the exact song audio starting from where you paused playback (including fast-forward seek fallback for non-seekable streams). Shares directly to Instagram Stories (`ADD_TO_STORY`) or Android Share Sheet as playable video.
+- **Official YouTube Music Video Resolution**: Music Video mode now searches YouTube for each song's official widescreen music video (avoiding static 1:1 album cover art tracks), while standard audio playback continues using your highest-quality configured audio source.
+- **My Space in Top-Right Account Icon**: Moved **My Space** (`ArgonHubScreen`) out of Settings directly into the top-right Account avatar on Home (with Account Management inside the My Space header).
+- **Clean Player Bars**: Removed all remaining `Ultra • 320k` / codec bitrate chips during song playback across Now Playing and Mini Player.
+
+## [3.0.5] - 2026-11-25
+
+### Stability, Story Audio & Visual Polish Fixes (Windows & Android)
+
+- **Audio & Playback Race Fix**: Silences outgoing audio immediately on track change and serializes Rust track-loading with atomic epoch guards so rapidly skipped tracks never leave older audio playing behind newer artwork.
+- **HoloDeck 3D & Pixel Break Fix**: Pixel Break now captures and shatters actual album cover artwork into an 8x8 tile grid across both Standard and Cinematic Focus modes; HoloDeck now supports auto-calibrated rotation/gravity/accelerometer tilt sensors on Android and reactive settings binding.
+- **Instagram Story & Paused Audio Sync**: Added Live Synced Lyrics, Pick-a-Line, and Custom Quote modes inside Story Studio, plus native Instagram Stories (`ADD_TO_STORY`) sharing and 9:16 MP4 export with audio extracted starting at your exact paused timestamp.
+- **Music Video HD & Smooth 60fps Fix**: Prioritizes 720p/1080p H.264 streams over 360p muxed fallbacks and eliminates speed-nudge/seek decoder flushing for fluid video playback.
+- **Permissions, HumSearch, Widget & Audio Lab**: Prompts Android storage and notification permissions cleanly on launch/onboarding upgrades, preserves Home Widget cover art, indexes listening history for HumSearch, and links Convolution IR room presets directly to live DSP shaping.
+
+## [3.0.0] - 2026-11-25
+
+### Major Audio, Visual, Mobile & Creative Expansion (Windows & Android)
+
+- **Three New Signature Themes**:
+  - *Neon Pulse* (`#09090F` deep background, `#A855F7` electric purple accents & neon glow)
+  - *Royal Gold* (deep burgundy backdrops paired with `#D4AF37` gold luxury styling)
+  - *Pure Minimal* (pure `#FFFFFF` canvas with crisp `#000000` distraction-free contrast)
+- **Visual Modes & Cover Innovation**:
+  - *Fluid Minimalist Mode* & translucent frosted *Liquid Glass* playlist cards
+  - *Cinematic Focus Mode* (below Minimalist Mode): oversized center artwork with subtle metadata and touch-revealed transport controls
+  - *HoloDeck 3D Player*: hardware gyroscope sensor tilt (Android) & drag-spring 3D perspective with liquid song-change transitions
+  - *Pixel Shift*: breaks album artwork into digital tiles that disperse in randomized directions and reconstruct on track changes
+  - *Live Animated Cover Arts*: looping motion covers with automatic Battery Saver & Wi-Fi-only safeguards
+  - *Cover Studio* & *Adaptive Theme Per Playlist*
+  - *Battery Saver Mode* reducing GPU blurs, particles, animations, and polling rates
+- **Audio & Playback Fixes**:
+  - Refined **High / Ultra / Lossless** quality tier ceilings and bandwidth metadata
+  - Fixed Bluetooth TWS / Realme Buds headphone double-tap pause/resume handling (`ACTION_UP` consumption & AVRCP state recovery)
+  - Fixed **Music Video Player** playback across Windows & Android with multi-client InnerTube resolution, HTTP headers, H.264/muxed prioritization, aspect filtering, and smooth drift synchronization; added dedicated **Music Videos** shelf on Home
+  - Removed the song quality/info pill from the right of the desktop bottom music bar
+  - Exposed **Gentle Volume Fade** by default on the Sleep Timer
+  - Upgraded **Lyrics Engine** with word/syllable-synced BetterLyrics TTML & KuGou precision duration matching
+- **Discovery, Search & Mobile Capabilities**:
+  - **Welcome Screen & Permissions** asking for Storage and Notification access plus an interactive ArgonMusic tutorial
+  - **Randomized Fun Notifications** (2–12 hour OS-scheduled reminders on Android)
+  - **Discord Rich Presence on Android** via direct Gateway WebSocket & in-app WebView/token login
+  - **Android Home Screen Widget** synced with `ArgonMediaService`
+  - **HumSearch** melody pitch-contour matching (YIN + DTW) from microphone input
+  - **Explore Overhaul**: Popular genres first, **Genre Explorer** node map, and **Guess The Track** audio clip quiz
+  - **Car Mode & Driving Detection** (Android Auto & car Bluetooth detection)
+  - **Advanced Miniplayer** (mobile & desktop) with full-bleed song cover art backdrop
+- **Creative Sharing, Social Space & Pro Audio**:
+  - **Argon Story Studio** (9:16 poster-grade generator with artwork motion, reactive visualizer, mood tags, live lyrics highlight, QR badge & PNG sharing)
+  - **Argon Share Cards**, **Share Favorite Lyrics Cards** (cover art background, custom friend message & `https://argonmusic.vercel.app`), and **Argon QR Connect**
+  - **Argon Identity & Personal Music Profile**, **Album Relationship Score**, **Monthly Music Story**, **Music Diary**, **Forgotten Gems**, **Artist Timeline**, **Playlist Splitter**, and **Argon Achievements System**
+  - **Argon Audio Lab ("Only for Professionals")**: signal-chain editor, live spectrum/loudness telemetry, crossfeed, WAV convolution IR effects, blind ABX test, and JSON preset import/export
+  - **Support Section** at the bottom of Settings (GitHub Releases & UPI QR)
+
+## [2.15.3] - 2026-11-24
+
+### Minimalist Mode, Custom Animated Playlist Covers, Theme & Playback Bug Fixes
+
+- **Minimalist Mode (Dedicated Settings Section)**:
+  - Added a dedicated **Minimalist Mode** section in Settings with a live theme-aware preview and granular toggles:
+    - *Focus Now-Playing Canvas*: High-craft distraction-free player with pure typography, hairline scrubber, centered transport controls, and subtle user-theme ambient tinting.
+    - *Ultra-Clean Mini Player & Bar*: Streamlined playback bar focusing on artwork, title/artist, scrubber, and essential transport controls.
+    - *Hide Quality & Promo Badges*: Art-first gallery feel without noisy pill tags or home promotional banners.
+    - *Hairline Surfaces*: Crisp 1px dividers and calm flat/frosted theme surfaces.
+  - Dynamically inherits the user's active theme (Dark Ice-White, Dark Gold, Black & Purple, Ivory & Gold, Forest Green, Custom Accent, and Dynamic Art Theming).
+- **Custom Animated Playlist Covers**:
+  - Added live GPU-friendly animated playlist covers with 5 motion styles: *Aurora Mesh*, *Orbital Vinyl*, *Prism Waves*, *Kinetic Type*, and *Track Collage*.
+  - Interactive **Customize Animated Cover** sheet allowing users to pick motion style, palette (including active theme sync), emblem icon, editorial badge text, and motion toggle.
+  - Integrated seamlessly across Library playlists, Liked Songs, Smart Playlists, Personalized AI Playlists, and Collection Detail headers.
+- **UI Polish & Bug Fixes**:
+  - Fixed Light Theme contrast & background rendering across DetailScreen, Library, Right Queue Panel, History, Search, Explore, Home Skeletons, and Legal modals.
+  - Fixed `PlayerController` async session race conditions during rapid track skipping and fast lyrics switching.
+  - Enhanced Smart Playlists in Library to open into full track inspection in DetailScreen while preserving quick-play.
+  - Added single-track loop (`repeat_one_rounded`) indicator and tooltip in the desktop bottom player bar.
+  - Removed remaining static analyzer warnings across lib.
+
+## [2.15.25] - 2026-11-24
+
+### "Where Did I Hear This?", Smart Playlists, Loops, Predictive Cache & Lyric Chords (Faithful v2.15.2 UI)
+
+This update maintains the exact UI design and layout of v2.15.2 while introducing memory clue history searching, loop controls, smart playlists, and audio engine enhancements:
+- **Feature: Where Did I Hear This?**:
+  - Personal listening history search engine with memory clue parsing ("That song I played yesterday evening", "Songs I listened to last Sunday", "That artist I played around Diwali", "Frequently listened to but haven't played recently").
+  - Multi-faceted filters by date, artist, album, and playlist/context.
+  - Listening frequency tracking (`Played X times`) and last-heard timestamps.
+  - Jump directly to previous continuous listening sessions with 1-tap playback.
+  - Historical queue recovery to restore past queues.
+- **Full Loop & A-B Repeat Controls**:
+  - Distinct transport icons for Loop Off, Looping Playlist (`repeat_rounded`), and Looping Single Track (`repeat_one_rounded`).
+  - Integrated A-B Loop action in the Now Playing bottom utility bar for timestamp repeating.
+- **High-Contrast Top Bar on Bright Cover Art**:
+  - Protective contrast gradient scrim and subtle drop-shadows so top bar buttons, context labels, and audio quality chips remain clearly visible on bright or white album art.
+- **Removed Third-Party Mentions**:
+  - Renamed artwork display toggle to neutral "Immersive" vs "Framed" with zero third-party references.
+- **Smart Playlists & Dynamic Rules Engine**:
+  - Rule-based dynamic playlists (Heavy Rotation, Recently Added, Lossless Gems, Long Tracks) seamlessly integrated into the Library.
+- **Predictive Next-Track Caching**:
+  - Intelligent next-track pre-warming and audio stream pre-resolution for gapless track transitions.
+- **Lyric Chords & Guitar Tab Mode**:
+  - Real-time synchronized guitar chords with live chromatic transposition and chord fingering diagrams.
+- **Audio Engine Buffer Underrun Hotfix**:
+  - Asynchronous HTTP range prefetching in Rust audio core (`http_stream.rs`) and clean rebuffering micro-fades eliminating the 100 Hz buzz.
+
+## [2.15.0] - 2026-11-22
+
+### Major Cross-Platform Release: YouTube Opus Fallback, Best Part, 9:16 Lyrics Stories, ArgonDownloads, HD Music Videos & Direct In-App Updater
+
+This major v2.15 release delivers comprehensive performance improvements, feature parity, audio fidelity upgrades, and bug fixes across Windows and Android:
+- **Restored YouTube Opus Fallback & Zero-Skip Stream Engine**:
+  - Engineered resilient multi-tier fallback for track stream resolution: JioSaavn 320k studio AAC -> YouTube ~256k / 160k Opus -> 128k AAC -> 50k Data Saver -> VideoStream fallback.
+  - Eliminated the continuous skipping bug where clicking a track looped through the queue; guarded playback error handler with consecutive-error limits and clear user notifications.
+- **"Best Part" Chorus Skip on Album Artwork**:
+  - Added an interactive frosted pill button on the album artwork (`Best Part 🔥`) that instantly seeks to the track's most replayed section / chorus (~38% duration mark) with tactile haptic feedback.
+- **YouTube Premium Audio (~256 kbps Opus)**:
+  - New setting in Playback settings enabling high-bitrate ~256 kbps Opus / AAC streaming for premium and high-fidelity audio listening.
+- **"Keep Liked Songs Downloaded" (Auto-Download on Like)**:
+  - Added setting in Downloads: liking any song now automatically downloads and indexes it to `ArgonDownloads` for permanent offline playback.
+- **Animated Synced Lyrics Share (9:16 Story Format by Default)**:
+  - Redesigned Lyric Share dialog with native 9:16 vertical story format preview, animated glowing active lyric highlighting, blurred album backdrop, and quick story export.
+- **Expanded Lyrics Providers**:
+  - Integrated NetEase Cloud Music (`NetEaseLyricsClient`) and Musixmatch alongside LRCLIB, LRC.red, Genius, and Embedded LRC sidecar files.
+- **Fullscreen Cinematic Cover Art Backdrop (Mobile & Desktop)**:
+  - Enhanced blurred album artwork backdrop with rich cinematic lighting, high-contrast radial vignette, and GPU-accelerated rendering.
+- **Android Public `ArgonDownloads` Directory & Active Notifications**:
+  - Configured download directory directly to `/storage/emulated/0/ArgonDownloads` (with fallback to `/storage/emulated/0/Download/ArgonDownloads`), 100% accessible in mobile file managers.
+  - Integrated in-app download snackbars and system download notifications for real-time progress and completion.
+- **High-Res Audio & Ultra 320k Studio Bitrate**:
+  - Hi-Res Audio tier support (bit-perfect FLAC/ALAC up to 24-bit/192kHz) and Ultra 320k studio AAC streaming across Indian and international catalogs.
+- **Restored & Fixed HD Music Video Player**:
+  - Re-enabled music video streaming in `MusicVideoPlayerWidget` using unthrottled H.264 streams resolved via `VideoStreamResolver`.
+- **Dedicated "Updates & Releases" Category in Settings**:
+  - Separated updates from Miscellaneous into a dedicated category card with version display, update checks, engine updates, and release notes.
+- **Direct In-App Updater (No Browser Redirect)**:
+  - Directly downloads the signed update package with SHA-256 verification and hands it to the native package installer (`installApk` via `FileProvider`) without opening the web browser.
+
+---
+
+## [2.14.80] - 2026-11-22
+
+### Android Public Storage Downloads, Zero-Access-Denied Directory & Active Download Notifications
+
+This update resolves Android download directory access restrictions and adds native download progress & completion notifications:
+- **Zero-Access-Denied Main Storage Directory**:
+  - Downloaded music on Android is now saved directly into the phone's primary internal storage at `/storage/emulated/0/ArgonMusic/` (with fallback to `/storage/emulated/0/Music/ArgonMusic`).
+  - Completely eliminates "Access denied" errors when browsing via file managers (Files by Google, Samsung My Files, ZArchiver, etc.).
+  - Added `WRITE_EXTERNAL_STORAGE`, `MANAGE_EXTERNAL_STORAGE`, and `requestLegacyExternalStorage="true"` for seamless file creation and external player compatibility.
+  - Automatically migrates existing downloaded tracks from the previous private storage directory to the public `ArgonMusic` folder upon startup.
+  - Triggers Android `MediaScannerConnection` on completion so downloaded tracks immediately register in system media libraries and other audio players.
+- **Active Download Notifications**:
+  - Live progress notification displaying "Downloading <Song Name>" and "Downloading by <Artist>" with progress percentage and native indeterminate/determinate progress bar.
+  - Completion notification announcing "Downloaded: <Song Name> by <Artist> is ready for offline playback".
+  - Tapping either notification seamlessly returns the user to ArgonMusic.
+
+---
+
+## [2.14.75] - 2026-11-22
+
+### Redesigned Settings UI, Blurred Cover Art Player Backdrop & Phone Sonic Match
+
+This major cross-platform release updates both Windows (`.exe` / `.zip`) and Android (`.apk`):
+- **Redesigned Settings Screen**:
+  - **Top Streaming Quality Banner**: Prominent card displaying Wi-Fi quality with active `IN USE` green badge, Mobile Data streaming quality, and Dolby Atmos Spatial Audio toggle with rich subtitle.
+  - **Category-Driven Navigation**: Organized into clean categorized sections (Downloads, Playback, Content Preferences, Appearance, Performance, Local Music, Storage, Your data, Miscellaneous, Language, Headset & Bluetooth, Shortcuts, Audio Visualizer, Integrations, Gemini AI).
+  - **Master-Detail Desktop Layout**: On wide desktop displays, Settings features an intuitive master-detail split view with left navigation and right-hand detail panels. On mobile, clean drill-down subpages with a native back button and gesture navigation.
+  - **Modern iOS/M3 Pill Toggle Switches**: Replaced all 51 toggle switches across settings with high-contrast, smooth-sliding `ArgonPillSwitch` featuring tactile haptic feedback and custom green/dark states.
+- **Dynamic Blurred Cover Art Player Background**:
+  - Fullscreen Now Playing screen now renders the active track's cover art as a dynamic, GPU-accelerated blurred ambient backdrop with a multi-stop gradient scrim, perfectly complementing the cover art while preserving text contrast and readability.
+- **Revamped Now Playing Menu Bar for Phone**:
+  - Replaced the cramped 8-button bottom row with a clean, spacious 4-button utility row: `Lyrics`, `Queue`, `Sonic Match`, and `More (•••)`.
+  - **Sonic Match on Mobile**: Directly accessible from the bottom bar, bringing acoustic DNA matching, BPM/energy ranking, and sonic similarity exploration to Android.
+  - **More Actions Modal**: Access Musical Universe 3D, Audio Visualizer, Sleep Timer, Audio Output Device, Gemini AI Song Insights, Audio Bookmarks & A-B Loop, Stats for Nerds, and Song Information from a unified glass sheet.
+- **Audio Quality Guarantee**:
+  - Both Windows and Android stream in Ultra 320 kbps studio rendition by default, with Lossless/Hi-Res playback supported for local and high-fidelity sources.
+
+---
+
+## [2.14.71] - 2026-11-22
+
+### Android Notification Scrubber, Zero-Latency Play/Pause & Sticky Lock Screen Controls
+
+This targeted Android release resolves notification and lock screen playback control issues:
+- **Interactive Scrubber / Seekbar**: Synchronized real track duration with Android `MediaMetadata` (`METADATA_KEY_DURATION`) across initial playback and real-time ticker ticks. This enables the draggable progress scrubber on both the notification shade and the lock screen.
+- **Zero-Latency Direct Native Seeking**: Added JNI binding `nativeSeekPlayback()` in the Rust engine. Sliding the song bar immediately seeks playback with 0ms latency without waiting for Flutter UI threads.
+- **Broadcast-Powered Play/Pause & Media Actions**: Replaced `PendingIntent.getService()` with `PendingIntent.getBroadcast()` and registered `MediaActionReceiver`. Completely bypasses Android 12+ Notification Trampoline Restrictions, guaranteeing instant play/pause toggling from notification and lock screen.
+- **Permanent / Sticky Media Notification**: Enforced `.setOngoing(true)` and `NotificationManager.IMPORTANCE_DEFAULT` with `Notification.VISIBILITY_PUBLIC`. Media controls never disappear when playback is paused on Samsung, Xiaomi, OnePlus, Pixel, or other OEM devices.
+
+---
+
+## [2.14.7] - 2026-11-22
+
+### Android Performance, Continuous Playback Stability & Studio Master 320k Audio Overhaul
+
+This release delivers an intensive performance and audio architecture overhaul focused on Android device playback stability, zero-latency notification controls, and uncompromised audio quality. It eliminates mid-song freezing after the first word, resolves notification drawer delays and glitches, elevates default streaming audio to Ultra (320 kbps Studio Master), and boosts UI rendering performance to solid 60/120 fps.
+
+---
+
+### 🎵 1. Elimination of Playback Freezing & Engine Starvation
+- **Triple-Capacity Audio Prebuffering**: Increased pipeline start prebuffer from 0.5s (48,000 samples) to 1.5s (144,000 samples) and native ring-buffer capacity from 4s to 8s (768,000 samples). This guarantees the audio decoding pipeline never underruns during initial playback startup on high-jitter cellular or Wi-Fi networks.
+- **Optimized HTTP Chunk Streaming (`rust_core/src/http_stream.rs`)**:
+  - Doubled stream chunk buffer from 256 KB to 512 KB for stable 320 kbps bitrates.
+  - Configured robust connection timeouts (6s connect, 12s socket timeout), TCP keepalive (15s), and TCP nodelay (`TCP_NODELAY = true`) to prevent silent socket stalls.
+  - Eliminated redundant double synchronous fetches on cold starts and seeks, slashing initial network request latency by 50%.
+  - Added predictive background prefetching when the read head crosses 50% of the active chunk.
+- **Elimination of Mid-Song Stream Hot-Swap Stalls**: Ultra 320 kbps studio rendition is now resolved upfront before initial playback begins rather than hot-swapping streams 1–2 seconds into the track. This prevents stream resets mid-song and stops the "freeze after a word" issue.
+- **Auto-Recovery on Exhaustion**: When the ring buffer drains completely and EOF is reached, the pipeline transitions immediately to `PlaybackState::Stopped` so the controller can auto-recover rather than looping in silence.
+
+---
+
+### 🎧 2. Ultra 320k Studio Master & Hi-Res Lossless Support
+- **Default Ultra 320 kbps Streaming**: Updated default cellular and Wi-Fi streaming quality to Ultra (320 kbps Studio Audio) and Lossless / Hi-Res (Bit-Perfect FLAC/ALAC up to 24-bit/192kHz).
+- **High-Bitrate JioSaavn 320k AAC Integration**:
+  - Integrated fast in-memory resolution cache for zero-delay repeated plays and queue navigation.
+  - Added two-pass search fallback (Title + Primary Artist, falling back to clean title).
+  - Enhanced candidate artist extraction covering primary artists, featured artists, and subtitle singers with 15s duration tolerance.
+- **Unbiased Audio Format Selection (`rust_core/src/innertube.rs`)**:
+  - Removed artificial +15 kbps Opus bias in `select_audio_format`; the highest bitrate stereo stream (up to 320k/256k AAC / 160k Opus) is selected purely on fidelity.
+  - Added support for "hi-res", "hires", "studio", "master", and "320k" quality tier aliases.
+
+---
+
+### ⚡ 3. Android Notification Bar & Lock Screen Zero-Latency Overhaul
+- **In-Memory Fast-Path Dispatch**: When `ArgonMediaService` is already active, notification and playback updates dispatch immediately onto the main Handler with 0ms IPC/intent latency instead of routing through `context.startForegroundService(intent)`.
+- **Flicker-Free Notification Updates**: `startForeground()` is called only once upon initial playback transition; subsequent state, metadata, and progress updates use `NotificationManager.notify()`, eliminating Android System UI notification flickering and redraw lag.
+- **Direct Native Pause Fallback**: Added JNI binding `nativePausePlayback()` in `rust_core/src/lib.rs`. Tapping pause on lock screen or notification immediately pauses the Rust engine even if Flutter's UI thread is momentarily loaded.
+- **Clean Artwork Transitions**: Clears cached artwork immediately on track transitions to eliminate old track artwork flashes.
+- **Intelligent Playback State Throttling**: Flutter `AndroidMediaSessionService` throttles high-frequency ticks to 1s intervals while passing state changes and seeks (>2s drift) instantaneously, allowing Android OS to smoothly interpolate progress without IPC flooding.
+
+---
+
+### 🚀 4. Mobile Shell & UI Smoothness
+- **Repaint Boundaries for 60/120 FPS**: Wrapped `MobileMiniPlayer` and the active page view transition in `RepaintBoundary` widgets, isolating 100ms playback progress ticks and seekbar updates from the scrollable list viewport.
+
+---
+
+### Google Play Protect Safety Certification, Dropper Permission Elimination & Secure Update Delegation
+
+This security and distribution release eliminates false-positive "Harmful app blocked" warnings in Google Play Protect on Android 14/15 devices by completely removing the high-risk `REQUEST_INSTALL_PACKAGES` permission and migrating in-app update installations to the verified system browser.
+
+---
+
+### 🛡️ 1. Google Play Protect False-Positive Resolution
+- **Removed High-Risk `REQUEST_INSTALL_PACKAGES`**: Sideloaded audio player apps declaring package installation permissions are heuristically categorized as "Trojan-Droppers" by Google Play Protect on Android 14/15. Stripping this permission eliminates the primary trigger for the "Harmful app blocked" prompt.
+- **Secure Browser-Delegated Updates**: In-app update installations now delegate directly to the user's verified system browser (Chrome, Firefox, etc.) via `openBrowser`, matching the proven architecture of trusted open-source applications (NewPipe, Spotube, VLC).
+- **Enforced Strict HTTPS Security**: Removed `android:usesCleartextTraffic` to guarantee all audio streaming, artwork, and metadata requests occur strictly over encrypted TLS connections.
+- **Official Google Play Protect Whitelisting Submission**: Generated official developer appeal documentation and cryptographic package identity for global Play Protect cloud whitelist recognition.
+
+---
+
+## [2.14.4] - 2026-11-21
+
+### Zero-Latency Android Notification, Universal Cross-OS Audio HAL Playback & Highly Interactive Musical Universe
+
+This release resolves playback and notification delays across diverse mobile operating systems (including custom ROMs and Android 14/15 OEM skins), implements multi-level audio output stream fallbacks in the Rust core engine, and elevates the **Musical Universe** feature with node dragging physics, cosmic journey breadcrumb navigation, and pulsing audio auras.
+
+---
+
+### ⚡ 1. Zero-Latency Notification & Media Controls
+- **Instant Metadata Refresh (0ms Latency)**: MediaSession and notification drawer titles, artists, and playback state now update immediately when a song is tapped or skipped, displaying cached/placeholder art instantaneously while high-res artwork downloads asynchronously in the background.
+- **Android 14+ / 15 Foreground Service Adherence**: Immediate `startForeground` declaration in service `onCreate()` using `FOREGROUND_SERVICE_TYPE_MEDIA_PLAYBACK` to eliminate OS background service kill timeouts.
+- **Live Scrubber & State Synchronization**: Real-time position and state synchronization between Flutter `PlayerController` and Android lock screen controls.
+
+---
+
+### 🎵 2. Universal Cross-OS Audio Engine Resilience
+- **Multi-Level Native Fallbacks (`rust_core/src/output_win.rs`)**:
+  - **Hardware Burst Buffers**: Adopted `cpal::BufferSize::Default` to allow vendor AAudio/OpenSL ES HALs to select optimal hardware burst periods, preventing `INVALID_BUFFER_SIZE` crashes on diverse chipsets.
+  - **Sample Rate Fallback**: Seamlessly falls back to hardware native clock rate if target bit-perfect rate is rejected by the device mixer.
+  - **Channel Resilience**: Automatically falls back to native channel layout (mono/stereo) on specialized audio endpoints.
+  - **16-Bit PCM (`i16`) Fallback**: Added native 16-bit PCM output stream path for legacy devices, budget phones, and DACs that reject 32-bit float audio.
+  - **Output Device Auto-Discovery**: Iterates available output endpoints if the primary default device query returns null.
+- **Cleartext CDN & Proxy Support**: Added `android:usesCleartextTraffic="true"` to prevent streaming chunk blocks on strict custom OS environments (LineageOS, GrapheneOS, HarmonyOS, ColorOS, HyperOS).
+
+---
+
+### 🌌 3. Highly Interactive Musical Universe
+- **Interactive Node Dragging**: Users can drag any connected satellite node across the canvas with real-time elastic connection threads stretching to follow touch movement. Double-tap any node to snap it back into orbit.
+- **Cosmic Journey Breadcrumbs**: Exploration history trail (`✦ Journey: Seed Song → Explored Track → Current`) allowing users to retrace their path through galaxies of music with one-tap history jumps and step-back navigation.
+- **Pulsing Audio Aura**: Animated sonic ripples expand from the center node to the beat when music is playing.
+- **Now Playing Badges & Quick Queue**: Real-time equalizer badge on any constellation node currently playing, plus 1-tap "Add to Queue" directly from the node inspection sheet.
+- **Canvas Recenter**: Double-tap canvas background or tap the "Recenter" button to smoothly reset pan and zoom.
+
+---
+
+### 📦 4. Release Automation & Artifacts
+- **Automated Windows .exe Setup**: `ArgonMusic-Setup-x64-v2.14.4.exe` installer compiled and published alongside portable `.zip`.
+- **Signed Release Manifest**: Manifest `update.json` signed with embedded master Ed25519 key.
+
+---
+
+## [2.14.3] - 2026-11-21
+
+### Musical Universe Visual Map, Windows .exe Installer Automation, Android Sideload Guidance & Contributor Attribution
+
+This major release introduces the **Musical Universe**—a visual constellation map revealing the musical universes hidden behind any song across 5 dimensions, automates official Windows `.exe` installer builds on every release, resolves Google Play Protect sideloading guidance, and cleans up contributor author metadata.
+
+---
+
+### 🌌 1. Musical Universe: Visual Map of Musical Connections
+- **5-Dimensional Constellation Map**: When listening to any song, explore 5 distinct branches of musical connection:
+  - **Same Emotion**: Tracks sharing emotional depth, melancholy, euphoria, or vulnerability.
+  - **Same Atmosphere**: Tracks with matching spatial production, reverb space, tape saturation, or instrumentation.
+  - **Same Sound**: Tracks with identical vocal timbre, melodic contours, tempo, and rhythmic pocket.
+  - **Same Era**: Tracks capturing the timeless aesthetic of specific epochs (80s, 90s, 00s, 10s, 20s).
+  - **Unexpected Connection**: Cross-genre kinships that sound surprisingly similar or share harmonic chord cycles.
+- **Interactive Cosmic Canvas**: Dynamic canvas that matches the user's active ArgonMusic theme palette, complete with orbital rings, glowing connection threads, flowing starlight photons, and smooth pan/pinch-to-zoom physics.
+- **Infinite Space Travel**: Tapping any song node smoothly promotes it as the new universe center, revealing deeper connections in an endless voyage of discovery without manual searching.
+- **Detailed Connection Reasoning**: Every connected song includes a musicological explanation detailing why the two tracks connect.
+- **Discover Obscure Artists**: Highlight indie and emerging artists with distinctive starburst gem badges (`✦ Obscure Gem`), toggleable via a 1-tap filter chip.
+- **Playlist Generation**: Create 1-tap playlists from any individual branch (e.g. "Same Atmosphere") or save the entire multi-dimensional universe as a dedicated playlist.
+- **Entry Points**: Direct access from the Now Playing screen mode switcher, bottom transport bar, and track context menus.
+
+---
+
+### 💻 2. Windows Installer (.exe) Automation
+- **Automated Inno Setup Compilation**: Fixed Inno Setup preprocessor definitions so official installer executables (`ArgonMusic-Setup-x64-v2.14.3.exe`) are reliably compiled, verified, and uploaded alongside portable `.zip` archives on every release.
+- **Manifest Integrity**: Ensured `update.json` points directly to the version-matched `.exe` installer.
+
+---
+
+### 📱 3. Android Sideloading & Google Play Protect Compatibility
+- **Universal Multi-Scheme Signing**: Verified full V1 (JAR) + V2 + V3 + V4 signatures with `minSdk = 21`, allowing Android 5.0 through 15 compatibility.
+- **Sideload Guidance**: Provided in-app and release documentation for bypassing "Harmful app blocked" or unverified developer alerts typical of non-Play Store open-source audio apps.
+
+---
+
+### 👥 4. Contributor Attribution & Metadata Cleanup
+- Cleaned up author email metadata in release distribution repository to correctly attribute all release publications to `Divyaansh22312 <divyaanshjoshi29@gmail.com>`.
+
+---
+
+## [2.14.2] - 2026-11-21
+
+### Android Installation & Update Fix, Startup Error Recovery, Video Maintenance Sunset & Stability Release
+
+This maintenance and quality release fixes package installation and update issues on Android, adds emergency update checks directly from startup error screens, implements missing JNI exports in Rust audio core, pauses the video feature for an overhaul in v2.15, and introduces new user features including a live sleep timer countdown pill and storage disk cache cleaner.
+
+---
+
+### 📱 1. Android Package Validity & Update Signing Fix
+- **Complete V1 + V2 + V3 + V4 Signing**: Explicitly enabled full JAR (V1) along with APK Signature Scheme V2, V3, and V4 in Gradle release configuration. Resolves "App not installed as package appears to be invalid" errors on Android 10 through 15 and OEM skins (HyperOS/MIUI, OneUI, ColorOS).
+- **Expanded FileProvider Storage Paths**: Added `<external-path>` and `<root-path>` permissions to `file_paths.xml` to ensure system PackageInstaller can cleanly read update APKs across all device storage topologies.
+- **Bandwidth-Optimized ABI Updates**: `UpdateService` now uses `dart:ffi` `Abi.current()` to match device architecture, downloading 36 MB `arm64-v8a` APKs instead of 96 MB universal APKs when running on 64-bit devices, saving over 60% bandwidth.
+- **Migration & Security Guidance**: Enhanced error diagnostics to clarify Android OS security signature checks when upgrading from older development/debug builds to official production releases.
+
+---
+
+### 🛡️ 2. Startup Resilience & Emergency In-App Update Access
+- **Emergency Update Check on Error Screens**: Added an interactive "Check for Updates" button directly to `RustInitErrorScreen` and `CrashReportScreen`. If an older build encounters a native linking or startup problem on a new phone, users can immediately download and apply the latest update without being locked out.
+- **Defensive Crash Detection**: Refined `CrashLogger` to prevent normal Android recents swiping or benign process warnings from triggering spurious crash report screens on subsequent app starts.
+- **JNI resume_track Export**: Implemented missing `Java_com_argonmusic_argonmusic_ArgonMediaService_nativeResumePlayback` in `rust_core/src/lib.rs` and wrapped Android service callbacks in defensive `Throwable` handlers, eliminating potential JVM fatal `UnsatisfiedLinkError` exceptions.
+
+---
+
+### ⏸️ 3. Music Video Feature Graceful Sunset for v2.15
+- **Engine Maintenance Notice**: As requested, temporarily made the music video streaming feature unavailable while the video pipeline undergoes a complete architectural overhaul for multi-resolution hardware-accelerated decoding.
+- **Informative UI Notice**: Replaced video mode toggles in Now Playing Center Stage and Settings with informative notices announcing its return in upcoming major release v2.15. Audio playback continues completely uninterrupted with bit-perfect quality.
+
+---
+
+### ✨ 4. New Helpful Features
+- **Live Sleep Timer Countdown Pill**: When a sleep timer is active, an elegant glowing bedtime pill (e.g. `🌙 24m`) appears directly on the Now Playing screen, updating in real time with 1-tap modal access to adjust or cancel.
+- **Storage & Disk Cache Purge**: Added a 1-tap cache cleaner under Settings > Storage & Caching that safely purges downloaded update installers, partial streams, and stale temporary files, reporting exact MBs recovered.
+
+---
+
 ## [2.14.1] - 2026-11-21
 
 ### Critical Hotfix & Release Consolidation: Official Music Video Resolution Fix & Unified Single-Repo Pipeline

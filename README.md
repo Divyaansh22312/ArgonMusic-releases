@@ -1,23 +1,24 @@
 <div align="center">
 
-<img src="assets/showcase/hero_banner.png" alt="ArgonMusic â€” Pure sound, zero ads. Built for Windows & Android." width="100%" />
+<img src="docs/showcase/hero_banner.png" alt="ArgonMusic — Pure sound, zero ads. Built for Windows & Android." width="100%" />
 
 <br />
 
 # ArgonMusic
 
-**A fast, distraction-free, ad-free music player for Windows & Android â€” powered by a custom Rust audio engine.**
+**A fast, distraction-free, ad-free music player for Windows & Android — powered by a custom Rust audio engine.**
 
 [![Latest Release](https://img.shields.io/github/v/release/Divyaansh22312/ArgonMusic-releases?label=Latest%20Release&color=a855f7&style=for-the-badge)](https://github.com/Divyaansh22312/ArgonMusic-releases/releases/latest)
-[![Platforms](https://img.shields.io/badge/Platforms-Windows%20%7C%20Android-1e293b?style=for-the-badge)](#downloads--installation)
+[![Version](https://img.shields.io/badge/Version-v3.5.0-36C98A?style=for-the-badge)](https://github.com/Divyaansh22312/ArgonMusic-releases/releases/latest)
+[![Platforms](https://img.shields.io/badge/Platforms-Windows%20%7C%20Android%20%7C%20Android%20TV-1e293b?style=for-the-badge)](#downloads--installation)
 [![Engine](https://img.shields.io/badge/Audio%20Core-Rust%20Bit--Perfect-059669?style=for-the-badge)](#audiophile-rust-audio-engine)
 [![Privacy](https://img.shields.io/badge/Ads%20%26%20Tracking-Zero-0f172a?style=for-the-badge)](#about-argonmusic)
 [![Website](https://img.shields.io/badge/Website-argonmusic.vercel.app-6366f1?style=for-the-badge)](https://argonmusic.vercel.app)
 
-[About](#about-argonmusic) â€¢
-[Screenshots](#screenshots) â€¢
-[Features](#key-features) â€¢
-[Downloads](#downloads--installation) â€¢
+[About](#about-argonmusic) •
+[Screenshots](#screenshots) •
+[Features](#key-features) •
+[Downloads](#downloads--installation) •
 [Support](#support--links)
 
 </div>
@@ -43,10 +44,10 @@ Whether you are streaming online, syncing your self-hosted **Subsonic / Navidrom
 ## Screenshots
 
 <p align="center">
-  <img src="assets/showcase/ss1_bit_perfect_no_ads.png" alt="Free and zero ads â€” Bit-Perfect Rust Audio Engine" width="24%" />
-  <img src="assets/showcase/ss2_ai_mixes_discovery.png" alt="AI Mixes and HumSearch" width="24%" />
-  <img src="assets/showcase/ss3_lyrics_video_story.png" alt="Word-Synced Lyrics, 1080p Music Videos and Story Studio" width="24%" />
-  <img src="assets/showcase/ss4_themes_audio_lab.png" alt="Signature Themes and Argon Audio Lab" width="24%" />
+  <img src="docs/showcase/ss1_bit_perfect_no_ads.png" alt="Free and zero ads — Bit-Perfect Rust Audio Engine" width="24%" />
+  <img src="docs/showcase/ss2_ai_mixes_discovery.png" alt="AI Mixes and HumSearch" width="24%" />
+  <img src="docs/showcase/ss3_lyrics_video_story.png" alt="Word-Synced Lyrics, 1080p Music Videos and Story Studio" width="24%" />
+  <img src="docs/showcase/ss4_themes_audio_lab.png" alt="Signature Themes and Argon Audio Lab" width="24%" />
 </p>
 
 ---
@@ -56,9 +57,9 @@ Whether you are streaming online, syncing your self-hosted **Subsonic / Navidrom
 ### Audiophile Rust Audio Engine
 - **Bit-Perfect Hardware Output**: Bypasses OS kernel mixers via **WASAPI Exclusive** (Windows) and **AAudio** low-latency paths (Android), verified in real time by the **Audio Signal Path** inspector.
 - **32-Bit Float & TPDF Dither**: IEEE 754 floating-point internal DSP with optional 16-bit TPDF triangular dither and **Rubato** 256-tap sinc resampling.
-- **Parametric EQ & AutoEQ**: 7-band parametric biquad equalizer (`60 Hz` â€“ `15 kHz`) with genre presets, AutoEQ headphone profiles, and automatic bypass when Bit-Perfect mode is enabled.
+- **Parametric EQ & AutoEQ**: 7-band parametric biquad equalizer (`60 Hz` – `15 kHz`) with genre presets, AutoEQ headphone profiles, and automatic bypass when Bit-Perfect mode is enabled.
 - **3D Spatial Audio**: Binaural crossfeed delay network, room reflection modeling, and headphone virtualizer.
-- **Gapless, Crossfade & Normalization**: Sample-accurate gapless playback, album-aware crossfade (0â€“12s), skip silence, and **EBU R128** loudness normalization.
+- **Gapless, Crossfade & Normalization**: Sample-accurate gapless playback, album-aware crossfade (0–12s), skip silence, and **EBU R128** loudness normalization.
 - **Argon Audio Lab** *(Only for Professionals)*: Signal-chain node editor, live FFT spectrum & buffer/Xrun telemetry, custom WAV room convolution IR loader, blind **ABX** testing, and shareable JSON presets.
 
 ### Stream, Offline & Local Lossless
@@ -73,19 +74,21 @@ Whether you are streaming online, syncing your self-hosted **Subsonic / Navidrom
 - **Explore, Genre Explorer & Guess The Track**: Trace interactive genre-to-artist maps, test your ears in the **Guess The Track** audio quiz, and rediscover **Forgotten Gems**.
 
 ### Music Videos, Synced Lyrics & Creative Sharing
-- **Official 1080p / 720p Music Videos**: Switch seamlessly between Song, Video, Visualizer, and Lyrics inside Now Playing with micro-synced audio handoff.
-- **Millisecond Word-Synced Lyrics**: Karaoke-style word and line highlighting powered by **TTML**, **LRCLIB**, and embedded ID3 tags.
+- **Official 1080p / 720p & Fullscreen Music Videos**: Switch seamlessly between Song, Video (with edge-to-edge Fullscreen & transport scrubber), Visualizer, and Lyrics inside Now Playing with micro-synced audio handoff.
+- **Millisecond Word-Synced Lyrics**: Karaoke-style word and line highlighting powered by **TTML**, **LRCLIB**, and embedded ID3 tags — with matching smooth expressive animations across **Android & Windows** plus an animated under-title Minimalist ticker.
 - **HoloDeck 3D, Live Covers & Pixel Shift**: Gyroscope-tilted 3D artwork with spring physics, looping **Live Animated Cover Arts**, and tile-shattering **Pixel Shift** transitions.
 - **Argon Story Studio & QR Connect**: Export 9:16 animated lyric-video stories (`.mp4`) with mood tags and QR badges directly to Instagram Stories, or beam tracks and playlists across devices with **Argon QR Connect**.
 
 ### Signature Themes & Personal Space
-- **Themes Built for Every Mood**: **Neon Pulse** (`#09090F` + `#A855F7`), **Royal Gold** (burgundy + `#D4AF37`), **Pure Minimal** (crisp high-contrast), **Liquid Glass**, **Cinematic Focus Mode**, **Cover Studio**, and **Battery Saver Mode**.
-- **Personal Music Space**: **Argon Identity**, **Music Diary** (attach personal notes to songs), **Monthly Music Story**, **Album Relationship Scores**, and **Argon Achievements**.
+- **Themes Built for Every Mood**: **Obsidian Bloom** (`#071A14` + `#36C98A` animated botanical forest canopy & emerald glow), **Midnight OLED**, **Argon**, **Neon Synth**, **Twilight Pulse**, **Royal Gold**, **Light Ivory**, **Liquid Glass**, and **Cinematic Focus Mode** — with matching Android notification & lock-screen tinting.
+- **Personal Music Space**: **Argon Identity**, **Argon Replay** (skip-filtered active listening insights), **Music Diary**, **Monthly Music Story**, **Album Relationship Scores**, and **Argon Achievements**.
 
-### Native Windows & Android Extras
-- **Windows Desktop Widgets**: Floating borderless overlays for animated 3-line synced lyrics, rotating vinyl + 360Â° radial visualizer, and orbital Now Playing hub.
-- **Discord Rich Presence**: Live listening status on **both Windows & Android** with Incognito toggle.
-- **Android Widgets, Car Mode & Sleep Timer**: Home screen playback widgets, oversized **Car Mode** controls, headset double-tap play/pause support, and **Gentle Fade** sleep timer.
+### Native Windows, Android & Android TV Extras
+- **Android TV / Google TV 10-Foot Edition**: Native Leanback launcher & D-pad focus UI for Home, Top-Result Search, Artist Albums, Library, Now Playing Stage + Live Lyrics, Music Videos, and Bit-Perfect DAC settings.
+- **Listen Together**: Synced real-time group listening sessions over public MetroProto WebSocket relay or nearby Wi-Fi LAN discovery.
+- **Windows Desktop Widgets**: Floating borderless overlays for animated 3-line synced lyrics, rotating vinyl + 360° radial visualizer, and orbital Now Playing hub.
+- **Discord Rich Presence**: Live listening status on **both Windows & Android** (Gateway v10 + resume) with Incognito toggle.
+- **Android Home Widgets, Car Mode & Sleep Timer**: 3 Material home screen widgets (**4x1 Bar**, **3x1 Pill**, **4x2 Stage**), oversized **Car Mode** controls, headset double-tap play/pause support, and **Gentle Fade** sleep timer.
 
 ---
 
@@ -97,8 +100,8 @@ All official Windows and Android builds are published on the [**Releases page**]
 | :--- | :--- | :--- |
 | **Windows 10 / 11 (x64)** | `ArgonMusic-Setup-x64-v*.exe` | Recommended Inno Setup installer |
 | **Windows 10 / 11 (x64)** | `ArgonMusic-v*-Windows-x64-Portable.zip` | Extract & run anywhere, no installation needed |
-| **Android (API 26â€“36)** | `ArgonMusic-v*-arm64-v8a.apk` | Recommended for modern 64-bit Android phones |
-| **Android (API 26â€“36)** | `ArgonMusic-v*-universal.apk` | Universal APK compatible with all Android ABIs |
+| **Android (API 26–36)** | `ArgonMusic-v*-arm64-v8a.apk` | Recommended for modern 64-bit Android phones |
+| **Android (API 26–36)** | `ArgonMusic-v*-universal.apk` | Universal APK compatible with all Android ABIs |
 | **Android (Other ABIs)** | `armeabi-v7a.apk` / `x86_64.apk` | Legacy 32-bit ARM and emulator/x86_64 builds |
 
 ### Security & Integrity
@@ -112,4 +115,4 @@ All official Windows and Android builds are published on the [**Releases page**]
 - **Website**: [argonmusic.vercel.app](https://argonmusic.vercel.app)
 - **Latest Releases**: [GitHub Releases](https://github.com/Divyaansh22312/ArgonMusic-releases/releases)
 - **Changelog**: [CHANGELOG.md](CHANGELOG.md)
-- **Support Development**: Scan or open [donate_upi.jpeg](Donate_UPI.jpeg) to support ArgonMusic development.
+- **Support Development**: Scan or open [donate_upi.jpeg](app/assets/images/donate_upi.jpeg) to support ArgonMusic development.
