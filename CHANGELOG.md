@@ -2,6 +2,22 @@
 
 All notable changes to the ArgonMusic project are documented in this file.
 
+## [3.5.1] - 2026-12-02
+
+### Android Bit-Perfect USB DAC Output Fix, Smart Song vs Artist Search Detection, Mobile Discord RPC Fix & Clean Listen Together UI
+- **Android Bit-Perfect USB DAC Sample-Rate & Format Fix (`AndroidAudioBridge.kt`, `output_win.rs`, `pipeline.rs`, `player_controller.dart`)**:
+  - Fixed external USB DACs (such as Onix Alpha XI1 on OnePlus / ColorOS / Android 14+) staying locked at 384 kHz in Bit-Perfect mode: `cpal`/Oboe opened a `Shared` `f32` stream (`ENCODING_PCM_FLOAT`), which failed Android's `AudioMixerAttributes` format matching and forced audio through the OEM AudioFlinger mixer.
+  - Added a direct JNI-backed Android `AudioTrack` USB DAC backend (`AndroidAudioBridge.kt` + `android_audio` in `output_win.rs`) that opens `AudioTrack` with the exact `AudioFormat` (`PCM_16BIT`, `PCM_24BIT_PACKED`, `PCM_32BIT`, or `PCM_FLOAT`) and `AudioMixerAttributes.MIXER_BEHAVIOR_BIT_PERFECT` registered on the USB `AudioDeviceInfo` (`setPreferredDevice`), plus `AudioDeviceCallback` hot-plug detection and honest `SignalPathInfo` reporting when the device HAL does not grant bit-perfect mode.
+  - Enabled immediate re-application when toggling Bit-Perfect Mode in Settings / TV Shell, lossless stream support for Subsonic/local extensions, and accurate Android output mode labels.
+- **Smart Search Intent Detection (`SearchRelevanceRanker`, `YouTubeMusicProvider`, `SearchScreen`, `TvShell`)**:
+  - Fixed searches for songs (including `"<Song> <Artist>"`, `"<Artist> <Song>"`, `"<Song> by <Artist>"`, and song titles shared with small channels or Single releases) incorrectly promoting an Artist card as the Top Result.
+  - Added YouTube Music unfiltered Top Result card shelf intent hints (`parseUnfilteredTopResultHint`), compound song+artist matching, audience-aware tie-breaking (`detectSearchIntent`), and Song-first section ordering across mobile, desktop, and Android TV.
+- **Mobile Discord Rich Presence Login & Token Fix (`DiscordAndroidGateway`, `DiscordLoginDialog`, `DiscordRpcService`)**:
+  - Fixed `"Invalid Discord token"` (Gateway close 4004) after WebView login caused by double-JSON-encoded quotes/backslashes returned by Android `evaluateJavascript` and premature capture of non-token `Authorization` headers.
+  - Added multi-layer JSON unwrapping & automatic healing for saved tokens (`normalizeToken`), strict Discord user-token format validation (`looksLikeUserToken`), `/users/@me` REST pre-verification (`verifyTokenRest`), restored hidden-iframe `localStorage` fallback, and ensured tokens are only persisted after Gateway connection succeeds.
+- **Clean Listen Together UI (`ListenTogetherModal`, `ListenTogetherService`)**:
+  - Removed exposed relay hostnames, local IP/port clutter (`192.168.x.x:8088`), and raw WebSocket URL fields from the Listen Together sheet and active session header while keeping online and local Wi-Fi room sync seamless.
+
 ## [3.5.0] - 2026-12-01
 
 ### Android TV Edition, Obsidian Bloom Theme, Listen Together Over Internet, Bit-Perfect DAC Rate Fix, Fullscreen MV & Insights Overhaul

@@ -9,7 +9,7 @@
 **A fast, distraction-free, ad-free music player for Windows & Android — powered by a custom Rust audio engine.**
 
 [![Latest Release](https://img.shields.io/github/v/release/Divyaansh22312/ArgonMusic-releases?label=Latest%20Release&color=a855f7&style=for-the-badge)](https://github.com/Divyaansh22312/ArgonMusic-releases/releases/latest)
-[![Version](https://img.shields.io/badge/Version-v3.5.0-36C98A?style=for-the-badge)](https://github.com/Divyaansh22312/ArgonMusic-releases/releases/latest)
+[![Version](https://img.shields.io/badge/Version-v3.5.1-36C98A?style=for-the-badge)](https://github.com/Divyaansh22312/ArgonMusic-releases/releases/latest)
 [![Platforms](https://img.shields.io/badge/Platforms-Windows%20%7C%20Android%20%7C%20Android%20TV-1e293b?style=for-the-badge)](#downloads--installation)
 [![Engine](https://img.shields.io/badge/Audio%20Core-Rust%20Bit--Perfect-059669?style=for-the-badge)](#audiophile-rust-audio-engine)
 [![Privacy](https://img.shields.io/badge/Ads%20%26%20Tracking-Zero-0f172a?style=for-the-badge)](#about-argonmusic)
