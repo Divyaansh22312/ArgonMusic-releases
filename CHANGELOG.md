@@ -2,6 +2,30 @@
 
 All notable changes to the ArgonMusic project are documented in this file.
 
+## [3.6.0] - 2026-12-02
+
+### Replay 26, Argon Festive & Royal Aurum Themes, Library & Album Redesign, Search History, LyricsPlus, Smart Best Part, Song Credits & Dedicated argon_tv Build
+- **ArgonMusic Year Replay (`Replay26Screen`, `AppDatabase`, `YouTubeMusicProvider`)**:
+  - Built a fullscreen interactive multi-slide **Replay 26** story experience matching every card (Intro cover collage, Listening Time concentric rings, Biggest Day 12-month heatmap, Listening Rhythm 24-hour clock & persona, Top Genres, Top Artist Reveal, Top Artists 1–5, Song of the Year, Rest of Top Songs, Albums You Lived In, Explored counts, Month-by-Month carousel, and Summary Poster export).
+  - Automatically loads **YouTube Music** listening stats when signed in with Google and uses **ArgonMusic** on-device listening analytics otherwise, playing the **Best Part** of each slide's song (including resolving top tracks for Top Artist slides).
+- **Themes Overhaul (`ArgonTheme`, `ArgonShellBackdrop`, `HoverSeekSlider`, `EqualizerBars`)**:
+  - Removed the Neon (`Neon Pulse` / `Neon Synth`) theme cleanly across desktop, mobile, onboarding, and Android TV.
+  - Added **Argon Festive** (`#160709` / `#E5394F` / `#FF7180` / Snow White) featuring background snowfall ambience, frosted winter glass cards, red-and-white album art glow, snowflake seekbar indicator, winter Now Playing, red/white volume slider, Christmas equalizer bars, and snowy navigation accents.
+  - Added **Royal Aurum** (`#160509` burgundy wine + champagne gold `#E6C16E`) featuring Velvet Motion gradient animation, floating Gold Dust particles, Ruby Glow reactive album lighting with thin gold artwork outline, configurable Liquid Glass intensity (`Low`/`Medium`/`High`), Royal Equalizer, champagne seekbar, dark glass gold circular controls, gold active tab underlines, and 5 configurable effect toggles in Settings.
+  - Updated the app logo, Android mipmap icons, TV banner, and multi-resolution Windows `.ico` to the **Festive AM Snowfall Icon**.
+- **Library, Album Details, Search History, Artist Deduplication & Recommended Playlist Covers**:
+  - Redesigned **Library** with swipeable Listening Experience & Top Song / Replay 26 gradient cards and crisp Downloads / Local Music / Liked Songs navigation rows.
+  - Polished **Album Details** (`DetailScreen`) with centered rounded album artwork, `"Album • Year • Tracks • Duration"` summary, and centered Shuffle / Play pill / Save action bar.
+  - Added YouTube/Library/Addons scope tabs and rich vertical **Recent searches** history with covers, metadata subtitles, Clear All, and per-item remove (`×`), plus canonical artist deduplication (`deduplicateCanonicalArtists`) so searching an artist surfaces the main verified artist first.
+  - Populated **Recommended Playlists** on Home with authentic YouTube Music playlist cover artwork.
+- **LyricsPlus, Smart Best Part & Song Info Credits**:
+  - Added **LyricsPlus** V2 client (`LyricsPlusClient`) supporting word-synced (`syllabus`/`pills`), line-synced lyrics, Chorus `songParts`, and songwriter credits.
+  - Upgraded **Best Part** (`BestPartService`) to jump to detected Chorus/Hook timestamps instead of a hardcoded fixed percentage.
+  - Expanded **Song Information** (`SongInfoDialog`) with Album, Release Date, Performed by, Produced by, Written by, and Copyright / Label credits.
+- **Discord RPC Fixes & Android TV APK**:
+  - Fixed Windows Named Pipe `SET_ACTIVITY` schema compatibility and automatic pipe/Gateway reconnect recovery (`DiscordRpcService`, `DiscordAndroidGateway`, `discord_rpc.rs`).
+  - Added dedicated signed Android TV release artifact `ArgonMusic-v3.6.0-argon_tv.apk`.
+
 ## [3.5.1] - 2026-12-02
 
 ### Android Bit-Perfect USB DAC Output Fix, Smart Song vs Artist Search Detection, Mobile Discord RPC Fix & Clean Listen Together UI
