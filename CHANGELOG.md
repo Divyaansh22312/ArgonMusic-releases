@@ -2,6 +2,23 @@
 
 All notable changes to the ArgonMusic project are documented in this file.
 
+## [3.7.1] - 2026-12-06
+
+### Smooth 60fps Music Video Playback, Constellation Ambient Desktop Display, Mobile Live Lyrics Widget, Editorial Studio UI & Stability Fixes
+- **Smooth Hardware-Accelerated Music Video Fix (`MusicVideoPlayerWidget`, `main.dart`)**:
+  - Eliminated the ~5 fps stuttering seek loop caused by comparing stale 500ms-polled `vc.value.position` against the 50ms audio master clock without seek cooldown.
+  - Switched drift monitoring to live native `vc.position` polling at a calm 1.5s interval with 2-sample hysteresis, 4-second automatic seek cooldown, buffering skip guards, `RepaintBoundary` isolation, and preview-then-commit scrub/offset sliders.
+  - Restored Windows `MFT:d3d=11` zero-copy hardware decoding, `dav1d` AV1 fallback, and `fastSeek: true` in `fvp.registerWith`, and eliminated redundant 20 Hz parent rebuild callbacks.
+- **Desktop Constellation Ambient & Lock-Screen Display (`ConstellationAmbientScreen`, `ConstellationLyricsEngine`)**:
+  - Added a fullscreen ambient lock-screen & live lyric constellation visualizer featuring flowing velvet abstract backdrops (`Crimson Velvet`, `Dynamic Album Art`, `Midnight Obsidian`, `Royal Noir`), luminous audio-reactive white perimeter edge glow, classic serif date/clock header, subtle uppercase artist/track watermark, bottom-right cover thumbnail, translucent glass Lock Card mode, and a geometric white constellation web with gliding crosshair reticle synced word-by-word (native word sync + weighted LRC interpolation).
+  - Accessible from the Desktop Bottom Player Bar, Now Playing actions menu, and Settings → Windows Desktop Widgets.
+- **Mobile Live Synced Lyrics Home Screen Widget (`ArgonLyricsWidgetProvider`, `AndroidMediaSessionService`, `PlayerController`)**:
+  - Added a resizable 4×2 Android home screen widget (`ArgonMusic Live Lyrics`) displaying real-time previous, active, and upcoming synced lyric lines alongside rounded album artwork and direct transport controls (Previous / Play-Pause / Next) with zero-overhead delta deduplication and zero background work after app close.
+- **Editorial Studio UI Style (`EditorialStudioNowPlaying`, `ArgonBottomPlayerBar`, `MobileMiniPlayer`, `SettingsScreen`)**:
+  - Added a cohesive **Editorial Studio** interface style featuring Swiss archival typography, matte charcoal/cream architectural hairline surfaces, a rotating grooved vinyl-and-sleeve deck, hardware signal telemetry strip, live 2-line editorial lyric ticker, and quick 4-style Interface Style switcher (`Argon Glass`, `Editorial Studio`, `Minimalist Focus`, `Cinematic Focus`) in Settings.
+- **App-Wide Stability & Resource Fixes**:
+  - Added deterministic `VideoStreamResolver.closeServer()` teardown on app exit, idempotent shutdown guard in `main.dart`, 6× lower idle FFI polling in `PlayerController` when paused/stopped, `MobileShell` video-mode reset on Back/Esc close, and temporary scaled bitmap recycling in `ArgonWidgetProvider`.
+
 ## [3.7.0] - 2026-12-05
 
 ### PATCH_FIXES_2 Complete: Themes & Typography Polish, Strictly In-App Updates, Clean Exit Reliability, Synced Lyrics Overhaul, Audio-Master-Clock Music Video, Argon TV 10-Foot UI, Genre Universe Map, Mixes & Full QA

@@ -1,64 +1,64 @@
 {
   "manifest": {
-    "latest_version": "3.7.0",
-    "build_number": 73,
+    "latest_version": "3.7.1",
+    "build_number": 74,
     "min_supported_version": "2.0.0",
-    "published_at": "2026-12-05T10:29:40.272Z",
+    "published_at": "2026-12-05T19:15:51.651Z",
     "release_notes": {
-      "en": "### What's New in ArgonMusic v3.7.0\n\n• **Genre Universe Map & Explore Discovery**: Interactive single-painter 60fps galaxy map with sourced genre families, SQLite cache, wheel/pinch zoom, D-pad navigation, Surprise Me, My Universe, and Find Path.\n• **Argon TV 10-Foot Leanback UI**: Dedicated signed `argon_tv` APK with official ArgonMusic TV banner, 1080p/4K typography, high-contrast D-pad focus rail, media key support, and playback-only wake-lock.\n• **Audio-Master-Clock Music Video & Synced Lyrics Overhaul**: Muted video follower synchronized to the Rust audio master clock (Auto / 360p / 480p / 720p / 1080p / Data Saver + -500..+500ms A/V sync offset) plus centered, RTL/script-aware Synced Lyrics.\n• **Strictly In-App Updates, Clean Exit & Mixes**: Direct Ed25519/SHA-256 verified in-app updates, deterministic zero-lingering-process exit on Windows & Android, Mixes rebrand, and 625/625 QA suite pass.",
-      "hi": "### What's New in ArgonMusic v3.7.0\n\n• **Genre Universe Map & Explore Discovery**: Interactive single-painter 60fps galaxy map with sourced genre families, SQLite cache, wheel/pinch zoom, D-pad navigation, Surprise Me, My Universe, and Find Path.\n• **Argon TV 10-Foot Leanback UI**: Dedicated signed `argon_tv` APK with official ArgonMusic TV banner, 1080p/4K typography, high-contrast D-pad focus rail, media key support, and playback-only wake-lock.\n• **Audio-Master-Clock Music Video & Synced Lyrics Overhaul**: Muted video follower synchronized to the Rust audio master clock (Auto / 360p / 480p / 720p / 1080p / Data Saver + -500..+500ms A/V sync offset) plus centered, RTL/script-aware Synced Lyrics.\n• **Strictly In-App Updates, Clean Exit & Mixes**: Direct Ed25519/SHA-256 verified in-app updates, deterministic zero-lingering-process exit on Windows & Android, Mixes rebrand, and 625/625 QA suite pass.",
-      "es": "### What's New in ArgonMusic v3.7.0\n\n• **Genre Universe Map & Explore Discovery**: Interactive single-painter 60fps galaxy map with sourced genre families, SQLite cache, wheel/pinch zoom, D-pad navigation, Surprise Me, My Universe, and Find Path.\n• **Argon TV 10-Foot Leanback UI**: Dedicated signed `argon_tv` APK with official ArgonMusic TV banner, 1080p/4K typography, high-contrast D-pad focus rail, media key support, and playback-only wake-lock.\n• **Audio-Master-Clock Music Video & Synced Lyrics Overhaul**: Muted video follower synchronized to the Rust audio master clock (Auto / 360p / 480p / 720p / 1080p / Data Saver + -500..+500ms A/V sync offset) plus centered, RTL/script-aware Synced Lyrics.\n• **Strictly In-App Updates, Clean Exit & Mixes**: Direct Ed25519/SHA-256 verified in-app updates, deterministic zero-lingering-process exit on Windows & Android, Mixes rebrand, and 625/625 QA suite pass."
+      "en": "### What's New in ArgonMusic v3.7.1\n\n• **Silky-Smooth Hardware Music Video Playback**: Fixed the ~5 fps stuttering seek storm by switching drift sync to live native video timestamps with hysteresis, seek cooldown, Windows MFT:d3d=11 hardware decoding, fastSeek, and zero redundant UI rebuilds.\n• **Desktop Constellation Ambient Display**: New fullscreen ambient lock-screen & lyric constellation visualizer with flowing crimson/dynamic velvet backgrounds, glowing perimeter bezel light, classic serif clock, glass Lock Card, and a geometric white constellation lyric web with gliding crosshair reticle.\n• **Android Live Synced Lyrics Home Widget**: New resizable 4x2 home screen widget showing live previous, active, and upcoming synced lyric lines with cover art and playback controls.\n• **Editorial Studio UI Style & Stability Fixes**: New Editorial Studio interface style (spinning vinyl sleeve deck, Swiss serif typography, architectural hairline bar & mini-player) plus clean HLS server shutdown, lower idle CPU polling, and mobile/Android fixes.",
+      "hi": "### What's New in ArgonMusic v3.7.1\n\n• **Silky-Smooth Hardware Music Video Playback**: Fixed the ~5 fps stuttering seek storm by switching drift sync to live native video timestamps with hysteresis, seek cooldown, Windows MFT:d3d=11 hardware decoding, fastSeek, and zero redundant UI rebuilds.\n• **Desktop Constellation Ambient Display**: New fullscreen ambient lock-screen & lyric constellation visualizer with flowing crimson/dynamic velvet backgrounds, glowing perimeter bezel light, classic serif clock, glass Lock Card, and a geometric white constellation lyric web with gliding crosshair reticle.\n• **Android Live Synced Lyrics Home Widget**: New resizable 4x2 home screen widget showing live previous, active, and upcoming synced lyric lines with cover art and playback controls.\n• **Editorial Studio UI Style & Stability Fixes**: New Editorial Studio interface style (spinning vinyl sleeve deck, Swiss serif typography, architectural hairline bar & mini-player) plus clean HLS server shutdown, lower idle CPU polling, and mobile/Android fixes.",
+      "es": "### What's New in ArgonMusic v3.7.1\n\n• **Silky-Smooth Hardware Music Video Playback**: Fixed the ~5 fps stuttering seek storm by switching drift sync to live native video timestamps with hysteresis, seek cooldown, Windows MFT:d3d=11 hardware decoding, fastSeek, and zero redundant UI rebuilds.\n• **Desktop Constellation Ambient Display**: New fullscreen ambient lock-screen & lyric constellation visualizer with flowing crimson/dynamic velvet backgrounds, glowing perimeter bezel light, classic serif clock, glass Lock Card, and a geometric white constellation lyric web with gliding crosshair reticle.\n• **Android Live Synced Lyrics Home Widget**: New resizable 4x2 home screen widget showing live previous, active, and upcoming synced lyric lines with cover art and playback controls.\n• **Editorial Studio UI Style & Stability Fixes**: New Editorial Studio interface style (spinning vinyl sleeve deck, Swiss serif typography, architectural hairline bar & mini-player) plus clean HLS server shutdown, lower idle CPU polling, and mobile/Android fixes."
     },
     "mandatory": false,
     "platforms": {
       "windows": {
-        "installer_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.7.0/ArgonMusic-Setup-x64-v3.7.0.exe",
-        "portable_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.7.0/ArgonMusic-v3.7.0-Windows-x64-Portable.zip",
-        "size": 29596652,
-        "sha256": "f1565e3bc5704a78aa54c1e4e76937b198109503338e4323ee79c6e8627c9f0e"
+        "installer_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.7.1/ArgonMusic-Setup-x64-v3.7.1.exe",
+        "portable_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.7.1/ArgonMusic-v3.7.1-Windows-x64-Portable.zip",
+        "size": 29646895,
+        "sha256": "a7ae3809bb325583d249125e90d3d662a4264adbeed0bf948d6bc281ce0836d3"
       },
       "android": {
-        "universal_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.7.0/ArgonMusic-v3.7.0-universal.apk",
-        "universal_size": 136820419,
-        "universal_sha256": "905c57af7b623a0678eb683796806e960c34d68f4d979cb253ae667451b7cac7",
-        "arm64_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.7.0/ArgonMusic-v3.7.0-arm64-v8a.apk",
-        "arm64_size": 48550404,
-        "arm64_sha256": "3d9ec7fe93233945d0b1b020fad655ee0570ac1bc9d764106e1ba90b7d1d0d00",
-        "tv_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.7.0/ArgonMusic-v3.7.0-argon_tv.apk",
-        "tv_size": 132331203,
-        "tv_sha256": "c27323aeb365152abc362eee5e97da920998713c007b37b7386e7b94e75de28c"
+        "universal_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.7.1/ArgonMusic-v3.7.1-universal.apk",
+        "universal_size": 137299819,
+        "universal_sha256": "8cb280a2c028d2336a25eeda6f230e4406cd2f99f461f9e91b507138509fb132",
+        "arm64_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.7.1/ArgonMusic-v3.7.1-arm64-v8a.apk",
+        "arm64_size": 48747180,
+        "arm64_sha256": "17ea033a5587e78a51eaa88b9dda7c8de77e716dc5c808f06a0bdb41bab1cf4a",
+        "tv_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.7.1/ArgonMusic-v3.7.1-argon_tv.apk",
+        "tv_size": 132499307,
+        "tv_sha256": "4424ff93a62d631ad164fe5ec17358002f834ab048069325a438ec4855d5c95f"
       }
     }
   },
-  "signature": "c06e8e16cf9c59413cf2933ae3fe66033206a3880b8ab900f3683dd007b24eac5c7556be4d9f4ffc94760bc2aee85916bbc324e5c2aecef1216f2e09590b180f",
+  "signature": "afe02231f9775093d3ddaf1ba3ca13464e64c7d720459e7f37a99c513f8130b462b0894376f8aae7523bad5dc3e1f40c4f5cf8b4bbad01b1bb990b4e75752106",
   "public_key": "7c91e1fad4cb6660894dd265d705e2b7fc8dd4f77517e702b49598ebc57e319f",
-  "latest_version": "3.7.0",
-  "build_number": 73,
+  "latest_version": "3.7.1",
+  "build_number": 74,
   "min_supported_version": "2.0.0",
-  "published_at": "2026-12-05T10:29:40.272Z",
+  "published_at": "2026-12-05T19:15:51.651Z",
   "release_notes": {
-    "en": "### What's New in ArgonMusic v3.7.0\n\n• **Genre Universe Map & Explore Discovery**: Interactive single-painter 60fps galaxy map with sourced genre families, SQLite cache, wheel/pinch zoom, D-pad navigation, Surprise Me, My Universe, and Find Path.\n• **Argon TV 10-Foot Leanback UI**: Dedicated signed `argon_tv` APK with official ArgonMusic TV banner, 1080p/4K typography, high-contrast D-pad focus rail, media key support, and playback-only wake-lock.\n• **Audio-Master-Clock Music Video & Synced Lyrics Overhaul**: Muted video follower synchronized to the Rust audio master clock (Auto / 360p / 480p / 720p / 1080p / Data Saver + -500..+500ms A/V sync offset) plus centered, RTL/script-aware Synced Lyrics.\n• **Strictly In-App Updates, Clean Exit & Mixes**: Direct Ed25519/SHA-256 verified in-app updates, deterministic zero-lingering-process exit on Windows & Android, Mixes rebrand, and 625/625 QA suite pass.",
-    "hi": "### What's New in ArgonMusic v3.7.0\n\n• **Genre Universe Map & Explore Discovery**: Interactive single-painter 60fps galaxy map with sourced genre families, SQLite cache, wheel/pinch zoom, D-pad navigation, Surprise Me, My Universe, and Find Path.\n• **Argon TV 10-Foot Leanback UI**: Dedicated signed `argon_tv` APK with official ArgonMusic TV banner, 1080p/4K typography, high-contrast D-pad focus rail, media key support, and playback-only wake-lock.\n• **Audio-Master-Clock Music Video & Synced Lyrics Overhaul**: Muted video follower synchronized to the Rust audio master clock (Auto / 360p / 480p / 720p / 1080p / Data Saver + -500..+500ms A/V sync offset) plus centered, RTL/script-aware Synced Lyrics.\n• **Strictly In-App Updates, Clean Exit & Mixes**: Direct Ed25519/SHA-256 verified in-app updates, deterministic zero-lingering-process exit on Windows & Android, Mixes rebrand, and 625/625 QA suite pass.",
-    "es": "### What's New in ArgonMusic v3.7.0\n\n• **Genre Universe Map & Explore Discovery**: Interactive single-painter 60fps galaxy map with sourced genre families, SQLite cache, wheel/pinch zoom, D-pad navigation, Surprise Me, My Universe, and Find Path.\n• **Argon TV 10-Foot Leanback UI**: Dedicated signed `argon_tv` APK with official ArgonMusic TV banner, 1080p/4K typography, high-contrast D-pad focus rail, media key support, and playback-only wake-lock.\n• **Audio-Master-Clock Music Video & Synced Lyrics Overhaul**: Muted video follower synchronized to the Rust audio master clock (Auto / 360p / 480p / 720p / 1080p / Data Saver + -500..+500ms A/V sync offset) plus centered, RTL/script-aware Synced Lyrics.\n• **Strictly In-App Updates, Clean Exit & Mixes**: Direct Ed25519/SHA-256 verified in-app updates, deterministic zero-lingering-process exit on Windows & Android, Mixes rebrand, and 625/625 QA suite pass."
+    "en": "### What's New in ArgonMusic v3.7.1\n\n• **Silky-Smooth Hardware Music Video Playback**: Fixed the ~5 fps stuttering seek storm by switching drift sync to live native video timestamps with hysteresis, seek cooldown, Windows MFT:d3d=11 hardware decoding, fastSeek, and zero redundant UI rebuilds.\n• **Desktop Constellation Ambient Display**: New fullscreen ambient lock-screen & lyric constellation visualizer with flowing crimson/dynamic velvet backgrounds, glowing perimeter bezel light, classic serif clock, glass Lock Card, and a geometric white constellation lyric web with gliding crosshair reticle.\n• **Android Live Synced Lyrics Home Widget**: New resizable 4x2 home screen widget showing live previous, active, and upcoming synced lyric lines with cover art and playback controls.\n• **Editorial Studio UI Style & Stability Fixes**: New Editorial Studio interface style (spinning vinyl sleeve deck, Swiss serif typography, architectural hairline bar & mini-player) plus clean HLS server shutdown, lower idle CPU polling, and mobile/Android fixes.",
+    "hi": "### What's New in ArgonMusic v3.7.1\n\n• **Silky-Smooth Hardware Music Video Playback**: Fixed the ~5 fps stuttering seek storm by switching drift sync to live native video timestamps with hysteresis, seek cooldown, Windows MFT:d3d=11 hardware decoding, fastSeek, and zero redundant UI rebuilds.\n• **Desktop Constellation Ambient Display**: New fullscreen ambient lock-screen & lyric constellation visualizer with flowing crimson/dynamic velvet backgrounds, glowing perimeter bezel light, classic serif clock, glass Lock Card, and a geometric white constellation lyric web with gliding crosshair reticle.\n• **Android Live Synced Lyrics Home Widget**: New resizable 4x2 home screen widget showing live previous, active, and upcoming synced lyric lines with cover art and playback controls.\n• **Editorial Studio UI Style & Stability Fixes**: New Editorial Studio interface style (spinning vinyl sleeve deck, Swiss serif typography, architectural hairline bar & mini-player) plus clean HLS server shutdown, lower idle CPU polling, and mobile/Android fixes.",
+    "es": "### What's New in ArgonMusic v3.7.1\n\n• **Silky-Smooth Hardware Music Video Playback**: Fixed the ~5 fps stuttering seek storm by switching drift sync to live native video timestamps with hysteresis, seek cooldown, Windows MFT:d3d=11 hardware decoding, fastSeek, and zero redundant UI rebuilds.\n• **Desktop Constellation Ambient Display**: New fullscreen ambient lock-screen & lyric constellation visualizer with flowing crimson/dynamic velvet backgrounds, glowing perimeter bezel light, classic serif clock, glass Lock Card, and a geometric white constellation lyric web with gliding crosshair reticle.\n• **Android Live Synced Lyrics Home Widget**: New resizable 4x2 home screen widget showing live previous, active, and upcoming synced lyric lines with cover art and playback controls.\n• **Editorial Studio UI Style & Stability Fixes**: New Editorial Studio interface style (spinning vinyl sleeve deck, Swiss serif typography, architectural hairline bar & mini-player) plus clean HLS server shutdown, lower idle CPU polling, and mobile/Android fixes."
   },
   "mandatory": false,
   "platforms": {
     "windows": {
-      "installer_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.7.0/ArgonMusic-Setup-x64-v3.7.0.exe",
-      "portable_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.7.0/ArgonMusic-v3.7.0-Windows-x64-Portable.zip",
-      "size": 29596652,
-      "sha256": "f1565e3bc5704a78aa54c1e4e76937b198109503338e4323ee79c6e8627c9f0e"
+      "installer_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.7.1/ArgonMusic-Setup-x64-v3.7.1.exe",
+      "portable_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.7.1/ArgonMusic-v3.7.1-Windows-x64-Portable.zip",
+      "size": 29646895,
+      "sha256": "a7ae3809bb325583d249125e90d3d662a4264adbeed0bf948d6bc281ce0836d3"
     },
     "android": {
-      "universal_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.7.0/ArgonMusic-v3.7.0-universal.apk",
-      "universal_size": 136820419,
-      "universal_sha256": "905c57af7b623a0678eb683796806e960c34d68f4d979cb253ae667451b7cac7",
-      "arm64_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.7.0/ArgonMusic-v3.7.0-arm64-v8a.apk",
-      "arm64_size": 48550404,
-      "arm64_sha256": "3d9ec7fe93233945d0b1b020fad655ee0570ac1bc9d764106e1ba90b7d1d0d00",
-      "tv_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.7.0/ArgonMusic-v3.7.0-argon_tv.apk",
-      "tv_size": 132331203,
-      "tv_sha256": "c27323aeb365152abc362eee5e97da920998713c007b37b7386e7b94e75de28c"
+      "universal_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.7.1/ArgonMusic-v3.7.1-universal.apk",
+      "universal_size": 137299819,
+      "universal_sha256": "8cb280a2c028d2336a25eeda6f230e4406cd2f99f461f9e91b507138509fb132",
+      "arm64_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.7.1/ArgonMusic-v3.7.1-arm64-v8a.apk",
+      "arm64_size": 48747180,
+      "arm64_sha256": "17ea033a5587e78a51eaa88b9dda7c8de77e716dc5c808f06a0bdb41bab1cf4a",
+      "tv_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.7.1/ArgonMusic-v3.7.1-argon_tv.apk",
+      "tv_size": 132499307,
+      "tv_sha256": "4424ff93a62d631ad164fe5ec17358002f834ab048069325a438ec4855d5c95f"
     }
   }
 }
