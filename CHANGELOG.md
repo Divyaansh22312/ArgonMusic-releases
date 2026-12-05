@@ -2,6 +2,19 @@
 
 All notable changes to the ArgonMusic project are documented in this file.
 
+## [3.7.2] - 2026-12-06
+
+### True PC Borderless Fullscreen Constellation Lock-Screen, Native Windows Lock-Screen SMTC Live Lyrics & PC Snowfall Fix
+- **True Borderless Fullscreen Constellation Display on Main PC Monitor (`windows_taskbar_integration.h`, `WindowsIntegrationService`, `ConstellationAmbientScreen`)**:
+  - Opening the Constellation Ambient Display on Windows now automatically switches ArgonMusic into true native Win32 borderless fullscreen covering the entire main PC monitor (including over the taskbar) with display wake-lock (`ES_DISPLAY_REQUIRED`) and exact window restoration on exit (`Esc` / `F11`).
+  - Added **Lock-Screen Mode (`L`)** (`HWND_TOPMOST`) and **Auto Ambient Lock-Screen on PC Idle** (`Off / 1m / 2m / 5m / 10m`) powered by Win32 `GetLastInputInfo()` so ArgonMusic automatically enters fullscreen Constellation Lock-Screen mode on your main monitor whenever your PC is idle while playing music.
+- **Native Windows Lock Screen (`Win+L`) SMTC Media & Live Lyrics (`windows_taskbar_integration.h`, `WindowsIntegrationService`)**:
+  - Implemented real native WinRT `ISystemMediaTransportControls` (`SystemMediaTransportControlsInterop`) with cached album art thumbnails, playback timeline, media transport buttons (`Play/Pause/Next/Prev/Stop`), and optional live synced lyric updates right on the Windows `Win+L` lock screen and Quick Settings media flyout.
+- **PC Snowfall Animation Fix (`theme_effects_layer.dart`, `argon_shell_backdrop.dart`, `editorial_studio_player.dart`)**:
+  - Fixed `FestiveSnowfallLayer` freezing on Windows whenever the window lost focus (`AppLifecycleState.inactive`) — now pauses only when actually minimized/hidden/detached.
+  - Fixed snowfall freezing into static dots when `Reduce Motion` is enabled — now drifts gently at 0.35× calm speed with reduced flake count instead of stopping dead.
+  - Added live `AppSettings` reactivity to `ThemeAmbientParticleOverlay` and enabled ambient snowfall / gold dust rendering inside Editorial Studio Now Playing.
+
 ## [3.7.1] - 2026-12-06
 
 ### Smooth 60fps Music Video Playback, Constellation Ambient Desktop Display, Mobile Live Lyrics Widget, Editorial Studio UI & Stability Fixes
