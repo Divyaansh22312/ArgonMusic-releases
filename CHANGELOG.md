@@ -2,6 +2,12 @@
 
 All notable changes to the ArgonMusic project are documented in this file.
 
+## [3.7.3] - 2026-12-06
+
+### In-App Updater GitHub CDN Redirect Fix & Update Dialog Polish
+- **Fixed In-App Update Download Redirects (`UpdateService.isValidSafeUrl`)**: Fixed `"Blocked insecure redirect target"` when GitHub Releases redirects asset downloads to signed `release-assets.githubusercontent.com` CDN URLs containing `&` query parameters (`?sp=r&sv=...&sig=...&jwt=...`), while continuing to require strict HTTPS and rejecting unsafe characters.
+- **Update Error & Dialog Polish (`UpdateService`, `UpdatePromptDialog`)**: Redacted query strings/tokens from redirect error messages, bounded error banner height so action buttons never clip off-screen, and cleaned markdown symbols in the What's New dialog view.
+
 ## [3.7.2] - 2026-12-06
 
 ### True PC Borderless Fullscreen Constellation Lock-Screen, Native Windows Lock-Screen SMTC Live Lyrics & PC Snowfall Fix

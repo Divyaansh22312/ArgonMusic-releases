@@ -1,64 +1,64 @@
 {
   "manifest": {
-    "latest_version": "3.7.2",
-    "build_number": 75,
+    "latest_version": "3.7.3",
+    "build_number": 76,
     "min_supported_version": "2.0.0",
-    "published_at": "2026-12-05T19:46:30.193Z",
+    "published_at": "2026-12-05T23:12:18.271Z",
     "release_notes": {
-      "en": "### What's New in ArgonMusic v3.7.2\n\n• **True PC Fullscreen & Ambient Lock-Screen Constellation Display**: Opens directly into native Win32 borderless fullscreen across your main PC monitor (covering the taskbar) with display wake-lock, Lock-Screen Mode (L), F11 toggle, and automatic PC idle activation (1m / 2m / 5m / 10m via Win32 GetLastInputInfo).\n• **Real Windows Lock Screen (Win+L) SMTC Media & Live Lyrics**: Implemented native WinRT System Media Transport Controls with album artwork, playback timeline, lock-screen controls, and live synced lyric updates right on your Windows lock screen.\n• **PC Snowfall Animation Fix**: Fixed Argon Festive snowfall freezing on unfocused Windows desktop windows and under Reduce Motion (now drifts calmly at 0.35x speed instead of freezing static) plus snowfall support inside Editorial Studio Now Playing.\n• **Includes All v3.7.1 Upgrades**: Smooth 60fps hardware Music Video playback, Android Live Synced Lyrics 4x2 home widget, and Editorial Studio UI style.",
-      "hi": "### What's New in ArgonMusic v3.7.2\n\n• **True PC Fullscreen & Ambient Lock-Screen Constellation Display**: Opens directly into native Win32 borderless fullscreen across your main PC monitor (covering the taskbar) with display wake-lock, Lock-Screen Mode (L), F11 toggle, and automatic PC idle activation (1m / 2m / 5m / 10m via Win32 GetLastInputInfo).\n• **Real Windows Lock Screen (Win+L) SMTC Media & Live Lyrics**: Implemented native WinRT System Media Transport Controls with album artwork, playback timeline, lock-screen controls, and live synced lyric updates right on your Windows lock screen.\n• **PC Snowfall Animation Fix**: Fixed Argon Festive snowfall freezing on unfocused Windows desktop windows and under Reduce Motion (now drifts calmly at 0.35x speed instead of freezing static) plus snowfall support inside Editorial Studio Now Playing.\n• **Includes All v3.7.1 Upgrades**: Smooth 60fps hardware Music Video playback, Android Live Synced Lyrics 4x2 home widget, and Editorial Studio UI style.",
-      "es": "### What's New in ArgonMusic v3.7.2\n\n• **True PC Fullscreen & Ambient Lock-Screen Constellation Display**: Opens directly into native Win32 borderless fullscreen across your main PC monitor (covering the taskbar) with display wake-lock, Lock-Screen Mode (L), F11 toggle, and automatic PC idle activation (1m / 2m / 5m / 10m via Win32 GetLastInputInfo).\n• **Real Windows Lock Screen (Win+L) SMTC Media & Live Lyrics**: Implemented native WinRT System Media Transport Controls with album artwork, playback timeline, lock-screen controls, and live synced lyric updates right on your Windows lock screen.\n• **PC Snowfall Animation Fix**: Fixed Argon Festive snowfall freezing on unfocused Windows desktop windows and under Reduce Motion (now drifts calmly at 0.35x speed instead of freezing static) plus snowfall support inside Editorial Studio Now Playing.\n• **Includes All v3.7.1 Upgrades**: Smooth 60fps hardware Music Video playback, Android Live Synced Lyrics 4x2 home widget, and Editorial Studio UI style."
+      "en": "### What's New in ArgonMusic v3.7.3\n\n• **In-App Updater GitHub CDN Fix**: Fixed in-app update downloads rejecting signed GitHub Releases CDN redirect URLs with query parameters (release-assets.githubusercontent.com) and prevented long error messages from clipping update dialog buttons.\n• **True PC Fullscreen & Ambient Lock-Screen Constellation Display**: Native Win32 borderless fullscreen across your main PC monitor with display wake-lock, Lock-Screen Mode (L), F11 toggle, and automatic PC idle activation.\n• **Real Windows Lock Screen (Win+L) SMTC & PC Snowfall Fix**: Native WinRT System Media Transport Controls with album artwork, timeline, and live synced lyrics on the Windows lock screen, plus smooth PC snowfall animation even when unfocused or under Reduce Motion.",
+      "hi": "### What's New in ArgonMusic v3.7.3\n\n• **In-App Updater GitHub CDN Fix**: Fixed in-app update downloads rejecting signed GitHub Releases CDN redirect URLs with query parameters (release-assets.githubusercontent.com) and prevented long error messages from clipping update dialog buttons.\n• **True PC Fullscreen & Ambient Lock-Screen Constellation Display**: Native Win32 borderless fullscreen across your main PC monitor with display wake-lock, Lock-Screen Mode (L), F11 toggle, and automatic PC idle activation.\n• **Real Windows Lock Screen (Win+L) SMTC & PC Snowfall Fix**: Native WinRT System Media Transport Controls with album artwork, timeline, and live synced lyrics on the Windows lock screen, plus smooth PC snowfall animation even when unfocused or under Reduce Motion.",
+      "es": "### What's New in ArgonMusic v3.7.3\n\n• **In-App Updater GitHub CDN Fix**: Fixed in-app update downloads rejecting signed GitHub Releases CDN redirect URLs with query parameters (release-assets.githubusercontent.com) and prevented long error messages from clipping update dialog buttons.\n• **True PC Fullscreen & Ambient Lock-Screen Constellation Display**: Native Win32 borderless fullscreen across your main PC monitor with display wake-lock, Lock-Screen Mode (L), F11 toggle, and automatic PC idle activation.\n• **Real Windows Lock Screen (Win+L) SMTC & PC Snowfall Fix**: Native WinRT System Media Transport Controls with album artwork, timeline, and live synced lyrics on the Windows lock screen, plus smooth PC snowfall animation even when unfocused or under Reduce Motion."
     },
     "mandatory": false,
     "platforms": {
       "windows": {
-        "installer_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.7.2/ArgonMusic-Setup-x64-v3.7.2.exe",
-        "portable_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.7.2/ArgonMusic-v3.7.2-Windows-x64-Portable.zip",
-        "size": 29655687,
-        "sha256": "88290f84de99d645d0b9eb79bc07a6e59d29f4ac7b8e6c1ae49ff92bbf005d02"
+        "installer_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.7.3/ArgonMusic-Setup-x64-v3.7.3.exe",
+        "portable_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.7.3/ArgonMusic-v3.7.3-Windows-x64-Portable.zip",
+        "size": 29657191,
+        "sha256": "c2bf4930997208f1a69e5cacea61b4d393df1b15e96959c250bb152d228d8a38"
       },
       "android": {
-        "universal_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.7.2/ArgonMusic-v3.7.2-universal.apk",
+        "universal_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.7.3/ArgonMusic-v3.7.3-universal.apk",
         "universal_size": 137316203,
-        "universal_sha256": "990088a803c6b1475676c8be66da81a3520b2752db43ab528cef8cb4912b4f06",
-        "arm64_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.7.2/ArgonMusic-v3.7.2-arm64-v8a.apk",
+        "universal_sha256": "5ee341183f40fbfaf001ee75f0f443fb49b2f6e4b357e02bdad38c9ec1af8015",
+        "arm64_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.7.3/ArgonMusic-v3.7.3-arm64-v8a.apk",
         "arm64_size": 48747180,
-        "arm64_sha256": "eafd656770c38f45294b49a0f440ec8161b3f56708e019f2bb602d0668f7ce15",
-        "tv_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.7.2/ArgonMusic-v3.7.2-argon_tv.apk",
+        "arm64_sha256": "144da4db811081f9f9e2463f535eed08bc0d47c9413ae38e1f99e1a46763d75a",
+        "tv_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.7.3/ArgonMusic-v3.7.3-argon_tv.apk",
         "tv_size": 132499307,
-        "tv_sha256": "38a8f8fa2c58fefa8fbefc22d1e130731a62917a16e8acde0f0ff90b032125a0"
+        "tv_sha256": "a1778b1185d75065f7b836f09ad22b919411125a6616f71f54124be73f01bf11"
       }
     }
   },
-  "signature": "d03d59586297e5f51867572ec083734427d6593ca58d859fd99d100f472ecd521fefbbd2ab1c94aa5f0f45f30011a24da0c14ed036add699324ef63c0dae3f0c",
+  "signature": "af001236fac4ab95449c5ac59b4e7ba7c778efa88e29d28545048682882e5a7e20b0c92f212f24090ddf349426c61c120c05f28ddcbe1c13a32433609e93f50b",
   "public_key": "7c91e1fad4cb6660894dd265d705e2b7fc8dd4f77517e702b49598ebc57e319f",
-  "latest_version": "3.7.2",
-  "build_number": 75,
+  "latest_version": "3.7.3",
+  "build_number": 76,
   "min_supported_version": "2.0.0",
-  "published_at": "2026-12-05T19:46:30.193Z",
+  "published_at": "2026-12-05T23:12:18.271Z",
   "release_notes": {
-    "en": "### What's New in ArgonMusic v3.7.2\n\n• **True PC Fullscreen & Ambient Lock-Screen Constellation Display**: Opens directly into native Win32 borderless fullscreen across your main PC monitor (covering the taskbar) with display wake-lock, Lock-Screen Mode (L), F11 toggle, and automatic PC idle activation (1m / 2m / 5m / 10m via Win32 GetLastInputInfo).\n• **Real Windows Lock Screen (Win+L) SMTC Media & Live Lyrics**: Implemented native WinRT System Media Transport Controls with album artwork, playback timeline, lock-screen controls, and live synced lyric updates right on your Windows lock screen.\n• **PC Snowfall Animation Fix**: Fixed Argon Festive snowfall freezing on unfocused Windows desktop windows and under Reduce Motion (now drifts calmly at 0.35x speed instead of freezing static) plus snowfall support inside Editorial Studio Now Playing.\n• **Includes All v3.7.1 Upgrades**: Smooth 60fps hardware Music Video playback, Android Live Synced Lyrics 4x2 home widget, and Editorial Studio UI style.",
-    "hi": "### What's New in ArgonMusic v3.7.2\n\n• **True PC Fullscreen & Ambient Lock-Screen Constellation Display**: Opens directly into native Win32 borderless fullscreen across your main PC monitor (covering the taskbar) with display wake-lock, Lock-Screen Mode (L), F11 toggle, and automatic PC idle activation (1m / 2m / 5m / 10m via Win32 GetLastInputInfo).\n• **Real Windows Lock Screen (Win+L) SMTC Media & Live Lyrics**: Implemented native WinRT System Media Transport Controls with album artwork, playback timeline, lock-screen controls, and live synced lyric updates right on your Windows lock screen.\n• **PC Snowfall Animation Fix**: Fixed Argon Festive snowfall freezing on unfocused Windows desktop windows and under Reduce Motion (now drifts calmly at 0.35x speed instead of freezing static) plus snowfall support inside Editorial Studio Now Playing.\n• **Includes All v3.7.1 Upgrades**: Smooth 60fps hardware Music Video playback, Android Live Synced Lyrics 4x2 home widget, and Editorial Studio UI style.",
-    "es": "### What's New in ArgonMusic v3.7.2\n\n• **True PC Fullscreen & Ambient Lock-Screen Constellation Display**: Opens directly into native Win32 borderless fullscreen across your main PC monitor (covering the taskbar) with display wake-lock, Lock-Screen Mode (L), F11 toggle, and automatic PC idle activation (1m / 2m / 5m / 10m via Win32 GetLastInputInfo).\n• **Real Windows Lock Screen (Win+L) SMTC Media & Live Lyrics**: Implemented native WinRT System Media Transport Controls with album artwork, playback timeline, lock-screen controls, and live synced lyric updates right on your Windows lock screen.\n• **PC Snowfall Animation Fix**: Fixed Argon Festive snowfall freezing on unfocused Windows desktop windows and under Reduce Motion (now drifts calmly at 0.35x speed instead of freezing static) plus snowfall support inside Editorial Studio Now Playing.\n• **Includes All v3.7.1 Upgrades**: Smooth 60fps hardware Music Video playback, Android Live Synced Lyrics 4x2 home widget, and Editorial Studio UI style."
+    "en": "### What's New in ArgonMusic v3.7.3\n\n• **In-App Updater GitHub CDN Fix**: Fixed in-app update downloads rejecting signed GitHub Releases CDN redirect URLs with query parameters (release-assets.githubusercontent.com) and prevented long error messages from clipping update dialog buttons.\n• **True PC Fullscreen & Ambient Lock-Screen Constellation Display**: Native Win32 borderless fullscreen across your main PC monitor with display wake-lock, Lock-Screen Mode (L), F11 toggle, and automatic PC idle activation.\n• **Real Windows Lock Screen (Win+L) SMTC & PC Snowfall Fix**: Native WinRT System Media Transport Controls with album artwork, timeline, and live synced lyrics on the Windows lock screen, plus smooth PC snowfall animation even when unfocused or under Reduce Motion.",
+    "hi": "### What's New in ArgonMusic v3.7.3\n\n• **In-App Updater GitHub CDN Fix**: Fixed in-app update downloads rejecting signed GitHub Releases CDN redirect URLs with query parameters (release-assets.githubusercontent.com) and prevented long error messages from clipping update dialog buttons.\n• **True PC Fullscreen & Ambient Lock-Screen Constellation Display**: Native Win32 borderless fullscreen across your main PC monitor with display wake-lock, Lock-Screen Mode (L), F11 toggle, and automatic PC idle activation.\n• **Real Windows Lock Screen (Win+L) SMTC & PC Snowfall Fix**: Native WinRT System Media Transport Controls with album artwork, timeline, and live synced lyrics on the Windows lock screen, plus smooth PC snowfall animation even when unfocused or under Reduce Motion.",
+    "es": "### What's New in ArgonMusic v3.7.3\n\n• **In-App Updater GitHub CDN Fix**: Fixed in-app update downloads rejecting signed GitHub Releases CDN redirect URLs with query parameters (release-assets.githubusercontent.com) and prevented long error messages from clipping update dialog buttons.\n• **True PC Fullscreen & Ambient Lock-Screen Constellation Display**: Native Win32 borderless fullscreen across your main PC monitor with display wake-lock, Lock-Screen Mode (L), F11 toggle, and automatic PC idle activation.\n• **Real Windows Lock Screen (Win+L) SMTC & PC Snowfall Fix**: Native WinRT System Media Transport Controls with album artwork, timeline, and live synced lyrics on the Windows lock screen, plus smooth PC snowfall animation even when unfocused or under Reduce Motion."
   },
   "mandatory": false,
   "platforms": {
     "windows": {
-      "installer_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.7.2/ArgonMusic-Setup-x64-v3.7.2.exe",
-      "portable_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.7.2/ArgonMusic-v3.7.2-Windows-x64-Portable.zip",
-      "size": 29655687,
-      "sha256": "88290f84de99d645d0b9eb79bc07a6e59d29f4ac7b8e6c1ae49ff92bbf005d02"
+      "installer_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.7.3/ArgonMusic-Setup-x64-v3.7.3.exe",
+      "portable_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.7.3/ArgonMusic-v3.7.3-Windows-x64-Portable.zip",
+      "size": 29657191,
+      "sha256": "c2bf4930997208f1a69e5cacea61b4d393df1b15e96959c250bb152d228d8a38"
     },
     "android": {
-      "universal_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.7.2/ArgonMusic-v3.7.2-universal.apk",
+      "universal_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.7.3/ArgonMusic-v3.7.3-universal.apk",
       "universal_size": 137316203,
-      "universal_sha256": "990088a803c6b1475676c8be66da81a3520b2752db43ab528cef8cb4912b4f06",
-      "arm64_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.7.2/ArgonMusic-v3.7.2-arm64-v8a.apk",
+      "universal_sha256": "5ee341183f40fbfaf001ee75f0f443fb49b2f6e4b357e02bdad38c9ec1af8015",
+      "arm64_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.7.3/ArgonMusic-v3.7.3-arm64-v8a.apk",
       "arm64_size": 48747180,
-      "arm64_sha256": "eafd656770c38f45294b49a0f440ec8161b3f56708e019f2bb602d0668f7ce15",
-      "tv_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.7.2/ArgonMusic-v3.7.2-argon_tv.apk",
+      "arm64_sha256": "144da4db811081f9f9e2463f535eed08bc0d47c9413ae38e1f99e1a46763d75a",
+      "tv_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.7.3/ArgonMusic-v3.7.3-argon_tv.apk",
       "tv_size": 132499307,
-      "tv_sha256": "38a8f8fa2c58fefa8fbefc22d1e130731a62917a16e8acde0f0ff90b032125a0"
+      "tv_sha256": "a1778b1185d75065f7b836f09ad22b919411125a6616f71f54124be73f01bf11"
     }
   }
 }
