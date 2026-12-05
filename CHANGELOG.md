@@ -2,6 +2,19 @@
 
 All notable changes to the ArgonMusic project are documented in this file.
 
+## [3.7.0] - 2026-12-05
+
+### PATCH_FIXES_2 Complete: Themes & Typography Polish, Strictly In-App Updates, Clean Exit Reliability, Synced Lyrics Overhaul, Audio-Master-Clock Music Video, Argon TV 10-Foot UI, Genre Universe Map, Mixes & Full QA
+- **Themes, Typography & Contrast (Part 1)**: Polished `Royal Aurum` and `Argon Festive` contrasts, liquid glass / light-mode legibility, and removed legacy neon glow remnants.
+- **Strictly In-App Updates on Windows & Android (Part 2)**: Replaced external browser update fallbacks with direct HTTPS download + resume (`.part`), Ed25519 + SHA-256 verification, Windows silent installer handoff, and Android `PackageInstaller` APK session install (`REQUEST_INSTALL_PACKAGES`).
+- **Clean Exit & Zero Lingering Processes (Part 3)**: Guaranteed deterministic Windows & Android teardown on window close (canceling timers, closing SQLite/RPC/media sessions, stopping `rust_core` audio worker & OS endpoints, releasing sockets).
+- **Synced Lyrics & Fullscreen Lyrics Overhaul (Part 4)**: Rebuilt `SyncedLyricsView` & `FullscreenLyricsScreen` with true center alignment, directional RTL (Arabic/Hebrew/Persian) & script-aware font rendering, active-line auto-scroll without jitter, manual scroll override with `"Resync"` pill, and high-contrast light/dark ink.
+- **Music Video Synced to Rust Audio Master Clock (Part 5)**: Rewrote `MusicVideoPlayerWidget` as a muted surface-only visual follower synchronized to the Rust audio master clock with `Auto / 360p / 480p / 720p / 1080p / Data Saver` quality options, `-500..+500ms` A/V sync offset control, Artist Page Videos shelf, Search Videos integration, and conditional availability probing.
+- **Argon TV 10-Foot Leanback Experience (Part 6)**: Upgraded `TvShell` with official ArgonMusic `tv_banner.png`, `1080p`/`4K` `TvMetrics` typography, 3px focus ring + scale transitions, separate `FocusTraversalGroup`s, remote keypad search, Explore, Library, Now Playing stage, conditional Music Video tab, media key bindings, and playback-only `FLAG_KEEP_SCREEN_ON`.
+- **Genre Universe Map (Part 7)**: Added sourced SQLite-cached Genre Universe galaxy (`GenreUniverseService`, single-`CustomPainter` `GenreUniversePainter` at <4ms/frame for 2,000 nodes) with viewport culling, LOD labels, wheel/pinch zoom, drag inertia, D-pad navigation, search fly-to, `"Surprise me"`, `"My universe"`, `"Find path"`, Legend, and Explore/TV integration.
+- **Mixes Rename & Narrow Layout Polish (Part 8)**: Renamed user-facing `"AI Mixes"` / `"AI Mix"` to `"Mixes"` / `"Mix"` across navigation, Home, DetailScreen badges, Assistant copy, and docs; fixed 47px narrow-screen Explore header overflow.
+- **Full QA Pass (Part 9)**: Eliminated all Rust clippy lints (`cargo clippy --all-targets -- -D warnings` -> exit `0`) and Flutter analyzer warnings, resolved all 29 prior failing tests (`625/625` passing), fixed narrow `360x640 @ 1.4x` Settings overflow, verified WCAG contrast across all built-in presets, and published `docs/qa-report.md`.
+
 ## [3.6.0] - 2026-12-02
 
 ### Replay 26, Argon Festive & Royal Aurum Themes, Library & Album Redesign, Search History, LyricsPlus, Smart Best Part, Song Credits & Dedicated argon_tv Build
