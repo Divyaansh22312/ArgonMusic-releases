@@ -2,6 +2,26 @@
 
 All notable changes to the ArgonMusic project are documented in this file.
 
+## [3.8.5] - 2026-12-06
+
+### 60fps Desktop Stage, Display Scale, Echo Wave, Android Play-Protect-Safe Kinetic Mode, Lyric Story Studio, Expanded Rewind + Social Sharing, Blocky Modular UI, ArgonMan Companion & Smart Lyric Auto-Sync
+- **Smooth 60fps Live Desktop Stage, Size Scaling & New Echo Wave Mode (`windows_desktop_widget.h`, `windows_desktop_stage_painter.h`, `kinetic_ambient_painters.dart`, `ConstellationAmbientScreen`)**:
+  - Replaced full-screen layered alpha compositing on opaque Windows desktop stage backdrops with fast cached background compositing + double-buffered GDI `BitBlt` for smooth 60fps playback with low CPU overhead.
+  - Added a **Display Size / Scale Slider (`70%–220%`, default `130%`)** plus `[`/`]` hotkeys & HUD zoom controls so Constellation Web, Kinetic Stack, Kinetic Stage, and Echo Wave render boldly on any monitor or phone.
+  - Added a 4th kinetic ambient style (**Echo Wave**) featuring neon chromatic echo trails and a live animated soundwave horizon.
+  - Exposed the Ambient & Kinetic Stage directly in Android Settings using Play-Protect-safe `SystemUiMode.immersiveSticky` (no `SYSTEM_ALERT_WINDOW` or dangerous permissions).
+- **Lyric Story Card Studio & Expanded 17-Slide Year Rewind (`LyricStoryCardDialog`, `Replay26Screen`, `SystemIntegrationService`, `MainActivity.kt`)**:
+  - Added **Argon Lyric Story Studio** accessible from Now Playing and Synced Lyrics: select up to 6 synced lyric lines, customize with 12 color/gradient/Cover Art/Frosted Cover backdrops, 8 fonts, alignment, italic, waveform strip, vinyl stamp, and 1:1 / 4:5 / 9:16 formats with **ArgonMusic** signature branding underneath.
+  - Expanded Year Rewind from 14 to **17 animated slides** with **Sound Aura**, **Listening Personality Archetype**, and **Top Fan / Superfan Club**, plus direct **WhatsApp**, **Instagram**, and **Instagram Stories** sharing.
+- **Blocky Modular UI Mode & UI Polish (`ArgonLiquidGlassSurface`, `GlassContainer`, `QuickStyleSwitcherDialog`, `MiniLiveSpectrumBars`, `ArgonSidebar`, `ArgonBottomPlayerBar`, `MobileMiniPlayer`)**:
+  - Added a Nuclear-inspired **Blocky Modular** UI mode transforming panels, cards, sidebar, and player bars into sharp-cornered high-contrast structured blocks with offset shadows.
+  - Added live animated **MiniLiveSpectrumBars** equalizer indicators in both desktop and mobile player bars, plus a 1-click **Quick UI & Visuals Hub** button in the Home header.
+- **ArgonMan Snowman Companion (`ArgonManGuideOverlay`, `ArgonManAvatar`, `ArgonManGuides`, `SettingsScreen`, `DesktopShell`, `MobileShell`)**:
+  - Added an animated snowman companion (**ArgonMan**) wearing a scarf and glowing headphones that guides new users once per page (`Home`, `Explore`, `Search`, `Library`, `Mixes`, `Now Playing`, `Settings`, `Appearance`, `Desktop Widgets & Stage`, `Lyrics`).
+  - Added a dedicated **Settings → ArgonMan Companion** tab to enable/disable ArgonMan or rewind the walkthrough for any individual page/section or the entire app tour.
+- **Smart Automatic Lyric Provider Switching (`SmartLyricsSyncScorer`, `LyricsRepository`, `PlayerController`, `SyncedLyricsView`)**:
+  - Scores synced lyrics against track duration and pacing to detect delayed, overshooting, or truncated lyrics, automatically probing subsequent enabled providers until finding a tighter sync — and reverting cleanly to the original provider if no better match is found. Also added a 1-tap **Smart Auto-Switch** button in the synced lyrics toolbar.
+
 ## [3.8.0] - 2026-12-06
 
 ### Kinetic Ambient Lyric Modes, Live Desktop Screen Stage, Motion Blur, Desktop Lyrics Fonts, Android Editorial Fix, Translucent Cover Art UI & Animated Year Rewind Popup
