@@ -1,64 +1,64 @@
 {
   "manifest": {
-    "latest_version": "3.7.3",
-    "build_number": 76,
+    "latest_version": "3.8.0",
+    "build_number": 77,
     "min_supported_version": "2.0.0",
-    "published_at": "2026-12-05T23:12:18.271Z",
+    "published_at": "2026-12-06T07:21:56.601Z",
     "release_notes": {
-      "en": "### What's New in ArgonMusic v3.7.3\n\n• **In-App Updater GitHub CDN Fix**: Fixed in-app update downloads rejecting signed GitHub Releases CDN redirect URLs with query parameters (release-assets.githubusercontent.com) and prevented long error messages from clipping update dialog buttons.\n• **True PC Fullscreen & Ambient Lock-Screen Constellation Display**: Native Win32 borderless fullscreen across your main PC monitor with display wake-lock, Lock-Screen Mode (L), F11 toggle, and automatic PC idle activation.\n• **Real Windows Lock Screen (Win+L) SMTC & PC Snowfall Fix**: Native WinRT System Media Transport Controls with album artwork, timeline, and live synced lyrics on the Windows lock screen, plus smooth PC snowfall animation even when unfocused or under Reduce Motion.",
-      "hi": "### What's New in ArgonMusic v3.7.3\n\n• **In-App Updater GitHub CDN Fix**: Fixed in-app update downloads rejecting signed GitHub Releases CDN redirect URLs with query parameters (release-assets.githubusercontent.com) and prevented long error messages from clipping update dialog buttons.\n• **True PC Fullscreen & Ambient Lock-Screen Constellation Display**: Native Win32 borderless fullscreen across your main PC monitor with display wake-lock, Lock-Screen Mode (L), F11 toggle, and automatic PC idle activation.\n• **Real Windows Lock Screen (Win+L) SMTC & PC Snowfall Fix**: Native WinRT System Media Transport Controls with album artwork, timeline, and live synced lyrics on the Windows lock screen, plus smooth PC snowfall animation even when unfocused or under Reduce Motion.",
-      "es": "### What's New in ArgonMusic v3.7.3\n\n• **In-App Updater GitHub CDN Fix**: Fixed in-app update downloads rejecting signed GitHub Releases CDN redirect URLs with query parameters (release-assets.githubusercontent.com) and prevented long error messages from clipping update dialog buttons.\n• **True PC Fullscreen & Ambient Lock-Screen Constellation Display**: Native Win32 borderless fullscreen across your main PC monitor with display wake-lock, Lock-Screen Mode (L), F11 toggle, and automatic PC idle activation.\n• **Real Windows Lock Screen (Win+L) SMTC & PC Snowfall Fix**: Native WinRT System Media Transport Controls with album artwork, timeline, and live synced lyrics on the Windows lock screen, plus smooth PC snowfall animation even when unfocused or under Reduce Motion."
+      "en": "### What's New in ArgonMusic v3.8.0\n\n• **Kinetic Stack & Kinetic Stage (Poster + Metro Timeline) + Live Desktop Screen Stage**: Added 2 brand-new kinetic lyric display modes alongside Constellation Web, and play any of the 3 modes live right on your Windows desktop screen behind open windows with Album Cover Art, Transparent Wallpaper, or Black/White/Blue/Velvet themes.\n• **Silky 60fps Motion Blur & 10 Desktop Lyrics Fonts**: Eliminated animation jitter with smooth 60fps clock interpolation and directional motion blur on Desktop Widgets and Ambient modes, plus 10 selectable typography fonts.\n• **Translucent Cover Art UI Mode & Android Editorial Studio Fix**: New app-wide mode softly showing the playing album cover behind frosted surfaces across every screen, plus a responsive viewport-fitted Android Editorial Studio fullscreen player.\n• **Animated Year Rewind Launch Popup & Listening Age**: Homescreen Rewind popup & banner with Google-synced Recap or Local ArgonMusic Rewind, animated Listening Age odometer slide, drifting wrapped orbs, and Best-Part chorus audio on every page.",
+      "hi": "### What's New in ArgonMusic v3.8.0\n\n• **Kinetic Stack & Kinetic Stage (Poster + Metro Timeline) + Live Desktop Screen Stage**: Added 2 brand-new kinetic lyric display modes alongside Constellation Web, and play any of the 3 modes live right on your Windows desktop screen behind open windows with Album Cover Art, Transparent Wallpaper, or Black/White/Blue/Velvet themes.\n• **Silky 60fps Motion Blur & 10 Desktop Lyrics Fonts**: Eliminated animation jitter with smooth 60fps clock interpolation and directional motion blur on Desktop Widgets and Ambient modes, plus 10 selectable typography fonts.\n• **Translucent Cover Art UI Mode & Android Editorial Studio Fix**: New app-wide mode softly showing the playing album cover behind frosted surfaces across every screen, plus a responsive viewport-fitted Android Editorial Studio fullscreen player.\n• **Animated Year Rewind Launch Popup & Listening Age**: Homescreen Rewind popup & banner with Google-synced Recap or Local ArgonMusic Rewind, animated Listening Age odometer slide, drifting wrapped orbs, and Best-Part chorus audio on every page.",
+      "es": "### What's New in ArgonMusic v3.8.0\n\n• **Kinetic Stack & Kinetic Stage (Poster + Metro Timeline) + Live Desktop Screen Stage**: Added 2 brand-new kinetic lyric display modes alongside Constellation Web, and play any of the 3 modes live right on your Windows desktop screen behind open windows with Album Cover Art, Transparent Wallpaper, or Black/White/Blue/Velvet themes.\n• **Silky 60fps Motion Blur & 10 Desktop Lyrics Fonts**: Eliminated animation jitter with smooth 60fps clock interpolation and directional motion blur on Desktop Widgets and Ambient modes, plus 10 selectable typography fonts.\n• **Translucent Cover Art UI Mode & Android Editorial Studio Fix**: New app-wide mode softly showing the playing album cover behind frosted surfaces across every screen, plus a responsive viewport-fitted Android Editorial Studio fullscreen player.\n• **Animated Year Rewind Launch Popup & Listening Age**: Homescreen Rewind popup & banner with Google-synced Recap or Local ArgonMusic Rewind, animated Listening Age odometer slide, drifting wrapped orbs, and Best-Part chorus audio on every page."
     },
     "mandatory": false,
     "platforms": {
       "windows": {
-        "installer_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.7.3/ArgonMusic-Setup-x64-v3.7.3.exe",
-        "portable_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.7.3/ArgonMusic-v3.7.3-Windows-x64-Portable.zip",
-        "size": 29657191,
-        "sha256": "c2bf4930997208f1a69e5cacea61b4d393df1b15e96959c250bb152d228d8a38"
+        "installer_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.8.0/ArgonMusic-Setup-x64-v3.8.0.exe",
+        "portable_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.8.0/ArgonMusic-v3.8.0-Windows-x64-Portable.zip",
+        "size": 29735326,
+        "sha256": "22c21ae2eb9ad756e9be64182d13e25bf4c9b3e4c393de215429a5ea7cd1bc9c"
       },
       "android": {
-        "universal_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.7.3/ArgonMusic-v3.7.3-universal.apk",
-        "universal_size": 137316203,
-        "universal_sha256": "5ee341183f40fbfaf001ee75f0f443fb49b2f6e4b357e02bdad38c9ec1af8015",
-        "arm64_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.7.3/ArgonMusic-v3.7.3-arm64-v8a.apk",
-        "arm64_size": 48747180,
-        "arm64_sha256": "144da4db811081f9f9e2463f535eed08bc0d47c9413ae38e1f99e1a46763d75a",
-        "tv_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.7.3/ArgonMusic-v3.7.3-argon_tv.apk",
-        "tv_size": 132499307,
-        "tv_sha256": "a1778b1185d75065f7b836f09ad22b919411125a6616f71f54124be73f01bf11"
+        "universal_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.8.0/ArgonMusic-v3.8.0-universal.apk",
+        "universal_size": 137643883,
+        "universal_sha256": "dd46fa08787e14ad4b68efd98d74c688005f17aba9b12d8ad8d44e5a9cd0cd6b",
+        "arm64_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.8.0/ArgonMusic-v3.8.0-arm64-v8a.apk",
+        "arm64_size": 48812716,
+        "arm64_sha256": "efe356c160ce09a9f482540d13171bf9d676d7eb503941de0b53044ab4e8b85d",
+        "tv_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.8.0/ArgonMusic-v3.8.0-argon_tv.apk",
+        "tv_size": 132695915,
+        "tv_sha256": "e02cf2f58b1376d2ad35e9076db7bf7c06251fdbb20db93fe4cda05a42d9902c"
       }
     }
   },
-  "signature": "af001236fac4ab95449c5ac59b4e7ba7c778efa88e29d28545048682882e5a7e20b0c92f212f24090ddf349426c61c120c05f28ddcbe1c13a32433609e93f50b",
+  "signature": "828b60fed096b6559c155add7b69b4c03745ea9e2065dca2c0d51bdae9c41dc8d4082c49d378cf3f1e6e7661026bb8dd4deaedf82cfcdc6529994bb620dcc50d",
   "public_key": "7c91e1fad4cb6660894dd265d705e2b7fc8dd4f77517e702b49598ebc57e319f",
-  "latest_version": "3.7.3",
-  "build_number": 76,
+  "latest_version": "3.8.0",
+  "build_number": 77,
   "min_supported_version": "2.0.0",
-  "published_at": "2026-12-05T23:12:18.271Z",
+  "published_at": "2026-12-06T07:21:56.601Z",
   "release_notes": {
-    "en": "### What's New in ArgonMusic v3.7.3\n\n• **In-App Updater GitHub CDN Fix**: Fixed in-app update downloads rejecting signed GitHub Releases CDN redirect URLs with query parameters (release-assets.githubusercontent.com) and prevented long error messages from clipping update dialog buttons.\n• **True PC Fullscreen & Ambient Lock-Screen Constellation Display**: Native Win32 borderless fullscreen across your main PC monitor with display wake-lock, Lock-Screen Mode (L), F11 toggle, and automatic PC idle activation.\n• **Real Windows Lock Screen (Win+L) SMTC & PC Snowfall Fix**: Native WinRT System Media Transport Controls with album artwork, timeline, and live synced lyrics on the Windows lock screen, plus smooth PC snowfall animation even when unfocused or under Reduce Motion.",
-    "hi": "### What's New in ArgonMusic v3.7.3\n\n• **In-App Updater GitHub CDN Fix**: Fixed in-app update downloads rejecting signed GitHub Releases CDN redirect URLs with query parameters (release-assets.githubusercontent.com) and prevented long error messages from clipping update dialog buttons.\n• **True PC Fullscreen & Ambient Lock-Screen Constellation Display**: Native Win32 borderless fullscreen across your main PC monitor with display wake-lock, Lock-Screen Mode (L), F11 toggle, and automatic PC idle activation.\n• **Real Windows Lock Screen (Win+L) SMTC & PC Snowfall Fix**: Native WinRT System Media Transport Controls with album artwork, timeline, and live synced lyrics on the Windows lock screen, plus smooth PC snowfall animation even when unfocused or under Reduce Motion.",
-    "es": "### What's New in ArgonMusic v3.7.3\n\n• **In-App Updater GitHub CDN Fix**: Fixed in-app update downloads rejecting signed GitHub Releases CDN redirect URLs with query parameters (release-assets.githubusercontent.com) and prevented long error messages from clipping update dialog buttons.\n• **True PC Fullscreen & Ambient Lock-Screen Constellation Display**: Native Win32 borderless fullscreen across your main PC monitor with display wake-lock, Lock-Screen Mode (L), F11 toggle, and automatic PC idle activation.\n• **Real Windows Lock Screen (Win+L) SMTC & PC Snowfall Fix**: Native WinRT System Media Transport Controls with album artwork, timeline, and live synced lyrics on the Windows lock screen, plus smooth PC snowfall animation even when unfocused or under Reduce Motion."
+    "en": "### What's New in ArgonMusic v3.8.0\n\n• **Kinetic Stack & Kinetic Stage (Poster + Metro Timeline) + Live Desktop Screen Stage**: Added 2 brand-new kinetic lyric display modes alongside Constellation Web, and play any of the 3 modes live right on your Windows desktop screen behind open windows with Album Cover Art, Transparent Wallpaper, or Black/White/Blue/Velvet themes.\n• **Silky 60fps Motion Blur & 10 Desktop Lyrics Fonts**: Eliminated animation jitter with smooth 60fps clock interpolation and directional motion blur on Desktop Widgets and Ambient modes, plus 10 selectable typography fonts.\n• **Translucent Cover Art UI Mode & Android Editorial Studio Fix**: New app-wide mode softly showing the playing album cover behind frosted surfaces across every screen, plus a responsive viewport-fitted Android Editorial Studio fullscreen player.\n• **Animated Year Rewind Launch Popup & Listening Age**: Homescreen Rewind popup & banner with Google-synced Recap or Local ArgonMusic Rewind, animated Listening Age odometer slide, drifting wrapped orbs, and Best-Part chorus audio on every page.",
+    "hi": "### What's New in ArgonMusic v3.8.0\n\n• **Kinetic Stack & Kinetic Stage (Poster + Metro Timeline) + Live Desktop Screen Stage**: Added 2 brand-new kinetic lyric display modes alongside Constellation Web, and play any of the 3 modes live right on your Windows desktop screen behind open windows with Album Cover Art, Transparent Wallpaper, or Black/White/Blue/Velvet themes.\n• **Silky 60fps Motion Blur & 10 Desktop Lyrics Fonts**: Eliminated animation jitter with smooth 60fps clock interpolation and directional motion blur on Desktop Widgets and Ambient modes, plus 10 selectable typography fonts.\n• **Translucent Cover Art UI Mode & Android Editorial Studio Fix**: New app-wide mode softly showing the playing album cover behind frosted surfaces across every screen, plus a responsive viewport-fitted Android Editorial Studio fullscreen player.\n• **Animated Year Rewind Launch Popup & Listening Age**: Homescreen Rewind popup & banner with Google-synced Recap or Local ArgonMusic Rewind, animated Listening Age odometer slide, drifting wrapped orbs, and Best-Part chorus audio on every page.",
+    "es": "### What's New in ArgonMusic v3.8.0\n\n• **Kinetic Stack & Kinetic Stage (Poster + Metro Timeline) + Live Desktop Screen Stage**: Added 2 brand-new kinetic lyric display modes alongside Constellation Web, and play any of the 3 modes live right on your Windows desktop screen behind open windows with Album Cover Art, Transparent Wallpaper, or Black/White/Blue/Velvet themes.\n• **Silky 60fps Motion Blur & 10 Desktop Lyrics Fonts**: Eliminated animation jitter with smooth 60fps clock interpolation and directional motion blur on Desktop Widgets and Ambient modes, plus 10 selectable typography fonts.\n• **Translucent Cover Art UI Mode & Android Editorial Studio Fix**: New app-wide mode softly showing the playing album cover behind frosted surfaces across every screen, plus a responsive viewport-fitted Android Editorial Studio fullscreen player.\n• **Animated Year Rewind Launch Popup & Listening Age**: Homescreen Rewind popup & banner with Google-synced Recap or Local ArgonMusic Rewind, animated Listening Age odometer slide, drifting wrapped orbs, and Best-Part chorus audio on every page."
   },
   "mandatory": false,
   "platforms": {
     "windows": {
-      "installer_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.7.3/ArgonMusic-Setup-x64-v3.7.3.exe",
-      "portable_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.7.3/ArgonMusic-v3.7.3-Windows-x64-Portable.zip",
-      "size": 29657191,
-      "sha256": "c2bf4930997208f1a69e5cacea61b4d393df1b15e96959c250bb152d228d8a38"
+      "installer_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.8.0/ArgonMusic-Setup-x64-v3.8.0.exe",
+      "portable_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.8.0/ArgonMusic-v3.8.0-Windows-x64-Portable.zip",
+      "size": 29735326,
+      "sha256": "22c21ae2eb9ad756e9be64182d13e25bf4c9b3e4c393de215429a5ea7cd1bc9c"
     },
     "android": {
-      "universal_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.7.3/ArgonMusic-v3.7.3-universal.apk",
-      "universal_size": 137316203,
-      "universal_sha256": "5ee341183f40fbfaf001ee75f0f443fb49b2f6e4b357e02bdad38c9ec1af8015",
-      "arm64_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.7.3/ArgonMusic-v3.7.3-arm64-v8a.apk",
-      "arm64_size": 48747180,
-      "arm64_sha256": "144da4db811081f9f9e2463f535eed08bc0d47c9413ae38e1f99e1a46763d75a",
-      "tv_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.7.3/ArgonMusic-v3.7.3-argon_tv.apk",
-      "tv_size": 132499307,
-      "tv_sha256": "a1778b1185d75065f7b836f09ad22b919411125a6616f71f54124be73f01bf11"
+      "universal_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.8.0/ArgonMusic-v3.8.0-universal.apk",
+      "universal_size": 137643883,
+      "universal_sha256": "dd46fa08787e14ad4b68efd98d74c688005f17aba9b12d8ad8d44e5a9cd0cd6b",
+      "arm64_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.8.0/ArgonMusic-v3.8.0-arm64-v8a.apk",
+      "arm64_size": 48812716,
+      "arm64_sha256": "efe356c160ce09a9f482540d13171bf9d676d7eb503941de0b53044ab4e8b85d",
+      "tv_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.8.0/ArgonMusic-v3.8.0-argon_tv.apk",
+      "tv_size": 132695915,
+      "tv_sha256": "e02cf2f58b1376d2ad35e9076db7bf7c06251fdbb20db93fe4cda05a42d9902c"
     }
   }
 }

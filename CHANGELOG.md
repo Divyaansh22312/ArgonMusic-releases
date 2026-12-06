@@ -2,6 +2,26 @@
 
 All notable changes to the ArgonMusic project are documented in this file.
 
+## [3.8.0] - 2026-12-06
+
+### Kinetic Ambient Lyric Modes, Live Desktop Screen Stage, Motion Blur, Desktop Lyrics Fonts, Android Editorial Fix, Translucent Cover Art UI & Animated Year Rewind Popup
+- **2 New Kinetic Ambient Lyric Modes (`ConstellationAmbientScreen`, `KineticStackPainter`, `KineticStagePainter`)**:
+  - **Kinetic Stack**: Giant bold stacked kinetic lock-screen typography with alternating primary & accent words, smart contextual keyword symbols/emojis, top digital clock, glowing perimeter border, and smooth slide-in motion blur.
+  - **Kinetic Stage (Poster & Metro)**: Dynamic per-phrase choreography rotating between 3D Depth Float, Bold Poster Block-Highlight Collage (with vibrant accent highlight blocks & vertical side stamps), and a Glowing Horizontal Metro Timeline with circular nodes and a smooth gliding progress cursor.
+- **Play Live Directly on Windows Desktop Screen (`windows_desktop_widget.h`, `windows_desktop_stage_painter.h`, `DesktopWidgetService`)**:
+  - Added a native Win32 click-through desktop-layer Live Stage (`HWND_BOTTOM`, zero focus stealing, clean instant teardown on app close) that projects **Constellation Web**, **Kinetic Stack**, and **Kinetic Stage** directly onto your Windows desktop screen behind open windows — with Album Cover Art, Transparent (over your own wallpaper), or solid/gradient color backdrops.
+- **Silky 60fps Interpolation, Directional Motion Blur & 10 Desktop Lyrics Fonts**:
+  - Replaced 20Hz stepping with a monotonic 60/120fps interpolated playback clock in `ConstellationAmbientScreen` and added true velocity-driven motion blur across Constellation, Kinetic modes, Floating Desktop Lyrics, and Rotating Desktop Vinyl.
+  - Added 10 curated fonts (`Segoe UI`, `Georgia`, `Bahnschrift`, `Impact`, `Garamond`, `Consolas`, `Trebuchet MS`, `Cambria`, `Franklin Gothic Medium`, `Segoe Script`) for Desktop Widget Lyrics and Kinetic displays.
+  - Expanded Ambient & Desktop backdrops with **Full-Bleed Album Cover Art** plus rich color themes (`Pure Black`, `Pure White`, `Electric Blue`, `Crimson Velvet`, `Album Gradient`, `Midnight Obsidian`, `Royal Noir`, `Emerald Dusk`, `Ultraviolet`).
+- **App-Wide Translucent Cover Art UI Mode (`ArgonShellBackdrop`, `ArgonLiquidGlassSurface`, `SettingsScreen`)**:
+  - Added an opt-in mode with adjustable opacity (`8%–45%`) that softly reveals the currently playing album artwork behind frosted surfaces across every screen on Desktop and Android.
+- **Android Editorial Studio Fullscreen Layout Fix (`EditorialStudioNowPlaying`)**:
+  - Fixed narrow-screen masthead overflow and upward layout shift on Android phones with a responsive compact masthead and viewport-fitted vertical proportions so the vinyl-and-sleeve deck, serif typography, live lyric ticker, scrubber, and transport controls fit cleanly inside every phone screen.
+- **Animated Year Rewind Launch Popup, Listening Age & Cloud Recap (`YearRewindPopup`, `Replay26Screen`, `MusicAgeCalculator`, `YouTubeMusicProvider`)**:
+  - Added a Home Screen launch popup & quick banner showing Cloud-synced Music Rewind (`FEmusic_listening_review` + `FEmusic_history`) when connected to Google, or Local ArgonMusic Rewind when offline/signed out.
+  - Added an animated **Listening / Music Age** slide with rolling odometer counter, spinning era dial, and decade DNA breakdown bars, plus drifting ambient wrapped orbs, spring entrance transitions, and live Best-Part chorus audio previews on every slide.
+
 ## [3.7.3] - 2026-12-06
 
 ### In-App Updater GitHub CDN Redirect Fix & Update Dialog Polish
