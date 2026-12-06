@@ -2,6 +2,16 @@
 
 All notable changes to the ArgonMusic project are documented in this file.
 
+## [3.8.55] - 2026-12-06
+
+### Ultra-HD Sharp Social Story Exports, Rewind Background Audio Fix & Android Kinetic UI Fit
+- **Ultra-HD Crisp Instagram Story & WhatsApp Exports (`Replay26Screen`, `LyricStoryCardDialog`, `LyricShareDialog`)**:
+  - Replaced fixed low pixel ratios (`2.0x` / `2.5x`, which rendered ~720p on phones) with dynamic Retina resolution scaling (`1440px–2600px` crisp PNG exports + `600px–1080px` album artwork loading) so Rewind cards and Argon Lyric Story Studio cards stay razor-sharp on Instagram Stories and WhatsApp.
+- **Rewind Slide-Scoped Audio & App Lifecycle Fix (`Replay26Screen`)**:
+  - Added `WidgetsBindingObserver` lifecycle tracking and external-share guards so Rewind preview audio and slide timers immediately pause the moment you leave the app (e.g. sharing to Instagram/WhatsApp or switching apps), leave Rewind, or advance to a slide without a featured track — preventing Rewind music from ever continuing to play in the background.
+- **Android Portrait Phone Layout Fix for Kinetic & Constellation Modes (`ConstellationAmbientScreen`, `kinetic_ambient_painters.dart`)**:
+  - Made the top HUD horizontally scrollable inside `SafeArea`, scaled the clock & watermark responsively on narrow phones, made the Glass Lock Card viewport-fitted & scrollable on compact screens (`360×640` through `412×915`), and added single-line width-fitting + responsive row/node windowing across **Constellation Web**, **Kinetic Stack**, **Kinetic Stage (Poster & Metro)**, and **Echo Wave** so lyrics and controls fit cleanly on every Android phone.
+
 ## [3.8.5] - 2026-12-06
 
 ### 60fps Desktop Stage, Display Scale, Echo Wave, Android Play-Protect-Safe Kinetic Mode, Lyric Story Studio, Expanded Rewind + Social Sharing, Blocky Modular UI, ArgonMan Companion & Smart Lyric Auto-Sync
