@@ -1,64 +1,64 @@
 {
   "manifest": {
-    "latest_version": "3.8.55",
-    "build_number": 79,
+    "latest_version": "3.8.56",
+    "build_number": 80,
     "min_supported_version": "2.0.0",
-    "published_at": "2026-12-06T09:14:51.982Z",
+    "published_at": "2026-12-06T09:45:05.569Z",
     "release_notes": {
-      "en": "### What's New in ArgonMusic v3.8.55\n\n• **Ultra-HD Sharp Instagram Story & WhatsApp Exports**: Upgraded Rewind slide & Argon Lyric Story Studio PNG capture from ~720p to crisp dynamic Retina resolution (1440px–2600px) so shared stories and lyric cards stay razor-sharp.\n• **Rewind Audio Stops Immediately When Leaving Slide or Opening Instagram**: Added full app lifecycle & share-sheet audio pausing so Rewind music only plays while you're actively viewing its slide and never keeps playing in the background when switching to Instagram or WhatsApp.\n• **Android Phone Fit Fix for Kinetic & Constellation Modes**: Responsive SafeArea scrollable HUD, phone-proportioned clock & lock card, automatic single-line word fitting, and mobile-optimized Poster & Metro layouts so Constellation Web, Kinetic Stack, Kinetic Stage, and Echo Wave fit every Android phone cleanly.\n• **Includes All v3.8.5 Highlights**: 60fps Windows Live Desktop Stage with Display Scale slider (70%–220%), Blocky Modular UI mode, ArgonMan Snowman Companion with per-section rewind, and Smart Auto Lyric Provider Switching.",
-      "hi": "### What's New in ArgonMusic v3.8.55\n\n• **Ultra-HD Sharp Instagram Story & WhatsApp Exports**: Upgraded Rewind slide & Argon Lyric Story Studio PNG capture from ~720p to crisp dynamic Retina resolution (1440px–2600px) so shared stories and lyric cards stay razor-sharp.\n• **Rewind Audio Stops Immediately When Leaving Slide or Opening Instagram**: Added full app lifecycle & share-sheet audio pausing so Rewind music only plays while you're actively viewing its slide and never keeps playing in the background when switching to Instagram or WhatsApp.\n• **Android Phone Fit Fix for Kinetic & Constellation Modes**: Responsive SafeArea scrollable HUD, phone-proportioned clock & lock card, automatic single-line word fitting, and mobile-optimized Poster & Metro layouts so Constellation Web, Kinetic Stack, Kinetic Stage, and Echo Wave fit every Android phone cleanly.\n• **Includes All v3.8.5 Highlights**: 60fps Windows Live Desktop Stage with Display Scale slider (70%–220%), Blocky Modular UI mode, ArgonMan Snowman Companion with per-section rewind, and Smart Auto Lyric Provider Switching.",
-      "es": "### What's New in ArgonMusic v3.8.55\n\n• **Ultra-HD Sharp Instagram Story & WhatsApp Exports**: Upgraded Rewind slide & Argon Lyric Story Studio PNG capture from ~720p to crisp dynamic Retina resolution (1440px–2600px) so shared stories and lyric cards stay razor-sharp.\n• **Rewind Audio Stops Immediately When Leaving Slide or Opening Instagram**: Added full app lifecycle & share-sheet audio pausing so Rewind music only plays while you're actively viewing its slide and never keeps playing in the background when switching to Instagram or WhatsApp.\n• **Android Phone Fit Fix for Kinetic & Constellation Modes**: Responsive SafeArea scrollable HUD, phone-proportioned clock & lock card, automatic single-line word fitting, and mobile-optimized Poster & Metro layouts so Constellation Web, Kinetic Stack, Kinetic Stage, and Echo Wave fit every Android phone cleanly.\n• **Includes All v3.8.5 Highlights**: 60fps Windows Live Desktop Stage with Display Scale slider (70%–220%), Blocky Modular UI mode, ArgonMan Snowman Companion with per-section rewind, and Smart Auto Lyric Provider Switching."
+      "en": "### What's New in ArgonMusic v3.8.56\n\n• **Critical Audio Fix — Original Recordings Only (No Cover Hijacks)**: Fixed a bug where songs like 'Lovers Rock — TV Girl' could play a cover version because cross-provider 320k matching matched songwriter credits and allowed a 15s duration gap. Matching now strictly verifies primary performing artists, enforces a tight 4s duration window, and rejects covers, tributes, lullabies, sped-up, nightcore, and lofi takes.\n• **True Native 1080×1920 Razor-Sharp Instagram Story Sharing**: Added an exact native 1080×1920 (9:16) high-quality JPEG-98 Android Story compositor in MainActivity so Instagram no longer halves oversized 20:9 PNG captures to ~585p, upgraded all Rewind cover artwork from 250px/300px to 600px–800px, and hides interactive chrome icons during clean poster export.\n• **Includes All v3.8.55 & v3.8.5 Highlights**: Slide-scoped Rewind audio (stops immediately when opening Instagram), Android Kinetic phone fit, 60fps Windows Live Desktop Stage with Display Scale slider, Lyric Story Card Studio, Blocky Modular UI, ArgonMan Snowman Companion, and Smart Auto Lyric Provider Switching.",
+      "hi": "### What's New in ArgonMusic v3.8.56\n\n• **Critical Audio Fix — Original Recordings Only (No Cover Hijacks)**: Fixed a bug where songs like 'Lovers Rock — TV Girl' could play a cover version because cross-provider 320k matching matched songwriter credits and allowed a 15s duration gap. Matching now strictly verifies primary performing artists, enforces a tight 4s duration window, and rejects covers, tributes, lullabies, sped-up, nightcore, and lofi takes.\n• **True Native 1080×1920 Razor-Sharp Instagram Story Sharing**: Added an exact native 1080×1920 (9:16) high-quality JPEG-98 Android Story compositor in MainActivity so Instagram no longer halves oversized 20:9 PNG captures to ~585p, upgraded all Rewind cover artwork from 250px/300px to 600px–800px, and hides interactive chrome icons during clean poster export.\n• **Includes All v3.8.55 & v3.8.5 Highlights**: Slide-scoped Rewind audio (stops immediately when opening Instagram), Android Kinetic phone fit, 60fps Windows Live Desktop Stage with Display Scale slider, Lyric Story Card Studio, Blocky Modular UI, ArgonMan Snowman Companion, and Smart Auto Lyric Provider Switching.",
+      "es": "### What's New in ArgonMusic v3.8.56\n\n• **Critical Audio Fix — Original Recordings Only (No Cover Hijacks)**: Fixed a bug where songs like 'Lovers Rock — TV Girl' could play a cover version because cross-provider 320k matching matched songwriter credits and allowed a 15s duration gap. Matching now strictly verifies primary performing artists, enforces a tight 4s duration window, and rejects covers, tributes, lullabies, sped-up, nightcore, and lofi takes.\n• **True Native 1080×1920 Razor-Sharp Instagram Story Sharing**: Added an exact native 1080×1920 (9:16) high-quality JPEG-98 Android Story compositor in MainActivity so Instagram no longer halves oversized 20:9 PNG captures to ~585p, upgraded all Rewind cover artwork from 250px/300px to 600px–800px, and hides interactive chrome icons during clean poster export.\n• **Includes All v3.8.55 & v3.8.5 Highlights**: Slide-scoped Rewind audio (stops immediately when opening Instagram), Android Kinetic phone fit, 60fps Windows Live Desktop Stage with Display Scale slider, Lyric Story Card Studio, Blocky Modular UI, ArgonMan Snowman Companion, and Smart Auto Lyric Provider Switching."
     },
     "mandatory": false,
     "platforms": {
       "windows": {
-        "installer_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.8.55/ArgonMusic-Setup-x64-v3.8.55.exe",
-        "portable_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.8.55/ArgonMusic-v3.8.55-Windows-x64-Portable.zip",
-        "size": 29807421,
-        "sha256": "7d79da7d9179aeb2d6d96525d557890a85d1313ba99f825eb77df665b295cf15"
+        "installer_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.8.56/ArgonMusic-Setup-x64-v3.8.56.exe",
+        "portable_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.8.56/ArgonMusic-v3.8.56-Windows-x64-Portable.zip",
+        "size": 29800915,
+        "sha256": "bd6f4e978750b5818d40b3a8f949dfc26c033a1e61440babaed693c59ce21cb6"
       },
       "android": {
-        "universal_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.8.55/ArgonMusic-v3.8.55-universal.apk",
-        "universal_size": 138151787,
-        "universal_sha256": "3e85c997fd28ac6ffbddab6088d7be059bd4b4b57e937e37559276717e5a9656",
-        "arm64_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.8.55/ArgonMusic-v3.8.55-arm64-v8a.apk",
+        "universal_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.8.56/ArgonMusic-v3.8.56-universal.apk",
+        "universal_size": 138168171,
+        "universal_sha256": "025dd699aaefdb1f78e0ab004348c0ae4d0e8afe9195fec03e9a419e21207550",
+        "arm64_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.8.56/ArgonMusic-v3.8.56-arm64-v8a.apk",
         "arm64_size": 49009324,
-        "arm64_sha256": "b2be4c3850b52b6056ab3703b058d04a407cb918f758b5a94415122c82964aae",
-        "tv_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.8.55/ArgonMusic-v3.8.55-argon_tv.apk",
+        "arm64_sha256": "d03eae901f0ef6610c914a7833a6c4b0a62f3b8204bbcafa01834473c10e5d12",
+        "tv_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.8.56/ArgonMusic-v3.8.56-argon_tv.apk",
         "tv_size": 133515115,
-        "tv_sha256": "39a9b959e532e19f4fc73d41b69403fa5fdf87536becaaffdc033d82bc8524f6"
+        "tv_sha256": "aa052f311c157b5435249e4aa00b4d93eb8033325f8c8d05e86c5954b94b9b92"
       }
     }
   },
-  "signature": "e2709aac8fe665a68cac717b8a053384573c2ffa565a0ef707ad45feee0b4f57883fbd27e960aeb11a97dc6dd93c57912d63c7f9260479e57138382e2f43e20c",
+  "signature": "a716af5f4c3c938344e16dfe303b74418514ac8e55fe6ae599df67d01fcb66e257e4f34b8ec388e2f337222f727e81de7a745593f1ccd31c6db9fcf09f27e60e",
   "public_key": "7c91e1fad4cb6660894dd265d705e2b7fc8dd4f77517e702b49598ebc57e319f",
-  "latest_version": "3.8.55",
-  "build_number": 79,
+  "latest_version": "3.8.56",
+  "build_number": 80,
   "min_supported_version": "2.0.0",
-  "published_at": "2026-12-06T09:14:51.982Z",
+  "published_at": "2026-12-06T09:45:05.569Z",
   "release_notes": {
-    "en": "### What's New in ArgonMusic v3.8.55\n\n• **Ultra-HD Sharp Instagram Story & WhatsApp Exports**: Upgraded Rewind slide & Argon Lyric Story Studio PNG capture from ~720p to crisp dynamic Retina resolution (1440px–2600px) so shared stories and lyric cards stay razor-sharp.\n• **Rewind Audio Stops Immediately When Leaving Slide or Opening Instagram**: Added full app lifecycle & share-sheet audio pausing so Rewind music only plays while you're actively viewing its slide and never keeps playing in the background when switching to Instagram or WhatsApp.\n• **Android Phone Fit Fix for Kinetic & Constellation Modes**: Responsive SafeArea scrollable HUD, phone-proportioned clock & lock card, automatic single-line word fitting, and mobile-optimized Poster & Metro layouts so Constellation Web, Kinetic Stack, Kinetic Stage, and Echo Wave fit every Android phone cleanly.\n• **Includes All v3.8.5 Highlights**: 60fps Windows Live Desktop Stage with Display Scale slider (70%–220%), Blocky Modular UI mode, ArgonMan Snowman Companion with per-section rewind, and Smart Auto Lyric Provider Switching.",
-    "hi": "### What's New in ArgonMusic v3.8.55\n\n• **Ultra-HD Sharp Instagram Story & WhatsApp Exports**: Upgraded Rewind slide & Argon Lyric Story Studio PNG capture from ~720p to crisp dynamic Retina resolution (1440px–2600px) so shared stories and lyric cards stay razor-sharp.\n• **Rewind Audio Stops Immediately When Leaving Slide or Opening Instagram**: Added full app lifecycle & share-sheet audio pausing so Rewind music only plays while you're actively viewing its slide and never keeps playing in the background when switching to Instagram or WhatsApp.\n• **Android Phone Fit Fix for Kinetic & Constellation Modes**: Responsive SafeArea scrollable HUD, phone-proportioned clock & lock card, automatic single-line word fitting, and mobile-optimized Poster & Metro layouts so Constellation Web, Kinetic Stack, Kinetic Stage, and Echo Wave fit every Android phone cleanly.\n• **Includes All v3.8.5 Highlights**: 60fps Windows Live Desktop Stage with Display Scale slider (70%–220%), Blocky Modular UI mode, ArgonMan Snowman Companion with per-section rewind, and Smart Auto Lyric Provider Switching.",
-    "es": "### What's New in ArgonMusic v3.8.55\n\n• **Ultra-HD Sharp Instagram Story & WhatsApp Exports**: Upgraded Rewind slide & Argon Lyric Story Studio PNG capture from ~720p to crisp dynamic Retina resolution (1440px–2600px) so shared stories and lyric cards stay razor-sharp.\n• **Rewind Audio Stops Immediately When Leaving Slide or Opening Instagram**: Added full app lifecycle & share-sheet audio pausing so Rewind music only plays while you're actively viewing its slide and never keeps playing in the background when switching to Instagram or WhatsApp.\n• **Android Phone Fit Fix for Kinetic & Constellation Modes**: Responsive SafeArea scrollable HUD, phone-proportioned clock & lock card, automatic single-line word fitting, and mobile-optimized Poster & Metro layouts so Constellation Web, Kinetic Stack, Kinetic Stage, and Echo Wave fit every Android phone cleanly.\n• **Includes All v3.8.5 Highlights**: 60fps Windows Live Desktop Stage with Display Scale slider (70%–220%), Blocky Modular UI mode, ArgonMan Snowman Companion with per-section rewind, and Smart Auto Lyric Provider Switching."
+    "en": "### What's New in ArgonMusic v3.8.56\n\n• **Critical Audio Fix — Original Recordings Only (No Cover Hijacks)**: Fixed a bug where songs like 'Lovers Rock — TV Girl' could play a cover version because cross-provider 320k matching matched songwriter credits and allowed a 15s duration gap. Matching now strictly verifies primary performing artists, enforces a tight 4s duration window, and rejects covers, tributes, lullabies, sped-up, nightcore, and lofi takes.\n• **True Native 1080×1920 Razor-Sharp Instagram Story Sharing**: Added an exact native 1080×1920 (9:16) high-quality JPEG-98 Android Story compositor in MainActivity so Instagram no longer halves oversized 20:9 PNG captures to ~585p, upgraded all Rewind cover artwork from 250px/300px to 600px–800px, and hides interactive chrome icons during clean poster export.\n• **Includes All v3.8.55 & v3.8.5 Highlights**: Slide-scoped Rewind audio (stops immediately when opening Instagram), Android Kinetic phone fit, 60fps Windows Live Desktop Stage with Display Scale slider, Lyric Story Card Studio, Blocky Modular UI, ArgonMan Snowman Companion, and Smart Auto Lyric Provider Switching.",
+    "hi": "### What's New in ArgonMusic v3.8.56\n\n• **Critical Audio Fix — Original Recordings Only (No Cover Hijacks)**: Fixed a bug where songs like 'Lovers Rock — TV Girl' could play a cover version because cross-provider 320k matching matched songwriter credits and allowed a 15s duration gap. Matching now strictly verifies primary performing artists, enforces a tight 4s duration window, and rejects covers, tributes, lullabies, sped-up, nightcore, and lofi takes.\n• **True Native 1080×1920 Razor-Sharp Instagram Story Sharing**: Added an exact native 1080×1920 (9:16) high-quality JPEG-98 Android Story compositor in MainActivity so Instagram no longer halves oversized 20:9 PNG captures to ~585p, upgraded all Rewind cover artwork from 250px/300px to 600px–800px, and hides interactive chrome icons during clean poster export.\n• **Includes All v3.8.55 & v3.8.5 Highlights**: Slide-scoped Rewind audio (stops immediately when opening Instagram), Android Kinetic phone fit, 60fps Windows Live Desktop Stage with Display Scale slider, Lyric Story Card Studio, Blocky Modular UI, ArgonMan Snowman Companion, and Smart Auto Lyric Provider Switching.",
+    "es": "### What's New in ArgonMusic v3.8.56\n\n• **Critical Audio Fix — Original Recordings Only (No Cover Hijacks)**: Fixed a bug where songs like 'Lovers Rock — TV Girl' could play a cover version because cross-provider 320k matching matched songwriter credits and allowed a 15s duration gap. Matching now strictly verifies primary performing artists, enforces a tight 4s duration window, and rejects covers, tributes, lullabies, sped-up, nightcore, and lofi takes.\n• **True Native 1080×1920 Razor-Sharp Instagram Story Sharing**: Added an exact native 1080×1920 (9:16) high-quality JPEG-98 Android Story compositor in MainActivity so Instagram no longer halves oversized 20:9 PNG captures to ~585p, upgraded all Rewind cover artwork from 250px/300px to 600px–800px, and hides interactive chrome icons during clean poster export.\n• **Includes All v3.8.55 & v3.8.5 Highlights**: Slide-scoped Rewind audio (stops immediately when opening Instagram), Android Kinetic phone fit, 60fps Windows Live Desktop Stage with Display Scale slider, Lyric Story Card Studio, Blocky Modular UI, ArgonMan Snowman Companion, and Smart Auto Lyric Provider Switching."
   },
   "mandatory": false,
   "platforms": {
     "windows": {
-      "installer_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.8.55/ArgonMusic-Setup-x64-v3.8.55.exe",
-      "portable_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.8.55/ArgonMusic-v3.8.55-Windows-x64-Portable.zip",
-      "size": 29807421,
-      "sha256": "7d79da7d9179aeb2d6d96525d557890a85d1313ba99f825eb77df665b295cf15"
+      "installer_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.8.56/ArgonMusic-Setup-x64-v3.8.56.exe",
+      "portable_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.8.56/ArgonMusic-v3.8.56-Windows-x64-Portable.zip",
+      "size": 29800915,
+      "sha256": "bd6f4e978750b5818d40b3a8f949dfc26c033a1e61440babaed693c59ce21cb6"
     },
     "android": {
-      "universal_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.8.55/ArgonMusic-v3.8.55-universal.apk",
-      "universal_size": 138151787,
-      "universal_sha256": "3e85c997fd28ac6ffbddab6088d7be059bd4b4b57e937e37559276717e5a9656",
-      "arm64_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.8.55/ArgonMusic-v3.8.55-arm64-v8a.apk",
+      "universal_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.8.56/ArgonMusic-v3.8.56-universal.apk",
+      "universal_size": 138168171,
+      "universal_sha256": "025dd699aaefdb1f78e0ab004348c0ae4d0e8afe9195fec03e9a419e21207550",
+      "arm64_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.8.56/ArgonMusic-v3.8.56-arm64-v8a.apk",
       "arm64_size": 49009324,
-      "arm64_sha256": "b2be4c3850b52b6056ab3703b058d04a407cb918f758b5a94415122c82964aae",
-      "tv_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.8.55/ArgonMusic-v3.8.55-argon_tv.apk",
+      "arm64_sha256": "d03eae901f0ef6610c914a7833a6c4b0a62f3b8204bbcafa01834473c10e5d12",
+      "tv_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.8.56/ArgonMusic-v3.8.56-argon_tv.apk",
       "tv_size": 133515115,
-      "tv_sha256": "39a9b959e532e19f4fc73d41b69403fa5fdf87536becaaffdc033d82bc8524f6"
+      "tv_sha256": "aa052f311c157b5435249e4aa00b4d93eb8033325f8c8d05e86c5954b94b9b92"
     }
   }
 }

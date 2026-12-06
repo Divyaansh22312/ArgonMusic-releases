@@ -2,6 +2,16 @@
 
 All notable changes to the ArgonMusic project are documented in this file.
 
+## [3.8.56] - 2026-12-06
+
+### Critical Fix: Original Audio Track Matching (No More Cover Hijacks) & True Native 1080p Instagram Story Export
+- **Fixed Cover/Tribute Audio Substitution Bug (`JioSaavnAudioResolver`, `TrackMatcher`)**:
+  - Root cause: Cross-provider 320k lookup previously included composer/songwriter `artists` credits alongside `primary_artists` and allowed a 15-second duration tolerance without rejecting cover/tribute markers — causing songs like **Lovers Rock — TV Girl** to be hijacked by cover versions (e.g. `eyeroze; Melodyz Town`) that credited the original artist as songwriter.
+  - Now strictly requires the target's primary performing artist to match `primary_artists` (exact normalized match, ignoring composer/writer credits), tightens duration matching from `15s` to `4s`, removes unsafe title-only fallback queries, and rejects `cover`, `tribute`, `performs`, `lullaby`, `karaoke`, `lofi`, `sped up`, `nightcore`, `piano`, `guitar`, `string quartet`, and `mashup` markers across both titles and album names.
+- **Fixed Low-Res Instagram Story Sharing on Android (`MainActivity.kt`, `Replay26Screen`)**:
+  - Root cause: Capturing tall 20:9 phone screens at `1170×2600` exceeded Instagram Stories' `1080×1920` canvas, causing Android Instagram's `BitmapFactory.inSampleSize = 2` to halve the image to ~585p before re-stretching it.
+  - Added a native `composeSharpInstagramStory1080p()` compositor in `MainActivity.kt` that step-downsamples and frames Rewind slides and Lyric Story cards onto an **exact native `1080×1920` (9:16)** high-quality JPEG (`quality = 98`, `inSampleSize = 1`), hides interactive mute/close/share buttons during capture, matches the active slide's exact gradient, and upgrades all Rewind artwork thumbnails from `250px/300px` to `600px–800px`.
+
 ## [3.8.55] - 2026-12-06
 
 ### Ultra-HD Sharp Social Story Exports, Rewind Background Audio Fix & Android Kinetic UI Fit
