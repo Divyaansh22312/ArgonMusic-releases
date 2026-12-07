@@ -2,6 +2,33 @@
 
 All notable changes to the ArgonMusic project are documented in this file.
 
+## [3.9.0] - 2026-12-07
+
+### Monochrome Lossless FLAC Addon, Android Playback Reliability Overhaul, Apple / BitChord UI, Dynamic Cover & Album/Artist Pages, Gallery PNG Lyric Cards, Fullscreen Landscape Music Videos & Android TV Parity
+- **Monochrome Lossless FLAC Addon & Manifest Installer (`LosslessModuleService`, `AppSettings`, `SettingsScreen`, `SearchScreen`, `UnifiedMusicRepository`)**:
+  - Pre-registered the **Monochrome Music** lossless FLAC addon (`https://2vjo4u33in.apps.bot-hosting.cloud/manifest.json`) alongside Archive.org FLAC with live health probing, direct lossless track resolution, and `/stream/{id}` fallback.
+  - Added a 1-tap **Manifest `.json` URL Installer** in **Settings → Audio / Lossless Addons** that fetches addon metadata (`id`, `name`, `version`, `description`) and persists enabled/disabled state across restarts.
+  - Wired Monochrome & installed lossless addons into the **Addons** Search tab so users can search and play Hi-Res FLAC tracks directly.
+- **Android Audio Playback Fixes across Rust, Kotlin & Dart (`rust_core`, `AndroidAudioBridge.kt`, `JioSaavnAudioResolver`, `UnifiedMusicRepository`, `PlayerController`)**:
+  - Fixed Android `Permission denied` temp-file failures in `rust_core` by populating a writable `WRITABLE_CACHE_DIR` from `context.getCacheDir().getAbsolutePath()` via JNI (`get_writable_temp_dir()`).
+  - Added magic-byte container detection (`fLaC`, `WEBM`, `OGG`, `WAV`, `MP3`, `M4A`) in `rust_core/src/decoder.rs` so extensionless FLAC streams (such as Monochrome tracks) decode reliably without misidentifying them as M4A, plus graceful `416` EOF handling and bounded `200 OK` non-range reads in `http_stream.rs`.
+  - Upgraded `rust_core/src/innertube.rs` to fetch `visitorData` cleanly via `/youtubei/v1/visitor_id`, prioritize the `IOS` and `IOS_MUSIC` clients that return direct playable streams, and fall back gracefully to progressive streams.
+  - Added a universal Android `AudioTrack` fallback (`openDefaultAudioTrack` / `AndroidAudioTrackStream::start_default`) whenever `cpal`/Oboe/AAudio fails to open on certain Android devices.
+  - Upgraded `JioSaavnAudioResolver` URLs to `https://` (required by `usesCleartextTraffic="false"`), honored `supports320`, restricted the test-URL shortcut strictly to `FLUTTER_TEST`, and added automatic cache eviction + cross-provider fallback whenever a stream fails on an expired/broken URL.
+- **Apple Music / BitChord UI Style (`ArgonLiquidGlassSurface`, `GlassContainer`, `MobileMiniPlayer`, `HomeShelfCard`, `QuickStyleSwitcherDialog`, `SettingsScreen`)**:
+  - Replaced legacy sharp-cornered "Blocky Modular" surfaces across Home, Search, Library, Explore, Bottom Nav, and Mini Player with a frosted, rounded **Apple / BitChord** UI featuring 20px translucent cards, 22px pill mini-player, floating capsule navigation, and frameless high-resolution editorial artwork shelves (while keeping Now Playing player styles untouched).
+- **Upgraded Cover Arts & Dynamic Album / Playlist / Artist Pages (`ArgonArtworkImage`, `ArtworkColorExtractor`, `CollectionPalette`, `DetailScreen`, `ArtistScreen`)**:
+  - Removed dual `cacheWidth`/`cacheHeight` image constraints so non-square covers and wide artist banners never stretch, and added an automatic thumbnail fallback chain (`maxresdefault` → `sddefault` → `hqdefault` → `mqdefault`) so missing high-res thumbnails never render blank.
+  - Added real dominant cover-art color extraction so Album, Playlist, and Artist pages render full-bleed hero artwork (`360px`/`375px` on mobile, blurred ambient header + `172px` floating cover on desktop) dissolving seamlessly into the real artwork palette, plus an Apple Music–style **Featured Release** glass card on Artist pages.
+- **Fixed Lyric Card & Rewind PNG Saving + Sharing (`MainActivity.kt`, `SystemIntegrationService`, `LyricStoryCardDialog`, `LyricShareDialog`, `Replay26Screen`)**:
+  - Added a native Android `MediaStore` (`Pictures/ArgonMusic`) + `MediaScannerConnection` gallery saver (`saveImageToGallery`) and Windows `Pictures\ArgonMusic` saver with graceful pixel-ratio fallback (`[preferred, 3.5, 2.5, 1.5]`) and visible SnackBar confirmations.
+  - Added a dedicated **Save PNG** button in `LyricShareDialog` and fixed `MainActivity.shareFile` to stage files inside `cacheDir/shared_exports/` so sharing never fails with `ARG_ERROR`.
+- **Fullscreen & Landscape Music Video on Every Platform (`MusicVideoPlayerWidget`, `FullscreenNowPlaying`, `TvShell`)**:
+  - Added **Landscape / Portrait rotation toggle** (`video_landscape_toggle_button`) and **Widescreen Fill / Fit toggle** (`video_aspect_fill_toggle_button`) plus keyboard/D-pad shortcuts (`F`, `F11`, `Esc`, `Space`, `Left`/`Right`).
+  - Wired sticky immersive landscape mode on Android mobile (with automatic portrait restore on exit), native Win32 borderless fullscreen on Windows desktop, and edge-to-edge fullscreen video on Android TV.
+- **Expanded Android TV Parity (`TvShell`, `TvNowPlayingStage`, `TvSettingsView`)**:
+  - Brought Audio Quality selector, Monochrome Lossless FLAC toggle + health check, Apple/BitChord UI toggle, 7-Band EQ presets, 3D Spatial, 8D Orbital, Loudness Normalization, Autoplay, Smart Lyric Auto-Switch, Sleep Timer, Signal Path Inspector, Argon Audio Lab, Personalized AI Mixes shelf, Like/Favorite, Smart Radio, Ambient Kinetic Stage, Year Rewind, and edge-to-edge Fullscreen Music Video to `argon_tv.apk`.
+
 ## [3.8.56] - 2026-12-06
 
 ### Critical Fix: Original Audio Track Matching (No More Cover Hijacks) & True Native 1080p Instagram Story Export
