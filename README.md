@@ -9,7 +9,7 @@
 **A fast, distraction-free, ad-free Hi-Res music player for Windows, Android & Android TV — powered by a custom bit-perfect Rust audio engine.**
 
 [![Latest Release](https://img.shields.io/github/v/release/Divyaansh22312/ArgonMusic-releases?label=Latest%20Release&color=a855f7&style=for-the-badge)](https://github.com/Divyaansh22312/ArgonMusic-releases/releases/latest)
-[![Version](https://img.shields.io/badge/Version-v3.9.0-36C98A?style=for-the-badge)](https://github.com/Divyaansh22312/ArgonMusic-releases/releases/latest)
+[![Version](https://img.shields.io/badge/Version-v3.9.1-36C98A?style=for-the-badge)](https://github.com/Divyaansh22312/ArgonMusic-releases/releases/latest)
 [![Platforms](https://img.shields.io/badge/Platforms-Windows%20%7C%20Android%20%7C%20Android%20TV-1e293b?style=for-the-badge)](#downloads--installation)
 [![Engine](https://img.shields.io/badge/Audio%20Core-Rust%20Bit--Perfect-059669?style=for-the-badge)](#audiophile-rust-audio-engine)
 [![Privacy](https://img.shields.io/badge/Ads%20%26%20Tracking-Zero-0f172a?style=for-the-badge)](#about-argonmusic)
@@ -71,15 +71,17 @@ Whether you are streaming Hi-Res **Monochrome Lossless FLAC** addons, connecting
 - **Custom `.json` Manifest Addons**: Paste any compatible addon `manifest.json` URL in Settings to install and toggle third-party lossless audio sources cleanly.
 - **Multi-Source Playback & Offline Downloads**: Play local lossless files (`FLAC`, `ALAC`, `WAV`, `DSD`, `Opus`, `MP3`), connect **Subsonic / Navidrome** servers, or download tracks offline with embedded artwork & tags.
 
-### Apple / BitChord UI, Dynamic Cover Pages & Signature Themes
-- **Apple / BitChord UI Mode**: Frosted rounded cards, floating capsule navigation, 22px pill mini-player, and frameless high-resolution artwork shelves across Home, Search, Library, and Explore.
+### Apple / BitChord UI, Fluid Animations, Cinematic Themes & Dynamic Cover Pages
+- **Silky App-Wide Animations (Windows, Android & TV)**: GPU-composited slide/scale/fade page transitions, smooth Now Playing expand/collapse morphing, sliding Lyrics & Queue side panels, and fluid Android TV navigation & focus animations — optimized for smooth 60–120fps scrolling on Android with a lighter Rust release build.
+- **12 Better Lyrics & ytm-rs Cinematic Mode Themes**: Choose from **Apple Music**, **ytm-rs**, **Material 3**, **Spicy**, **Spinning Record** (rotating vinyl album disc), **reCover** (full-bleed translucent cover art canvas), **Even Better Lyrics**, **Spotlight**, **Fluent Glass**, **Aurora Mesh**, **Noir Cinema**, and **Classic Focus** with adjustable **Translucent Cover Art** intensity and live synced lyrics.
+- **Apple / BitChord UI & Duotone Genre Covers**: Frosted rounded cards, floating capsule navigation, 22px pill mini-player, frameless high-resolution artwork shelves, and color-washed editorial duotone mood & genre cards across Explore and Search.
 - **Full-Bleed Dynamic Album, Playlist & Artist Pages**: High-resolution non-stretched cover artwork with automatic fallback chains, real dominant color extraction, full-bleed fading hero banners, and Apple Music–style **Featured Release** cards on Artist pages.
 - **Themes Built for Every Mood**: **Obsidian Bloom** (`#071A14` + `#36C98A`), **Light Ivory**, **Midnight OLED**, **Argon Glass**, **Editorial Studio**, **Neon Synth**, **Twilight Pulse**, **Royal Aurum**, **Argon Festive**, and **Translucent Cover Art UI**.
 
 ### Fullscreen Landscape Music Videos, Synced Lyrics & Gallery PNG Cards
 - **1080p Fullscreen & Landscape Music Videos on Every Platform**: Switch seamlessly between Song, Video, Visualizer, and Lyrics synced to the Rust audio master clock — featuring **Landscape/Portrait lock** on Android, native **Win32 borderless fullscreen** on Windows, **Widescreen Fill/Fit** toggle, and edge-to-edge video on Android TV.
 - **Millisecond Word-Synced Lyrics & Kinetic Ambient Modes**: Karaoke-style word and line highlighting with smart automatic provider switching, plus 4 fullscreen kinetic displays (**Constellation Web**, **Kinetic Stack**, **Kinetic Stage**, **Echo Wave**).
-- **Argon Lyric Story Studio & Gallery PNG Export**: Create custom lyric cards with 12 backdrops and 8 fonts, save crisp high-DPI **PNG** files directly to **Android Gallery (`Pictures/ArgonMusic`)** and **Windows Pictures**, or share directly to **Instagram Stories** (native 1080×1920 compositor) and **WhatsApp**.
+- **Rich Shareable Cover Cards & Gallery PNG Studio**: Share songs, albums, playlists, artists, lyric cards, and Rewind slides directly to **WhatsApp**, **Instagram Stories** (native 1080×1920 compositor), and system Share Sheet with rendered cover-art PNG cards and clickable **`https://argonmusic.vercel.app`** links, or save crisp high-DPI PNGs directly to **Android Gallery (`Pictures/ArgonMusic`)** and **Windows Pictures**.
 
 ### AI Mixes, AI DJ, Year Rewind & Android TV Parity
 - **Personalized Mixes, Prompt Mixes & HumSearch**: Curated mixes (*Daily Taste*, *Deep Focus*, *Energy Surge*, *Nightfall Chill*), Gemini natural-language Prompt Mixes, **AI DJ**, **HumSearch**, **Genre Universe Map**, and **17-Slide Year Rewind**.

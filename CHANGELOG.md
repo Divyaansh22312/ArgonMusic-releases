@@ -2,6 +2,33 @@
 
 All notable changes to the ArgonMusic project are documented in this file.
 
+## [3.9.1] - 2026-12-07
+
+### Fluid App-Wide Animations (PC, Android & TV), Lighter & Faster Android Build, 12 Better Lyrics Cinematic Mode Themes, Duotone Explore/Search Genre Covers, Clean TV Player & Rich Shareable Cover Cards Everywhere
+- **Silky App-Wide Animations on Windows, Android & Android TV (`page_transition.dart`, `desktop_shell.dart`, `mobile_shell.dart`, `tv_shell.dart`, `tv_now_playing_stage.dart`, `tv_focus_widgets.dart`, `fullscreen_now_playing.dart`)**:
+  - Upgraded page & tab transitions (`ArgonPageTransition`) with GPU-composited slide + micro-scale + fade curves across Desktop, Mobile, and Android TV.
+  - Added smooth vertical rise-and-morph transitions (`ArgonNowPlayingOverlayTransition`) when expanding/collapsing Fullscreen Now Playing on Desktop & Android, plus smooth horizontal slide-and-resize transitions (`ArgonSlidePanelTransition`) for Lyrics/Queue side panels and smooth mini-player & TV nav rail reveal animations.
+  - Added `ArgonFluidRoute` for pushed Album, Artist, Playlist, and Genre screens, and animated Artwork <-> Visualizer / Lyrics <-> Queue / Music Video morphing while honoring Reduce Motion.
+- **Lighter Android Build & App-Wide Performance Optimizations (`rust_core/Cargo.toml`, `argon_shell_backdrop.dart`, `mobile_mini_player.dart`, `mobile_bottom_nav.dart`, `library_screen.dart`, `fullscreen_now_playing.dart`)**:
+  - Enabled `strip = "debuginfo"`, `debug = false`, and `lto = "thin"` in `rust_core` release builds to strip heavy DWARF debug info while preserving all JNI/FRB symbols — dramatically reducing Android APK size and improving native performance.
+  - Eliminated continuous 60fps full-screen backdrop redraws on Android, removed stacked live `BackdropFilter` layers from scrollable Library grids and `MobileMiniPlayer` (replacing with `RepaintBoundary`-cached pre-blurred artwork), and tuned Android blur sigmas and background decode resolutions without removing any visual features.
+- **12 Better Lyrics & ytm-rs Cinematic Mode Themes + Translucent Cover Art (`cinematic_mode_stage.dart`, `app_settings.dart`, `fullscreen_now_playing.dart`, `settings_screen.dart`)**:
+  - Upgraded **Cinematic Focus Mode** with 12 selectable themes: **Apple Music**, **ytm-rs**, **Material 3**, **Spicy**, **Spinning Record** (rotating vinyl album disc), **reCover** (full-bleed translucent cover art canvas), **Even Better Lyrics**, **Spotlight**, **Fluent Glass**, **Aurora Mesh**, **Noir Cinema**, and **Classic Focus**.
+  - Added an in-stage 1-tap **Theme Picker** plus Settings controls for **Translucent Cover Art Backdrop**, **Cover Intensity slider**, and **Show Synced Lyrics in Cinematic Mode**.
+- **Redesigned Explore & Search Duotone Genre Covers (`duotone_genre_card.dart`, `explore_screen.dart`, `search_screen.dart`)**:
+  - Replaced plain Explore & Search genre tiles with vibrant duotone color-washed editorial cover-art cards (`Chill`, `Commute`, `Energize`, `Feel good`, `Focus`, `Gaming`, `Party`, `Romance`, `Sad`, `Sleep`, `Workout`, and all music genres) featuring bold bottom-left labels and tactile hover/press lift.
+- **Cleaner Android TV Player UI (`tv_now_playing_stage.dart`)**:
+  - Removed the `Opus` / `Ultra 320k` codec/bitrate badge clutter from the Android TV Now Playing screen.
+- **Distinct Apple Music / BitChord UI vs. Minimalist Mode (`home_screen.dart`, `explore_screen.dart`, `library_screen.dart`, `search_screen.dart`, `home_shelf_card.dart`, `argon_liquid_glass.dart`, `argon_shell_backdrop.dart`, `sidebar.dart`, `bottom_player_bar.dart`, `mobile_bottom_nav.dart`, `mobile_mini_player.dart`)**:
+  - Upgraded **Apple Music / BitChord UI** with bold editorial page headers (`LISTEN NOW`, `BROWSE`, `LIBRARY`, `SEARCH`), tall featured editorial hero cards (`_buildAppleEditorialHeroShelf`) with color-matched frosted bottom captions, richer translucent album-tinted surfaces & accents, and rounded capsule/pill shelf styling.
+  - Kept **Minimalist Mode** quiet, low-contrast, and hairline-based (`0.8px` hairline borders, zero drop shadows, clean compact headers).
+- **Music Video Fullscreen & Landscape Fixes (`MainActivity.kt`, `system_integration_service.dart`, `music_video_player_widget.dart`, `fullscreen_now_playing.dart`)**:
+  - Added native Android `Activity.setRequestedOrientation(SCREEN_ORIENTATION_SENSOR_LANDSCAPE / UNSPECIFIED)` + `WindowInsetsControllerCompat` immersive sticky mode (with short-edges display cutout support and keep-screen-on) in `MainActivity.kt`.
+  - Eliminated top-right Fill/Landscape/Fullscreen button overlap with `_buildTopBadgeOverlay`, wrapped overlays and notices in `SafeArea`, kept `MusicVideoPlayerWidget` & `VideoPlayer` mounted in a persistent root `Stack` slot so fullscreen/inline swaps never tear down the video surface, and stopped silently blocking music videos in Minimalist Mode.
+- **Rich Shareable Cover Cards & Clickable ArgonMusic Links Everywhere (`track_share_dialog.dart`, `detail_screen.dart`, `artist_screen.dart`, `lyric_story_card_dialog.dart`, `replay_26_screen.dart`)**:
+  - Rebuilt Track, Album, Playlist, and Artist sharing with a rendered **Cover Art Share Card PNG** paired with a clickable `https://argonmusic.vercel.app` share link and 1-tap **WhatsApp**, **Instagram Story**, **Share Sheet**, **Save PNG**, and **Copy Link** buttons.
+  - Added clickable `https://argonmusic.vercel.app` links and Instagram Story `contentUrl` metadata to Lyric Story Cards and Year Rewind shares.
+
 ## [3.9.0] - 2026-12-07
 
 ### Monochrome Lossless FLAC Addon, Android Playback Reliability Overhaul, Apple / BitChord UI, Dynamic Cover & Album/Artist Pages, Gallery PNG Lyric Cards, Fullscreen Landscape Music Videos & Android TV Parity
