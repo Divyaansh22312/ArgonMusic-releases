@@ -2,6 +2,21 @@
 
 All notable changes to the ArgonMusic project are documented in this file.
 
+## [3.9.26] - 2026-12-09
+
+### Windows PC RAM Optimization, Playback Version-Switch & Stop Fix, Instant Music Video Startup & Cleaner Desktop Right Panel
+- **Removed Right-Panel Signal Path Card on PC (`ArgonRightPanel`)**:
+  - Removed the `Audio Processing Active` / `Source (Opus) decoded to 32-bit float` banner from the desktop right panel for a cleaner, distraction-free queue & lyrics sidebar (Signal Path remains accessible via Settings and the More menu).
+- **Fixed Mid-Song Stop/Reload & Wrong-Version Swaps (`TrackMatcher`, `UnifiedMusicRepository`, `PlayerController`)**:
+  - Added strict derivative & mashup protection (`TrackMatcher.isDerivativeOrMashup`) across title, artist, and album metadata so DJ mashups, remixes, slowed/reverb, covers, live sets, and multi-artist `x`/`vs` mashups ALWAYS play their authentic original stream and are never swapped to a studio recording.
+  - Restricted background `_raceQualityUpgrade` strictly to fast local/Subsonic libraries (`includeRemoteModules: false`) so already-playing tracks are never interrupted mid-song to re-query remote lossless addons.
+- **Fixed Windows Music Video Startup Lag (`main.dart`, `MusicVideoPlayerWidget`)**:
+  - Switched Windows `fvp` hardware decoder priority to `['D3D11', 'DXVA', 'FFmpeg', 'dav1d']` (removing slow MFT/CUDA probe stalls), tuned startup pre-buffer to `600+6000` with `demux.buffer.ranges: 2`, preferred fast-seeking direct MP4 on Windows (with HLS fallback), and skipped redundant initial `seekTo` near `0:00`.
+- **Major Windows PC Memory Optimization (Zero Features Removed)**:
+  - Replaced per-track `reqwest::blocking::Client` creation in `rust_core` (`http_stream.rs`, `decoder.rs`) with a single shared `OnceLock<Client>` and added `Drop` cleanup on `HttpMediaSource`, eliminating leaked Tokio runtimes, OS threads, and TLS pools across song skips.
+  - Fixed an async `VideoPlayerController` leak in `AnimatedArtworkWidget` via `_loadEpoch` cancellation guards.
+  - Reduced `fvp` demux packet cache 4×, decoded blurred translucent cover-art backdrops at `256px` on Windows, capped desktop artwork raster decode to `768px`, added LRU caps to color/video caches, and added `AppPerformanceManager.trimImageCacheIfNeeded()` across track changes.
+
 ## [3.9.25] - 2026-12-09
 
 ### Smooth Music Video Playback & Stall Recovery, 6 Real-Time Acoustic Spatial DSP Profiles, Practical Equalizer Templates, Alphabetical Settings, Clean Normal-Mode Now Playing & 8 Subtle Micro-Animations
