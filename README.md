@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="docs/showcase/hero_banner.png" alt="ArgonMusic 3.9.0 — Bit-Perfect Rust Audio Core, Monochrome Lossless FLAC, Apple & BitChord UI, Fullscreen Music Videos across Windows, Android & Android TV." width="100%" />
+<img src="docs/showcase/hero_banner.png" alt="ArgonMusic 3.9.25 — Bit-Perfect Rust Audio Core, 6 Spatial DSP Profiles, Editorial Studio UI, and Smooth 1080p Music Videos across Windows, Android & Android TV." width="100%" />
 
 <br />
 
@@ -27,7 +27,7 @@
 
 ## About ArgonMusic
 
-**ArgonMusic** is built for people who care deeply about how their music **sounds**, **looks**, and **feels**. Instead of wrapping a heavy web player in ads and trackers, ArgonMusic pairs a fluid **Flutter** interface (**Apple / BitChord UI**, dynamic album-tinted pages, and **Obsidian Bloom** themes) with an in-process **native Rust audio DSP engine** (`Symphonia` + `Rubato` + `WASAPI Exclusive` / `AAudio` / `USB DAC` + universal Android `AudioTrack` fallback).
+**ArgonMusic** is built for people who care deeply about how their music **sounds**, **looks**, and **feels**. Instead of wrapping a heavy web player in ads and trackers, ArgonMusic pairs a fluid **Flutter** interface (**Editorial Studio**, **Argon Fluid** dynamic album-tinted pages, and **Obsidian Bloom** themes) with an in-process **native Rust audio DSP engine** (`Symphonia` + `Rubato` + `WASAPI Exclusive` / `AAudio` / `USB DAC` + universal Android `AudioTrack` fallback).
 
 Whether you are streaming Hi-Res **Monochrome Lossless FLAC** addons, connecting your self-hosted **Subsonic / Navidrome** server, or listening to local **24-bit FLAC / ALAC / WAV** libraries, ArgonMusic connects directly from your device with **zero middleman servers, zero ads, and zero telemetry**.
 
@@ -36,7 +36,7 @@ Whether you are streaming Hi-Res **Monochrome Lossless FLAC** addons, connecting
 | **Pure Sound First** | Native Rust pipeline with Bit-Perfect WASAPI Exclusive / Android USB DAC / AAudio output, live & between-songs audio device switching, 32-bit float DSP, and live Signal Path inspection |
 | **6 Acoustic Spatial DSP Profiles** | Real-time 64-bit biquad & HRTF soundstage profiles for **Dolby Atmos**, **Dolby Resonance**, **Dirac Live**, **DTS:X**, **Meridian**, and **THX**, plus 14 practical listener Equalizer templates |
 | **Monochrome Lossless FLAC** | Pre-configured Hi-Res FLAC addon plus 1-tap custom `.json` manifest addon installer and direct Addons search |
-| **Editorial Studio & Apple Fluid UI** | Magazine-style Editorial Studio home layout, refined serif/sans typography, subtle hardware-composited micro-animations, glowing progress bar, and full-bleed Album & Artist pages tinted from real artwork colors |
+| **Editorial Studio & Argon Fluid UI** | Magazine-style Editorial Studio home layout, refined serif/sans typography, subtle hardware-composited micro-animations, glowing progress bar, and full-bleed Album & Artist pages tinted from real artwork colors |
 | **Windows, Android & TV Parity** | Stall-resistant 1080p Music Videos, 60fps Windows Live Stage & widgets, Gallery PNG Lyric Cards & home widgets on Android, and full 10-foot parity on Android TV |
 | **Verified Releases** | Every update manifest is cryptographically signed with **Ed25519** and verified with **SHA-256** checksums |
 
@@ -45,15 +45,15 @@ Whether you are streaming Hi-Res **Monochrome Lossless FLAC** addons, connecting
 ## Showcase
 
 <p align="center">
-  <img src="docs/showcase/ss1_ui_themes.png" alt="ArgonMusic 3.9.0 — Light Ivory, Obsidian Bloom, and Apple / BitChord UI Themes" width="49%" />
-  <img src="docs/showcase/ss2_player_themes.png" alt="ArgonMusic 3.9.0 — Argon Glass, Kinetic Word-Synced Lyrics + Hi-Res FLAC, and Editorial Studio Now Playing" width="49%" />
+  <img src="docs/showcase/ss1_ui_themes.png" alt="ArgonMusic 3.9.25 — Light Ivory, Obsidian Bloom, and Argon Fluid UI Themes" width="49%" />
+  <img src="docs/showcase/ss2_player_themes.png" alt="ArgonMusic 3.9.25 — Argon Glass, Kinetic Word-Synced Lyrics + Hi-Res FLAC, and Editorial Studio Now Playing" width="49%" />
 </p>
 <p align="center">
-  <img src="docs/showcase/ss3_video_lyrics_tv.png" alt="ArgonMusic 3.9.0 — 1080p Fullscreen Landscape Music Videos, Gallery PNG Lyric Cards, and Android TV Parity" width="49%" />
-  <img src="docs/showcase/ss4_widgets_desktop.png" alt="ArgonMusic 3.9.0 — Android Home Screen Widgets and 60fps Windows Live Desktop Stage" width="49%" />
+  <img src="docs/showcase/ss3_video_lyrics_tv.png" alt="ArgonMusic 3.9.25 — 1080p Fullscreen Landscape Music Videos, Gallery PNG Lyric Cards, and Android TV Parity" width="49%" />
+  <img src="docs/showcase/ss4_widgets_desktop.png" alt="ArgonMusic 3.9.25 — Android Home Screen Widgets and 60fps Windows Live Desktop Stage" width="49%" />
 </p>
 <p align="center">
-  <img src="docs/showcase/ss5_everything_else.png" alt="ArgonMusic 3.9.0 — Complete 10-Highlight Release Feature Grid" width="99%" />
+  <img src="docs/showcase/ss5_everything_else.png" alt="ArgonMusic 3.9.25 — Complete 10-Highlight Release Feature Grid" width="99%" />
 </p>
 
 ---
@@ -73,12 +73,12 @@ Whether you are streaming Hi-Res **Monochrome Lossless FLAC** addons, connecting
 - **Custom `.json` Manifest Addons**: Paste any compatible addon `manifest.json` URL in Settings to install and toggle third-party lossless audio sources cleanly.
 - **Multi-Source Playback & Offline Downloads**: Play local lossless files (`FLAC`, `ALAC`, `WAV`, `DSD`, `Opus`, `MP3`), connect **Subsonic / Navidrome** servers, or download tracks offline with embedded artwork & tags.
 
-### Editorial Studio, Apple Fluid UI, Subtle Micro-Animations & Dynamic Cover Pages
+### Editorial Studio, Argon Fluid UI, Subtle Micro-Animations & Dynamic Cover Pages
 - **Editorial Studio Magazine Home & Typography Overhaul**: Curated magazine-style Home layout with folio masthead, asymmetrical cover-story hero spread, oversized artwork, and numbered galleries — pairing distinctive editorial display serif headings with clean sans-serif content and tabular timecodes while honoring every user theme.
 - **Subtle, Premium Micro-Animations (All Honoring Reduce Motion)**: Smooth morphing Play/Pause icon, gentle 3D hover tilt on album cards, refined heart scale-and-fill like animation, smooth sliding active navigation indicators, fluid lifted queue drag-reordering, animated volume waveform feedback, album-art-inspired skeleton shimmers, glowing thin timeline scrubber, and smooth 320ms theme color interpolation across the UI.
-- **12 Better Lyrics & ytm-rs Cinematic Mode Themes**: Choose from **Apple Music**, **ytm-rs**, **Material 3**, **Spicy**, **Spinning Record** (rotating vinyl album disc), **reCover** (full-bleed translucent cover art canvas), **Even Better Lyrics**, **Spotlight**, **Fluent Glass**, **Aurora Mesh**, **Noir Cinema**, and **Classic Focus** with adjustable **Translucent Cover Art** intensity and live synced lyrics.
-- **Apple / BitChord UI & Duotone Genre Covers**: Frosted rounded cards, floating capsule navigation, 22px pill mini-player, frameless high-resolution artwork shelves, color-washed editorial duotone mood & genre cards, and strictly A–Z organized Settings.
-- **Full-Bleed Dynamic Album, Playlist & Artist Pages**: High-resolution non-stretched cover artwork with automatic fallback chains, real dominant color extraction, full-bleed fading hero banners, and Apple Music–style **Featured Release** cards on Artist pages.
+- **12 Cinematic Focus Mode Themes**: Choose from **Studio Glass**, **ytm-rs**, **Material 3**, **Spicy**, **Spinning Record** (rotating vinyl album disc), **reCover** (full-bleed translucent cover art canvas), **Even Better Lyrics**, **Spotlight**, **Fluent Glass**, **Aurora Mesh**, **Noir Cinema**, and **Classic Focus** with adjustable **Translucent Cover Art** intensity and live synced lyrics.
+- **Argon Fluid UI & Duotone Genre Covers**: Frosted rounded cards, floating capsule navigation, 22px pill mini-player, frameless high-resolution artwork shelves, color-washed editorial duotone mood & genre cards, and strictly A–Z organized Settings.
+- **Full-Bleed Dynamic Album, Playlist & Artist Pages**: High-resolution non-stretched cover artwork with automatic fallback chains, real dominant color extraction, full-bleed fading hero banners, and prominent **Featured Release** cards on Artist pages.
 - **Themes Built for Every Mood**: **Obsidian Bloom** (`#071A14` + `#36C98A`), **Light Ivory**, **Midnight OLED**, **Argon Glass**, **Editorial Studio**, **Neon Synth**, **Twilight Pulse**, **Royal Aurum**, **Argon Festive**, and **Translucent Cover Art UI**.
 
 ### Smooth 1080p Music Videos, Synced Lyrics & Gallery PNG Cards
