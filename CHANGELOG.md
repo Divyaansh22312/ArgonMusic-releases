@@ -2,6 +2,30 @@
 
 All notable changes to the ArgonMusic project are documented in this file.
 
+## [3.9.2] - 2026-12-09
+
+### Playlist Looping Fix, Live & Between-Songs Audio Device Switching, Mid-Song Playback Stability Fix, Editorial Studio Magazine Home Screen, Typography Overhaul, Glowing Progress Bar, Now Playing Upgrade & Reorganized Settings
+- **Playlist Looping Fixed (`PlayerController`, `DetailScreen`)**:
+  - Fixed looping a playlist (`Repeat All`) getting hijacked by previously appended Autoplay tracks: enabling Repeat All now prunes upcoming Autoplay tracks, blocks in-flight and future Autoplay injections (including inside `jumpToQueueIndex`), and wraps cleanly back to track 1.
+  - Added a dedicated 1-tap **Loop Playlist** button right alongside Play & Shuffle on playlist pages.
+- **Audio Output Device Switcher — Live or Between Songs (`rust_core`, `AndroidAudioBridge.kt`, `PlayerController`, `AudioOutputDeviceSheet`, `ArgonBottomPlayerBar`, `FullscreenNowPlaying`, `EditorialStudioNowPlaying`, `SettingsScreen`)**:
+  - Added real OS audio endpoint enumeration & routing on **Windows** (WASAPI / cpal devices + automatic system-default change detection) and **Android** (`AudioManager.getDevices` + `AudioTrack.preferredDevice` routing for Phone Speaker, Wired Headphones, Bluetooth A2DP/BLE, USB DAC, and HDMI).
+  - Switch output devices **Live Now** (preserving playback position without restarting the song) OR **Switch on Next Song** (queuing the output change seamlessly between songs), accessible from the desktop player bar, Now Playing, and Settings → Audio.
+- **Eliminated Playback Start Failures & Mid-Song Premature Skips (`http_stream.rs`, `decoder.rs`, `pipeline.rs`, `api/player.rs`, `PlayerController`)**:
+  - Added cancellable HTTP range fetches so switching songs never hangs behind a stale network timeout, fixed servers returning `200 OK` on mid-stream Range requests from corrupting decoder bytes, and separated native `StreamError` from true track `Completed` EOF.
+  - Added automatic seamless mid-track recovery & a stalled-start watchdog in `PlayerController`: if a stream drops, expires, or stalls silently mid-song, ArgonMusic automatically evicts stale stream URLs, re-resolves, and resumes at your exact timestamp instead of prematurely skipping to the next song.
+- **Editorial Studio Magazine Home Screen (`EditorialMagazineHome`, `HomeScreen`, `EditorialStudioNowPlaying`, `ArgonBottomPlayerBar`, `MobileMiniPlayer`)**:
+  - Transformed Home Screen in **Editorial Studio Mode** into a curated magazine layout featuring a folio masthead, asymmetrical cover-story hero spread, oversized album artwork, curated edition diptychs, numbered section headers, and large-format galleries — while strictly honoring the user's applied theme across every surface.
+- **Typography Overhaul & Theme Polish (`ArgonTypography`, `ArgonThemeData`)**:
+  - Paired a distinctive editorial display serif (`Georgia` / `Noto Serif`) for page titles, hero headlines, and section headings with a clean modern sans-serif (`Segoe UI` / `Inter` / `Roboto`) for track rows, metadata, and controls — adding consistent font weights, generous breathing room, and tabular figures (`tabularFigures`) for jitter-free timecodes.
+  - Polished existing themes with matching `ColorScheme.secondary`, refined frosted glass & border alphas, rounded themed dialogs, and cohesive floating SnackBars across every dark and light preset.
+- **Improved Normal-Mode Now Playing & Premium Glowing Progress Bar (`HoverSeekSlider`, `MobileMiniPlayer`, `FullscreenNowPlaying`)**:
+  - Upgraded the timeline scrubber app-wide into a **Premium Progress Bar**: thin sleek track (`2.6px` resting, expanding smoothly on hover/drag) with a radiant theme-accent glowing active bar and luminous progress indicator orb (plus a glowing progress tip on the Mobile Mini Player).
+  - Upgraded Normal-mode Now Playing with an interactive Audio Output & Signal Telemetry strip, display serif track titles, tabular timecodes, active Shuffle/Repeat indicator dots, and an ambient-glow Play/Pause control.
+- **Reorganized Settings Categories (`SettingsScreen`)**:
+  - Consolidated all audio & lossless options (Audio Output Device switching, Bit-Perfect Mode, USB DAC, Wi-Fi/Cellular Quality, Monochrome & Archive.org Lossless FLAC Addons, Loudness Normalization, Dolby Atmos/Spatial/8D, 7-Band EQ, and Studio DSP Suite) into a dedicated top-level **Audio** category.
+  - Built dedicated **Performance** (High Performance Mode, Reduce Transparency, Reduce Motion, Motion Blur, Battery Saver, Scroll Type) and **Language** (Application Language, Lyrics Translation & Romanization) sections — fixing broken category routing where Performance opened Appearance and Language opened Miscellaneous.
+
 ## [3.9.1] - 2026-12-07
 
 ### Fluid App-Wide Animations (PC, Android & TV), Lighter & Faster Android Build, 12 Better Lyrics Cinematic Mode Themes, Duotone Explore/Search Genre Covers, Clean TV Player & Rich Shareable Cover Cards Everywhere
