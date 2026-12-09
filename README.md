@@ -9,7 +9,7 @@
 **A fast, distraction-free, ad-free Hi-Res music player for Windows, Android & Android TV — powered by a custom bit-perfect Rust audio engine.**
 
 [![Latest Release](https://img.shields.io/github/v/release/Divyaansh22312/ArgonMusic-releases?label=Latest%20Release&color=a855f7&style=for-the-badge)](https://github.com/Divyaansh22312/ArgonMusic-releases/releases/latest)
-[![Version](https://img.shields.io/badge/Version-v3.9.1-36C98A?style=for-the-badge)](https://github.com/Divyaansh22312/ArgonMusic-releases/releases/latest)
+[![Version](https://img.shields.io/badge/Version-v3.9.25-36C98A?style=for-the-badge)](https://github.com/Divyaansh22312/ArgonMusic-releases/releases/latest)
 [![Platforms](https://img.shields.io/badge/Platforms-Windows%20%7C%20Android%20%7C%20Android%20TV-1e293b?style=for-the-badge)](#downloads--installation)
 [![Engine](https://img.shields.io/badge/Audio%20Core-Rust%20Bit--Perfect-059669?style=for-the-badge)](#audiophile-rust-audio-engine)
 [![Privacy](https://img.shields.io/badge/Ads%20%26%20Tracking-Zero-0f172a?style=for-the-badge)](#about-argonmusic)
@@ -33,10 +33,11 @@ Whether you are streaming Hi-Res **Monochrome Lossless FLAC** addons, connecting
 
 | Pillar | What It Means for You |
 | :--- | :--- |
-| **Pure Sound First** | Native Rust pipeline with Bit-Perfect WASAPI Exclusive / Android USB DAC / AAudio output, 32-bit float DSP, and live Signal Path inspection |
+| **Pure Sound First** | Native Rust pipeline with Bit-Perfect WASAPI Exclusive / Android USB DAC / AAudio output, live & between-songs audio device switching, 32-bit float DSP, and live Signal Path inspection |
+| **6 Acoustic Spatial DSP Profiles** | Real-time 64-bit biquad & HRTF soundstage profiles for **Dolby Atmos**, **Dolby Resonance**, **Dirac Live**, **DTS:X**, **Meridian**, and **THX**, plus 14 practical listener Equalizer templates |
 | **Monochrome Lossless FLAC** | Pre-configured Hi-Res FLAC addon plus 1-tap custom `.json` manifest addon installer and direct Addons search |
-| **Apple / BitChord Fluid UI** | Frosted rounded cards, floating capsule nav, frameless high-res cover shelves, and full-bleed Album & Artist pages tinted from real artwork colors |
-| **Windows, Android & TV Parity** | Desktop 60fps Live Stage & widgets on Windows; Gallery PNG Lyric Cards, fullscreen landscape Music Videos & home widgets on Android; full 10-foot parity on Android TV |
+| **Editorial Studio & Apple Fluid UI** | Magazine-style Editorial Studio home layout, refined serif/sans typography, subtle hardware-composited micro-animations, glowing progress bar, and full-bleed Album & Artist pages tinted from real artwork colors |
+| **Windows, Android & TV Parity** | Stall-resistant 1080p Music Videos, 60fps Windows Live Stage & widgets, Gallery PNG Lyric Cards & home widgets on Android, and full 10-foot parity on Android TV |
 | **Verified Releases** | Every update manifest is cryptographically signed with **Ed25519** and verified with **SHA-256** checksums |
 
 ---
@@ -60,10 +61,11 @@ Whether you are streaming Hi-Res **Monochrome Lossless FLAC** addons, connecting
 ## Key Features
 
 ### Audiophile Rust Audio Engine & Playback Reliability
-- **Bit-Perfect Hardware Output**: Bypasses OS kernel mixers via **WASAPI Exclusive** (Windows), **Android USB DAC** bit-perfect mode, and **AAudio** low-latency paths, plus a rock-solid universal **Android `AudioTrack` fallback** for broad device compatibility.
-- **Magic-Byte FLAC/WebM/Opus Decoding**: Extensionless lossless HTTP streams probe and decode cleanly in Rust with `Symphonia`, `Rubato` 256-tap sinc resampling, 32-bit float internal DSP, and optional 16-bit TPDF dither.
-- **Parametric EQ, 3D Spatial & 8D Orbital**: 7-band parametric biquad equalizer (`60 Hz` – `15 kHz`), AutoEQ headphone profiles, binaural 3D Spatial crossfeed, 8D Orbital motion, and automatic bypass when Bit-Perfect mode is enabled.
-- **Gapless, Crossfade & Normalization**: Sample-accurate gapless playback, album-aware crossfade (0–12s), skip silence, and **EBU R128** loudness normalization.
+- **Bit-Perfect Hardware Output & Live Device Switching**: Bypasses OS kernel mixers via **WASAPI Exclusive** (Windows), **Android USB DAC** bit-perfect mode, and **AAudio** low-latency paths (with universal Android `AudioTrack` fallback). Switch speakers, headphones, Bluetooth, or USB DACs **live mid-song** or **queued cleanly between songs** without restarting playback.
+- **Magic-Byte FLAC/WebM/Opus Decoding & Mid-Track Recovery**: Extensionless lossless HTTP streams probe and decode cleanly in Rust with `Symphonia`, `Rubato` 256-tap sinc resampling, 32-bit float internal DSP, cancellable HTTP range fetches, and automatic mid-track stall recovery.
+- **6 Real-Time Acoustic Spatial DSP Profiles**: Open-DSP 64-bit biquad voicing, ITD crossfeed, Mid/Side soundstage scaling, and damped early-reflection chambers for **Dolby Atmos**, **Dolby Resonance**, **Dirac Live**, **DTS:X**, **Meridian**, and **THX**, alongside classic Binaural HRTF and 8D Orbital audio (automatically bypassed in Bit-Perfect mode).
+- **Practical 7-Band Parametric EQ & Tone Controls**: 14 listener-first presets (**Flat**, **More Bass**, **Less Bass**, **Deep Sub-Bass**, **More Treble**, **Less Treble**, **More Vocal**, **Less Vocal**, **Bass & Treble**, **Warm & Smooth**, **Bright & Airy**, **Late Night**, **Podcast / Speech**, **Studio Monitor**) plus live Bass/Treble tone trims and AutoEQ headphone profiles.
+- **Gapless, Crossfade, Playlist Loop & Normalization**: Sample-accurate gapless playback, clean playlist looping (Repeat All), album-aware crossfade (0–12s), skip silence, and **EBU R128** loudness normalization.
 - **Argon Audio Lab** *(Pro DSP)*: Signal-chain node editor, live FFT spectrum & buffer/Xrun telemetry, custom WAV room convolution IR loader, blind **ABX** testing, and shareable JSON presets.
 
 ### Monochrome Lossless FLAC, Addons, Offline & Local Libraries
@@ -71,15 +73,16 @@ Whether you are streaming Hi-Res **Monochrome Lossless FLAC** addons, connecting
 - **Custom `.json` Manifest Addons**: Paste any compatible addon `manifest.json` URL in Settings to install and toggle third-party lossless audio sources cleanly.
 - **Multi-Source Playback & Offline Downloads**: Play local lossless files (`FLAC`, `ALAC`, `WAV`, `DSD`, `Opus`, `MP3`), connect **Subsonic / Navidrome** servers, or download tracks offline with embedded artwork & tags.
 
-### Apple / BitChord UI, Fluid Animations, Cinematic Themes & Dynamic Cover Pages
-- **Silky App-Wide Animations (Windows, Android & TV)**: GPU-composited slide/scale/fade page transitions, smooth Now Playing expand/collapse morphing, sliding Lyrics & Queue side panels, and fluid Android TV navigation & focus animations — optimized for smooth 60–120fps scrolling on Android with a lighter Rust release build.
+### Editorial Studio, Apple Fluid UI, Subtle Micro-Animations & Dynamic Cover Pages
+- **Editorial Studio Magazine Home & Typography Overhaul**: Curated magazine-style Home layout with folio masthead, asymmetrical cover-story hero spread, oversized artwork, and numbered galleries — pairing distinctive editorial display serif headings with clean sans-serif content and tabular timecodes while honoring every user theme.
+- **Subtle, Premium Micro-Animations (All Honoring Reduce Motion)**: Smooth morphing Play/Pause icon, gentle 3D hover tilt on album cards, refined heart scale-and-fill like animation, smooth sliding active navigation indicators, fluid lifted queue drag-reordering, animated volume waveform feedback, album-art-inspired skeleton shimmers, glowing thin timeline scrubber, and smooth 320ms theme color interpolation across the UI.
 - **12 Better Lyrics & ytm-rs Cinematic Mode Themes**: Choose from **Apple Music**, **ytm-rs**, **Material 3**, **Spicy**, **Spinning Record** (rotating vinyl album disc), **reCover** (full-bleed translucent cover art canvas), **Even Better Lyrics**, **Spotlight**, **Fluent Glass**, **Aurora Mesh**, **Noir Cinema**, and **Classic Focus** with adjustable **Translucent Cover Art** intensity and live synced lyrics.
-- **Apple / BitChord UI & Duotone Genre Covers**: Frosted rounded cards, floating capsule navigation, 22px pill mini-player, frameless high-resolution artwork shelves, and color-washed editorial duotone mood & genre cards across Explore and Search.
+- **Apple / BitChord UI & Duotone Genre Covers**: Frosted rounded cards, floating capsule navigation, 22px pill mini-player, frameless high-resolution artwork shelves, color-washed editorial duotone mood & genre cards, and strictly A–Z organized Settings.
 - **Full-Bleed Dynamic Album, Playlist & Artist Pages**: High-resolution non-stretched cover artwork with automatic fallback chains, real dominant color extraction, full-bleed fading hero banners, and Apple Music–style **Featured Release** cards on Artist pages.
 - **Themes Built for Every Mood**: **Obsidian Bloom** (`#071A14` + `#36C98A`), **Light Ivory**, **Midnight OLED**, **Argon Glass**, **Editorial Studio**, **Neon Synth**, **Twilight Pulse**, **Royal Aurum**, **Argon Festive**, and **Translucent Cover Art UI**.
 
-### Fullscreen Landscape Music Videos, Synced Lyrics & Gallery PNG Cards
-- **1080p Fullscreen & Landscape Music Videos on Every Platform**: Switch seamlessly between Song, Video, Visualizer, and Lyrics synced to the Rust audio master clock — featuring **Landscape/Portrait lock** on Android, native **Win32 borderless fullscreen** on Windows, **Widescreen Fill/Fit** toggle, and edge-to-edge video on Android TV.
+### Smooth 1080p Music Videos, Synced Lyrics & Gallery PNG Cards
+- **Stall-Resistant 1080p Fullscreen & Landscape Music Videos**: Switch seamlessly between Song, Video, Visualizer, and Lyrics synced to the Rust audio master clock — with explicit seek synchronization, gentle anti-stutter drift tracking, automatic stall & stream-failover recovery, **Landscape/Portrait lock** on Android, native **Win32 borderless fullscreen** on Windows, **Widescreen Fill/Fit** toggle, and edge-to-edge video on Android TV.
 - **Millisecond Word-Synced Lyrics & Kinetic Ambient Modes**: Karaoke-style word and line highlighting with smart automatic provider switching, plus 4 fullscreen kinetic displays (**Constellation Web**, **Kinetic Stack**, **Kinetic Stage**, **Echo Wave**).
 - **Rich Shareable Cover Cards & Gallery PNG Studio**: Share songs, albums, playlists, artists, lyric cards, and Rewind slides directly to **WhatsApp**, **Instagram Stories** (native 1080×1920 compositor), and system Share Sheet with rendered cover-art PNG cards and clickable **`https://argonmusic.vercel.app`** links, or save crisp high-DPI PNGs directly to **Android Gallery (`Pictures/ArgonMusic`)** and **Windows Pictures**.
 

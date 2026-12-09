@@ -2,6 +2,33 @@
 
 All notable changes to the ArgonMusic project are documented in this file.
 
+## [3.9.25] - 2026-12-09
+
+### Smooth Music Video Playback & Stall Recovery, 6 Real-Time Acoustic Spatial DSP Profiles, Practical Equalizer Templates, Alphabetical Settings, Clean Normal-Mode Now Playing & 8 Subtle Micro-Animations
+- **Music Video Stutter & Stop Fix (`MusicVideoPlayerWidget`, `VideoStreamResolver`, `PlayerController`, `main.dart`)**:
+  - Eliminated false video seeks triggered by brief audio/UI jitter by replacing heuristic position-delta guessing with an explicit `PlayerController.userSeekNotifier` that fires strictly on real seeks.
+  - Widened live drift tolerances and replaced aggressive `0.96x / 1.04x` speed fighting with gentle `0.98x / 1.02x` micro-nudges (only after 3 sustained readings) plus a 7s auto-seek cooldown to stop ExoPlayer/fvp frame stutter loops.
+  - Added an automatic **Video Stall & Error Watchdog** (detecting player errors, >7.5s stuck buffering, and >6s frame freezes) that soft-recovers, fails over across candidate HLS/MP4 streams, or invalidates expired CDN URLs and re-resolves seamlessly at the current audio clock position without interrupting Rust audio.
+  - Hardened Windows `fvp` libmdk buffering & auto-reconnect parameters (`buffer: 2000+12000`, `avio.reconnect`).
+- **6 Signature Spatial & Acoustic DSP Profiles in Rust (`dsp.rs`, `pipeline.rs`, `api/player.rs`, `SpatialAudioService`, `SpatialAudioSheet`, `SettingsScreen`)**:
+  - Upgraded `SpatialAudioVirtualizer` in the Rust DSP engine with real-time 64-bit biquad spectral voicing, ITD crossfeed, Mid/Side soundstage scaling, and damped early-reflection chambers for **Dolby Atmos**, **Dolby Resonance**, **Dirac Live**, **DTS:X**, **Meridian**, and **THX** (plus classic binaural/surround/crosstalk modes), with live intensity & room-size controls and honest open-DSP labeling.
+  - Wired `SpatialAudioService` end-to-end to Rust (`set_spatial_audio_profile`) on startup, track load, and live toggles, and exposed all 6 profiles directly inside Settings → Audio and the Spatial Audio sheet.
+- **Useful Listener-Oriented Equalizer Templates (`AppSettings`, `EqualizerSheet`, `PlayerController`)**:
+  - Replaced generic EQ presets with practical templates: **Flat**, **More Bass**, **Less Bass**, **Deep Sub-Bass**, **More Treble**, **Less Treble**, **More Vocal**, **Less Vocal**, **Bass & Treble**, **Warm & Smooth**, **Bright & Airy**, **Late Night**, **Podcast / Speech**, and **Studio Monitor** (preserving legacy preset aliases for saved configs).
+  - Fixed a real bug where the **Bass Tone** and **Treble Tone** sliders in the Equalizer sheet were not applied to live Rust audio (`effectiveEqGains` now drives live EQ updates).
+- **Alphabetical Settings & Clean Normal Fullscreen Now Playing (`SettingsScreen`, `FullscreenNowPlaying`)**:
+  - Sorted all Settings categories strictly alphabetically (A → Z) and fixed a desktop highlight mismatch where the sidebar highlighted Downloads while displaying Audio by default.
+  - Removed the `AAC / OPUS` codec/bitrate pill from normal-mode Fullscreen Now Playing while keeping the clean Audio Output Device switcher pill.
+- **8 Subtle, Premium Micro-Animations (All Honoring Reduce Motion)**:
+  - **Play Button**: Smooth curved `AnimatedIcon` morph between play and pause with subtle ambient glow shift.
+  - **Album Cards**: Subtle ~3° 3D perspective tilt on hover (`Subtle3DTiltHover`) on shelf and Editorial Studio cards.
+  - **Like Button**: Refined gentle spring scale and layered heart fill transition (replacing flashy sparks).
+  - **Navigation**: Smooth sliding active pill & glowing accent indicator in Desktop Sidebar and Mobile Bottom Nav.
+  - **Queue**: Fluid lifted drag-reordering decorator (`buildFluidQueueProxyDecorator`) in the right panel & mobile queue sheet.
+  - **Volume**: Compact animated 5-bar waveform feedback (`VolumeWaveformIndicator`) reacting smoothly to volume & mute.
+  - **Loading**: Album-art-inspired tinted skeleton shimmer (`AlbumArtSkeletonShimmer`) across artwork placeholders and loading shelves.
+  - **Theme Switch**: Smooth 320ms `AnimatedArgonTheme` color interpolation across backgrounds, surfaces, borders, text, and accents.
+
 ## [3.9.2] - 2026-12-09
 
 ### Playlist Looping Fix, Live & Between-Songs Audio Device Switching, Mid-Song Playback Stability Fix, Editorial Studio Magazine Home Screen, Typography Overhaul, Glowing Progress Bar, Now Playing Upgrade & Reorganized Settings
