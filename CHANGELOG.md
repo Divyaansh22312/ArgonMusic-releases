@@ -2,6 +2,18 @@
 
 All notable changes to the ArgonMusic project are documented in this file.
 
+## [3.9.27] - 2026-12-09
+
+### Critical Playback Hotfix: Eliminated Continuous Loading, Track-Switch Stalls & Mid-Song 403 Stops on PC & Android
+- **Fixed Continuous Loading & Auto-Skipping When Switching Songs (`rust_core/src/pipeline.rs`, `api/player.rs`)**:
+  - Fixed a critical regression where dropping the previous track's `HttpMediaSource` signaled the shared `decode_thread_stop` flag right before starting the next track's `AudioDecodeWorker`, causing Track #2+ to exit immediately with 0 decoded samples, spin in `buffering` at `0:00`, and trigger the stall watchdog / auto-switch loop.
+  - Decoupled per-track HTTP cancellation (`active_source_cancel`) from `decode_thread_stop`, explicitly dropped the previous decoder inside `stop_worker()` before clearing the worker stop flag, and added immediate superseded-probe cancellation (`cancel_active_source()`) for instant song skipping.
+- **Fixed Mid-Song 403 Forbidden Stream Drops at ~32 Seconds (`rust_core/src/innertube.rs`)**:
+  - Promoted `VISIONOS` (Client 101) to the primary stream extractor (with automatic authenticated → anonymous retry if cookies are stale) ahead of `IOS` and `ANDROID`, which now encounter CDN `403 Forbidden` range blocks after the first 512 KB (~32s). Verified 100% EOF streaming across full tracks with zero mid-song 403 errors.
+- **Faster HTTP Recovery & Larger Fallback Timeout (`http_stream.rs`, `decoder.rs`, `pipeline.rs`, `playback_logger.rs`)**:
+  - Fast-failed unrecoverable HTTP `403`/`410` responses so mid-stream recovery triggers in under a second instead of stalling for 15 seconds.
+  - Raised `download_to_temp_file` per-request timeout to 45s (with cancellation support) while preserving the shared HTTP connection pool, and added a writable temp fallback for `playback.log`.
+
 ## [3.9.26] - 2026-12-09
 
 ### Windows PC RAM Optimization, Playback Version-Switch & Stop Fix, Instant Music Video Startup & Cleaner Desktop Right Panel
