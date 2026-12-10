@@ -2,6 +2,21 @@
 
 All notable changes to the ArgonMusic project are documented in this file.
 
+## [3.9.28] - 2026-12-10
+
+### Android TV Overhaul, Instant First-Play Startup, data.kouzu.in Lossless Module & Mochy Now Playing Styles
+- **Android TV Stability, Performance, 10-Foot Scale & Audio Playback Fix (`tv_focus_widgets.dart`, `tv_shell.dart`, `tv_now_playing_stage.dart`, `AndroidAudioBridge.kt`, `ArgonMediaService.kt`, `rust_core/src/output_win.rs`)**:
+  - Detected Android TV via `AndroidAudioBridge.isTvDevice` and routed TV audio directly to standard `AudioTrack` (`USAGE_MEDIA`, `CONTENT_TYPE_MUSIC`, `PERFORMANCE_MODE_NONE`) instead of `cpal`/Oboe LowLatency AAudio, eliminating TV HDMI sink silence/stalls; added 15ms sleep on `writeTrack == 0` to prevent busy-spin.
+  - Guarded `ArgonMediaService.requestAudioFocus()` with `hasAudioFocus` to eliminate repeated audio-focus churn, and preserved Android 9-11 / TV APK certificate verification in `MainActivity.kt`.
+  - Rescaled `TvMetrics` for 960x540dp (1080p @ 2x), 1080p, and 4K TVs, clamped `textScaler`, scaled TV Now Playing artwork, and replaced heavy `ArgonShellBackdrop` & tile blur shadows with GPU-friendly static surfaces for smooth D-pad navigation.
+- **Eliminated 2–3s Cold-Start First-Play Delay (`player_controller.dart`, `unified_music_repository.dart`, `rust_core/src/pipeline.rs`)**:
+  - Made `logListeningEvent` database writes non-blocking (`unawaited`) during `playTrackItem`, deferred `prefetchNextTrackStream()` until after primary playback starts, capped remote lossless/JioSaavn cold-start probes (`1.8s`/`1.5s`), and reduced `INITIAL_PREBUFFER_TARGET_SAMPLES` from `48,000` to `24,000` (~250ms).
+- **Muzo Data (`data.kouzu.in`) Lossless Module & Now Playing Lossless Badges (`lossless_module_service.dart`, `lossless_badge.dart`, `audio_quality_formatter.dart`)**:
+  - Integrated `https://data.kouzu.in` (`Muzo Data`, `/api/v1/stream/lossless` + `/api/v1/ytm/search` + `/api/v1/health`) with optional API key support.
+  - Fixed `AudioQualityFormatter` suppressing "Lossless" on YouTube-catalog tracks upgraded by lossless modules, and added `LosslessBadge` across Fullscreen Now Playing, Mochy Video+Lyrics stage, and TV Now Playing.
+- **Mochy-Inspired Now Playing Styles (`mochy_now_playing_styles.dart`, `fullscreen_now_playing.dart`, `app_settings.dart`)**:
+  - Added double-tap (and top-bar Style button) style picker with **Classic Cover**, **Vinyl Mode** (spinning LP with grooves, sleeve label & animated tonearm), **Video + Lyrics** (music video with bottom-right docked synced lyrics), and **Lyric Stage**, persisted via `AppSettings.nowPlayingStyle`.
+
 ## [3.9.27] - 2026-12-09
 
 ### Critical Playback Hotfix: Eliminated Continuous Loading, Track-Switch Stalls & Mid-Song 403 Stops on PC & Android

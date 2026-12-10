@@ -1,64 +1,64 @@
 {
   "manifest": {
-    "latest_version": "3.9.27",
-    "build_number": 86,
+    "latest_version": "3.9.28",
+    "build_number": 87,
     "min_supported_version": "2.0.0",
-    "published_at": "2026-12-09T13:35:08.349Z",
+    "published_at": "2026-12-10T07:31:27.852Z",
     "release_notes": {
-      "en": "### What's New in ArgonMusic v3.9.27\n\n• **Fixed Continuous Loading, Track-Switch Stalls & Auto-Skipping (PC & Android)**: Decoupled per-track HTTP cancellation from the Rust audio decode worker flag so switching songs never terminates the next track's decode worker at 0:00, and added instant probe cancellation for snappy song skipping.\n• **Fixed Mid-Song 403 Stops After ~32 Seconds**: Promoted VISIONOS (with automatic authenticated-to-anonymous fallback) as the primary stream extractor ahead of range-limited mobile clients, delivering reliable 100% full-track streaming without mid-song 403 cutoffs.\n• **Faster Stream Recovery & Large-File Resilience**: Fast-failed unrecoverable HTTP 403/410 responses for sub-second seamless recovery and raised fallback temp-file download timeout to 45s while keeping the lean shared HTTP pool.\n• **All v3.9.26 Upgrades Included**: Lean ~350 MB Windows PC RAM footprint, strict remix/mashup protection, faster Windows D3D11/DXVA music video startup, and a cleaner desktop right sidebar.",
-      "hi": "### What's New in ArgonMusic v3.9.27\n\n• **Fixed Continuous Loading, Track-Switch Stalls & Auto-Skipping (PC & Android)**: Decoupled per-track HTTP cancellation from the Rust audio decode worker flag so switching songs never terminates the next track's decode worker at 0:00, and added instant probe cancellation for snappy song skipping.\n• **Fixed Mid-Song 403 Stops After ~32 Seconds**: Promoted VISIONOS (with automatic authenticated-to-anonymous fallback) as the primary stream extractor ahead of range-limited mobile clients, delivering reliable 100% full-track streaming without mid-song 403 cutoffs.\n• **Faster Stream Recovery & Large-File Resilience**: Fast-failed unrecoverable HTTP 403/410 responses for sub-second seamless recovery and raised fallback temp-file download timeout to 45s while keeping the lean shared HTTP pool.\n• **All v3.9.26 Upgrades Included**: Lean ~350 MB Windows PC RAM footprint, strict remix/mashup protection, faster Windows D3D11/DXVA music video startup, and a cleaner desktop right sidebar.",
-      "es": "### What's New in ArgonMusic v3.9.27\n\n• **Fixed Continuous Loading, Track-Switch Stalls & Auto-Skipping (PC & Android)**: Decoupled per-track HTTP cancellation from the Rust audio decode worker flag so switching songs never terminates the next track's decode worker at 0:00, and added instant probe cancellation for snappy song skipping.\n• **Fixed Mid-Song 403 Stops After ~32 Seconds**: Promoted VISIONOS (with automatic authenticated-to-anonymous fallback) as the primary stream extractor ahead of range-limited mobile clients, delivering reliable 100% full-track streaming without mid-song 403 cutoffs.\n• **Faster Stream Recovery & Large-File Resilience**: Fast-failed unrecoverable HTTP 403/410 responses for sub-second seamless recovery and raised fallback temp-file download timeout to 45s while keeping the lean shared HTTP pool.\n• **All v3.9.26 Upgrades Included**: Lean ~350 MB Windows PC RAM footprint, strict remix/mashup protection, faster Windows D3D11/DXVA music video startup, and a cleaner desktop right sidebar."
+      "en": "### What's New in ArgonMusic v3.9.28\n\n• **Fixed Continuous Loading, Track-Switch Stalls & Auto-Skipping (PC & Android)**: Decoupled per-track HTTP cancellation from the Rust audio decode worker flag so switching songs never terminates the next track's decode worker at 0:00, and added instant probe cancellation for snappy song skipping.\n• **Fixed Mid-Song 403 Stops After ~32 Seconds**: Promoted VISIONOS (with automatic authenticated-to-anonymous fallback) as the primary stream extractor ahead of range-limited mobile clients, delivering reliable 100% full-track streaming without mid-song 403 cutoffs.\n• **Faster Stream Recovery & Large-File Resilience**: Fast-failed unrecoverable HTTP 403/410 responses for sub-second seamless recovery and raised fallback temp-file download timeout to 45s while keeping the lean shared HTTP pool.\n• **All v3.9.26 Upgrades Included**: Lean ~350 MB Windows PC RAM footprint, strict remix/mashup protection, faster Windows D3D11/DXVA music video startup, and a cleaner desktop right sidebar.",
+      "hi": "### What's New in ArgonMusic v3.9.28\n\n• **Fixed Continuous Loading, Track-Switch Stalls & Auto-Skipping (PC & Android)**: Decoupled per-track HTTP cancellation from the Rust audio decode worker flag so switching songs never terminates the next track's decode worker at 0:00, and added instant probe cancellation for snappy song skipping.\n• **Fixed Mid-Song 403 Stops After ~32 Seconds**: Promoted VISIONOS (with automatic authenticated-to-anonymous fallback) as the primary stream extractor ahead of range-limited mobile clients, delivering reliable 100% full-track streaming without mid-song 403 cutoffs.\n• **Faster Stream Recovery & Large-File Resilience**: Fast-failed unrecoverable HTTP 403/410 responses for sub-second seamless recovery and raised fallback temp-file download timeout to 45s while keeping the lean shared HTTP pool.\n• **All v3.9.26 Upgrades Included**: Lean ~350 MB Windows PC RAM footprint, strict remix/mashup protection, faster Windows D3D11/DXVA music video startup, and a cleaner desktop right sidebar.",
+      "es": "### What's New in ArgonMusic v3.9.28\n\n• **Fixed Continuous Loading, Track-Switch Stalls & Auto-Skipping (PC & Android)**: Decoupled per-track HTTP cancellation from the Rust audio decode worker flag so switching songs never terminates the next track's decode worker at 0:00, and added instant probe cancellation for snappy song skipping.\n• **Fixed Mid-Song 403 Stops After ~32 Seconds**: Promoted VISIONOS (with automatic authenticated-to-anonymous fallback) as the primary stream extractor ahead of range-limited mobile clients, delivering reliable 100% full-track streaming without mid-song 403 cutoffs.\n• **Faster Stream Recovery & Large-File Resilience**: Fast-failed unrecoverable HTTP 403/410 responses for sub-second seamless recovery and raised fallback temp-file download timeout to 45s while keeping the lean shared HTTP pool.\n• **All v3.9.26 Upgrades Included**: Lean ~350 MB Windows PC RAM footprint, strict remix/mashup protection, faster Windows D3D11/DXVA music video startup, and a cleaner desktop right sidebar."
     },
     "mandatory": false,
     "platforms": {
       "windows": {
-        "installer_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.27/ArgonMusic-Setup-x64-v3.9.27.exe",
-        "portable_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.27/ArgonMusic-v3.9.27-Windows-x64-Portable.zip",
-        "size": 29973898,
-        "sha256": "d2c5e700759b60f1ebeb87fb3e8aab8d453ee873d22212086e3a41f08597e4df"
+        "installer_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.28/ArgonMusic-Setup-x64-v3.9.28.exe",
+        "portable_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.28/ArgonMusic-v3.9.28-Windows-x64-Portable.zip",
+        "size": 29993425,
+        "sha256": "fd99feb1002abd384c4f154d11407db3004acf16bc38d27aaefcd67a199560cc"
       },
       "android": {
-        "universal_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.27/ArgonMusic-v3.9.27-universal.apk",
-        "universal_size": 139495275,
-        "universal_sha256": "bb260a030c94a767d9692593ff385e10ca1d40a2df1d11f7b2c35203f6ac1b48",
-        "arm64_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.27/ArgonMusic-v3.9.27-arm64-v8a.apk",
-        "arm64_size": 49451692,
-        "arm64_sha256": "59a96724a8aebeba24da4268a6b3075f2b0e9c449c8077d8b218825918ec2c4d",
-        "tv_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.27/ArgonMusic-v3.9.27-argon_tv.apk",
-        "tv_size": 134498155,
-        "tv_sha256": "394d489646605aba6861acb46bce6becae5ac2913f107f71017feca19267a613"
+        "universal_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.28/ArgonMusic-v3.9.28-universal.apk",
+        "universal_size": 139626347,
+        "universal_sha256": "5179ee93ed10de0cab92bf1f0ec4bf262c1903088cfebcb65d9f360adff728e2",
+        "arm64_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.28/ArgonMusic-v3.9.28-arm64-v8a.apk",
+        "arm64_size": 49468076,
+        "arm64_sha256": "8e025e2d42504ed1e92d0e9fee887d664664b20525fbb0142ffa14cf7018b6a9",
+        "tv_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.28/ArgonMusic-v3.9.28-argon_tv.apk",
+        "tv_size": 134334315,
+        "tv_sha256": "790882fcfed0568cc6d187d465518a9414dd107e57e0058bd60227e8f6b786cf"
       }
     }
   },
-  "signature": "03992c8028d3dfba25d0cf2df4a63beebb89d60f4f0e47074db4cda76aa56848320d8ac7a3da65fe4580c8ce33b8f9421ec7963d3eac7b4f6b9f9f59a5645e09",
+  "signature": "49124ca19d05f57ff3a28fbc9cc99ee8cda3ff008e1a0c85c47b343d719f8e3de76ee2872fb7a8ab62171f56f5a693acb7512cd326bb196421b213dd41ed890a",
   "public_key": "7c91e1fad4cb6660894dd265d705e2b7fc8dd4f77517e702b49598ebc57e319f",
-  "latest_version": "3.9.27",
-  "build_number": 86,
+  "latest_version": "3.9.28",
+  "build_number": 87,
   "min_supported_version": "2.0.0",
-  "published_at": "2026-12-09T13:35:08.349Z",
+  "published_at": "2026-12-10T07:31:27.852Z",
   "release_notes": {
-    "en": "### What's New in ArgonMusic v3.9.27\n\n• **Fixed Continuous Loading, Track-Switch Stalls & Auto-Skipping (PC & Android)**: Decoupled per-track HTTP cancellation from the Rust audio decode worker flag so switching songs never terminates the next track's decode worker at 0:00, and added instant probe cancellation for snappy song skipping.\n• **Fixed Mid-Song 403 Stops After ~32 Seconds**: Promoted VISIONOS (with automatic authenticated-to-anonymous fallback) as the primary stream extractor ahead of range-limited mobile clients, delivering reliable 100% full-track streaming without mid-song 403 cutoffs.\n• **Faster Stream Recovery & Large-File Resilience**: Fast-failed unrecoverable HTTP 403/410 responses for sub-second seamless recovery and raised fallback temp-file download timeout to 45s while keeping the lean shared HTTP pool.\n• **All v3.9.26 Upgrades Included**: Lean ~350 MB Windows PC RAM footprint, strict remix/mashup protection, faster Windows D3D11/DXVA music video startup, and a cleaner desktop right sidebar.",
-    "hi": "### What's New in ArgonMusic v3.9.27\n\n• **Fixed Continuous Loading, Track-Switch Stalls & Auto-Skipping (PC & Android)**: Decoupled per-track HTTP cancellation from the Rust audio decode worker flag so switching songs never terminates the next track's decode worker at 0:00, and added instant probe cancellation for snappy song skipping.\n• **Fixed Mid-Song 403 Stops After ~32 Seconds**: Promoted VISIONOS (with automatic authenticated-to-anonymous fallback) as the primary stream extractor ahead of range-limited mobile clients, delivering reliable 100% full-track streaming without mid-song 403 cutoffs.\n• **Faster Stream Recovery & Large-File Resilience**: Fast-failed unrecoverable HTTP 403/410 responses for sub-second seamless recovery and raised fallback temp-file download timeout to 45s while keeping the lean shared HTTP pool.\n• **All v3.9.26 Upgrades Included**: Lean ~350 MB Windows PC RAM footprint, strict remix/mashup protection, faster Windows D3D11/DXVA music video startup, and a cleaner desktop right sidebar.",
-    "es": "### What's New in ArgonMusic v3.9.27\n\n• **Fixed Continuous Loading, Track-Switch Stalls & Auto-Skipping (PC & Android)**: Decoupled per-track HTTP cancellation from the Rust audio decode worker flag so switching songs never terminates the next track's decode worker at 0:00, and added instant probe cancellation for snappy song skipping.\n• **Fixed Mid-Song 403 Stops After ~32 Seconds**: Promoted VISIONOS (with automatic authenticated-to-anonymous fallback) as the primary stream extractor ahead of range-limited mobile clients, delivering reliable 100% full-track streaming without mid-song 403 cutoffs.\n• **Faster Stream Recovery & Large-File Resilience**: Fast-failed unrecoverable HTTP 403/410 responses for sub-second seamless recovery and raised fallback temp-file download timeout to 45s while keeping the lean shared HTTP pool.\n• **All v3.9.26 Upgrades Included**: Lean ~350 MB Windows PC RAM footprint, strict remix/mashup protection, faster Windows D3D11/DXVA music video startup, and a cleaner desktop right sidebar."
+    "en": "### What's New in ArgonMusic v3.9.28\n\n• **Fixed Continuous Loading, Track-Switch Stalls & Auto-Skipping (PC & Android)**: Decoupled per-track HTTP cancellation from the Rust audio decode worker flag so switching songs never terminates the next track's decode worker at 0:00, and added instant probe cancellation for snappy song skipping.\n• **Fixed Mid-Song 403 Stops After ~32 Seconds**: Promoted VISIONOS (with automatic authenticated-to-anonymous fallback) as the primary stream extractor ahead of range-limited mobile clients, delivering reliable 100% full-track streaming without mid-song 403 cutoffs.\n• **Faster Stream Recovery & Large-File Resilience**: Fast-failed unrecoverable HTTP 403/410 responses for sub-second seamless recovery and raised fallback temp-file download timeout to 45s while keeping the lean shared HTTP pool.\n• **All v3.9.26 Upgrades Included**: Lean ~350 MB Windows PC RAM footprint, strict remix/mashup protection, faster Windows D3D11/DXVA music video startup, and a cleaner desktop right sidebar.",
+    "hi": "### What's New in ArgonMusic v3.9.28\n\n• **Fixed Continuous Loading, Track-Switch Stalls & Auto-Skipping (PC & Android)**: Decoupled per-track HTTP cancellation from the Rust audio decode worker flag so switching songs never terminates the next track's decode worker at 0:00, and added instant probe cancellation for snappy song skipping.\n• **Fixed Mid-Song 403 Stops After ~32 Seconds**: Promoted VISIONOS (with automatic authenticated-to-anonymous fallback) as the primary stream extractor ahead of range-limited mobile clients, delivering reliable 100% full-track streaming without mid-song 403 cutoffs.\n• **Faster Stream Recovery & Large-File Resilience**: Fast-failed unrecoverable HTTP 403/410 responses for sub-second seamless recovery and raised fallback temp-file download timeout to 45s while keeping the lean shared HTTP pool.\n• **All v3.9.26 Upgrades Included**: Lean ~350 MB Windows PC RAM footprint, strict remix/mashup protection, faster Windows D3D11/DXVA music video startup, and a cleaner desktop right sidebar.",
+    "es": "### What's New in ArgonMusic v3.9.28\n\n• **Fixed Continuous Loading, Track-Switch Stalls & Auto-Skipping (PC & Android)**: Decoupled per-track HTTP cancellation from the Rust audio decode worker flag so switching songs never terminates the next track's decode worker at 0:00, and added instant probe cancellation for snappy song skipping.\n• **Fixed Mid-Song 403 Stops After ~32 Seconds**: Promoted VISIONOS (with automatic authenticated-to-anonymous fallback) as the primary stream extractor ahead of range-limited mobile clients, delivering reliable 100% full-track streaming without mid-song 403 cutoffs.\n• **Faster Stream Recovery & Large-File Resilience**: Fast-failed unrecoverable HTTP 403/410 responses for sub-second seamless recovery and raised fallback temp-file download timeout to 45s while keeping the lean shared HTTP pool.\n• **All v3.9.26 Upgrades Included**: Lean ~350 MB Windows PC RAM footprint, strict remix/mashup protection, faster Windows D3D11/DXVA music video startup, and a cleaner desktop right sidebar."
   },
   "mandatory": false,
   "platforms": {
     "windows": {
-      "installer_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.27/ArgonMusic-Setup-x64-v3.9.27.exe",
-      "portable_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.27/ArgonMusic-v3.9.27-Windows-x64-Portable.zip",
-      "size": 29973898,
-      "sha256": "d2c5e700759b60f1ebeb87fb3e8aab8d453ee873d22212086e3a41f08597e4df"
+      "installer_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.28/ArgonMusic-Setup-x64-v3.9.28.exe",
+      "portable_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.28/ArgonMusic-v3.9.28-Windows-x64-Portable.zip",
+      "size": 29993425,
+      "sha256": "fd99feb1002abd384c4f154d11407db3004acf16bc38d27aaefcd67a199560cc"
     },
     "android": {
-      "universal_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.27/ArgonMusic-v3.9.27-universal.apk",
-      "universal_size": 139495275,
-      "universal_sha256": "bb260a030c94a767d9692593ff385e10ca1d40a2df1d11f7b2c35203f6ac1b48",
-      "arm64_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.27/ArgonMusic-v3.9.27-arm64-v8a.apk",
-      "arm64_size": 49451692,
-      "arm64_sha256": "59a96724a8aebeba24da4268a6b3075f2b0e9c449c8077d8b218825918ec2c4d",
-      "tv_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.27/ArgonMusic-v3.9.27-argon_tv.apk",
-      "tv_size": 134498155,
-      "tv_sha256": "394d489646605aba6861acb46bce6becae5ac2913f107f71017feca19267a613"
+      "universal_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.28/ArgonMusic-v3.9.28-universal.apk",
+      "universal_size": 139626347,
+      "universal_sha256": "5179ee93ed10de0cab92bf1f0ec4bf262c1903088cfebcb65d9f360adff728e2",
+      "arm64_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.28/ArgonMusic-v3.9.28-arm64-v8a.apk",
+      "arm64_size": 49468076,
+      "arm64_sha256": "8e025e2d42504ed1e92d0e9fee887d664664b20525fbb0142ffa14cf7018b6a9",
+      "tv_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.28/ArgonMusic-v3.9.28-argon_tv.apk",
+      "tv_size": 134334315,
+      "tv_sha256": "790882fcfed0568cc6d187d465518a9414dd107e57e0058bd60227e8f6b786cf"
     }
   }
 }
