@@ -2,6 +2,28 @@
 
 All notable changes to the ArgonMusic project are documented in this file.
 
+## [3.9.29] - 2026-12-10
+
+### Studio Turntable Vinyl & Cinema MV Modes, Accurate Shazam/MeloFind Recognition, Audio Engine Startup Fix, 11 Lyrics Providers & Interactive Settings Overhaul
+- **Fixed Slow-Mo Audio at Start of Song (`rust_core/src/pipeline.rs`, `api/player.rs`, `output_win.rs`, `decoder.rs`)**:
+  - Split track loading into `load_file_prepared()` + `set_output_format()` + `start_decoding()` so `AudioDecodeWorker` never decodes or buffers packets at a stale sample rate before the hardware audio stream locks in its real output clock.
+  - Updated `set_output_format()` to sync EQ/Spatial/8D DSP rates and flush any buffered samples on live sample-rate changes (48 kHz <-> 44.1 kHz), avoided unnecessary Shared Mode stream teardowns between tracks, initialized `set_output_format` before `stream.play()`, and locked Opus decode rate to canonical 48 kHz.
+- **Fixed Shazam & MeloFind Returning Random Songs (`shazam_signature_generator.dart`, `shazam_recognition_service.dart`, `hum_search_engine.dart`, `search_screen.dart`)**:
+  - Removed the synthetic title-hash contour fallback (`deriveDeterministicContourSeed`) that caused unindexed library tracks to match randomly.
+  - Implemented a pure-Dart Shazam spectral-peak binary signature encoder (`ShazamSignatureGenerator`) connected to Shazam's global discovery endpoint so song recognition works accurately out of the box without needing an API key.
+  - Enhanced `HumSearchEngine` with DC-offset removal, peak normalization, parabolic YIN pitch interpolation, median smoothing, strict DTW matching against genuinely indexed contours, and global AudD/Shazam recognition fallback.
+- **Redesigned Vinyl Mode & MV Mode + Universal Cover Art Mode Trigger (`mochy_now_playing_styles.dart`, `fullscreen_now_playing.dart`)**:
+  - Built full-bleed `ArgonVinylFullscreenStage` with an oversized spinning matte-black LP disc cropped off the left edge, anisotropic groove reflections, realistic pivoting metallic tonearm, vertical translucent control stack on the right, inline codec badge, and bottom floating synced lyrics pill.
+  - Upgraded MV Mode (`MochyVideoLyricsStage`) into an edge-to-edge full-screen cinema stage with floating lyric subtitles, whisper-thin edge scrubber, auto-hiding HUD, and mobile landscape toggle.
+  - Added `CoverArtModeTrigger` across Classic Cover (framed & full-bleed), Vinyl, MV, and Minimalist stages: **Long Press / Double Tap** on mobile, and **Right-Click / Double-Click / Hover Pill** on PC.
+- **Fixed Low-Resolution Cover Art & Duplicate Menus in Argon Glass / Fluid Fullscreen (`argon_artwork.dart`, `fullscreen_now_playing.dart`)**:
+  - Upgraded `ArtworkUtils.getHighResUrl` and `ArgonArtworkImage` raster decode caching to deliver crisp 1200px artwork across Google User Content, `ytimg`/`vi_webp`, JioSaavn, Apple (`mzstatic`), and Spotify cover URLs.
+  - Removed both redundant menus (cover-top switcher and 12-pill bottom bar) in Argon Glass & Fluid fullscreen mode, replacing them with a clean Minimalist-style top-right `•••` menu button, a clean 3-icon footer (Lyrics, Output, Queue), and elevated ambient glass aesthetics.
+- **Added All 11 Synced Lyrics Providers & Drag-to-Reorder Priority UI (`extended_lyrics_clients.dart`, `lyrics_repository.dart`, `app_settings.dart`)**:
+  - Added and wired **YouLyPlus**, **Apple Music**, **Unison**, **lrc.red**, **SimpMusic**, **LrcLib**, **Deezer**, **Streaming Captions** (timedtext JSON3), **Streaming Lyrics**, **NetEase**, and **QQ Music** with numbered priority badges, colored monograms, pill switches, and drag-to-reorder support.
+- **Interactive Studio Settings Overhaul (`argon_settings_studio_cards.dart`, `settings_screen.dart`)**:
+  - Added Essential Controls highlight deck on the Settings home view, Audio Spotlight hero cards with custom vector watermarks (`Equalizer`, `Audio Effect`, `Audio Quality`, `Transition`, `Audio Pass`), live animated Gesture preview cards (`Swipe right` / `Swipe left`), interactive Motion & Blur cards (`Element blur`, `Animation speed`, `Lyrics Animation` styles), and real measured `ArgonStorageBreakdownCard`.
+
 ## [3.9.28] - 2026-12-10
 
 ### Android TV Overhaul, Instant First-Play Startup, data.kouzu.in Lossless Module & Mochy Now Playing Styles
