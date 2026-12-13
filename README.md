@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="docs/showcase/hero_banner.png" alt="ArgonMusic 3.9.30 — Real Windows Desktop Editorial Studio, Mobile Editorial Now Playing, and Vinyl Turntable captures." width="100%" />
+<img src="docs/showcase/hero_banner.png" alt="ArgonMusic — Windows Desktop Studio Home, Argon Glass Full-Bleed Now Playing, and Vinyl Turntable Mode across Windows, Android & Android TV." width="100%" />
 
 <br />
 
@@ -45,15 +45,16 @@ Whether you are streaming Hi-Res **Monochrome Lossless FLAC** addons, connecting
 ## Showcase
 
 <p align="center">
-  <img src="docs/showcase/ss1_ui_themes.png" alt="ArgonMusic 3.9.30 — Real mobile captures of Light Ivory, Obsidian Bloom, and Argon Fluid UI themes" width="49%" />
-  <img src="docs/showcase/ss2_player_themes.png" alt="ArgonMusic 3.9.30 — Real Now Playing captures of Argon Glass, Vinyl Turntable, and redesigned Editorial Studio" width="49%" />
+  <img src="docs/showcase/feature_1_now_playing.png" alt="ArgonMusic — Now Playing Stages: Argon Glass, Vinyl Turntable, and Editorial Studio" width="49%" />
+  <img src="docs/showcase/feature_2_kinetic_ambient.png" alt="ArgonMusic — Kinetic Ambient & Word-Synced Motion: Constellation Web and Kinetic Stage" width="49%" />
 </p>
 <p align="center">
-  <img src="docs/showcase/ss3_video_lyrics_tv.png" alt="ArgonMusic 3.9.30 — Real Synced Lyrics stage and Android TV 10-foot UI captures" width="49%" />
-  <img src="docs/showcase/ss4_widgets_desktop.png" alt="ArgonMusic 3.9.30 — Real Desktop Editorial Studio player and Studio Settings & Audio Lab captures" width="49%" />
+  <img src="docs/showcase/feature_3_audio_dsp.png" alt="ArgonMusic — Bit-Perfect Rust Audio Core: 7-Band Parametric Equalizer and 6 Acoustic Spatial DSP Profiles" width="49%" />
+  <img src="docs/showcase/feature_4_themes.png" alt="ArgonMusic — Themes & Custom Palettes: Light Ivory, Royal Aurum, and Obsidian Bloom" width="49%" />
 </p>
 <p align="center">
-  <img src="docs/showcase/ss5_everything_else.png" alt="ArgonMusic 3.9.30 — Real Explore Genre Universe Map and First-Run Terms & Non-Affiliation Disclaimer captures" width="99%" />
+  <img src="docs/showcase/feature_5_motion_lyrics_settings.png" alt="ArgonMusic — Spring Motion Controls, Track Swipe Gestures, Lyrics Stage Animations & 11+ Providers" width="49%" />
+  <img src="docs/showcase/feature_6_explore_tv.png" alt="ArgonMusic — Interactive Genre Universe Map and Android TV 10-Foot Leanback UI" width="49%" />
 </p>
 
 ---
