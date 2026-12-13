@@ -1,64 +1,58 @@
 {
   "manifest": {
-    "latest_version": "3.9.31",
-    "build_number": 90,
+    "latest_version": "3.9.32",
+    "build_number": 91,
     "min_supported_version": "2.0.0",
-    "published_at": "2026-12-13T09:21:07.456Z",
+    "published_at": "2026-12-13T16:41:16.978Z",
     "release_notes": {
-      "en": "Fixed some bugs.",
-      "hi": "Fixed some bugs.",
-      "es": "Fixed some bugs."
+      "en": "## ArgonMusic v3.9.32 — Discord Presence Fix, Lossless FLAC & Custom Addons Overhaul (TV Version Coming Soon)\n\n> **IMPORTANT SECURITY NOTICE (Android Discord):** ArgonMusic has completely removed the old Android Discord login method and automatically wipes any previously stored Discord token on launch. **If you previously connected Discord on Android inside ArgonMusic, please change your Discord password** to sign out old sessions and invalidate any previously stored token.\n\n### Highlights\n- **Discord Rich Presence Fixed (Windows):** Fixed Discord displaying Listening",
+      "hi": "## ArgonMusic v3.9.32 — Discord Presence Fix, Lossless FLAC & Custom Addons Overhaul (TV Version Coming Soon)\n\n> **IMPORTANT SECURITY NOTICE (Android Discord):** ArgonMusic has completely removed the old Android Discord login method and automatically wipes any previously stored Discord token on launch. **If you previously connected Discord on Android inside ArgonMusic, please change your Discord password** to sign out old sessions and invalidate any previously stored token.\n\n### Highlights\n- **Discord Rich Presence Fixed (Windows):** Fixed Discord displaying Listening",
+      "es": "## ArgonMusic v3.9.32 — Discord Presence Fix, Lossless FLAC & Custom Addons Overhaul (TV Version Coming Soon)\n\n> **IMPORTANT SECURITY NOTICE (Android Discord):** ArgonMusic has completely removed the old Android Discord login method and automatically wipes any previously stored Discord token on launch. **If you previously connected Discord on Android inside ArgonMusic, please change your Discord password** to sign out old sessions and invalidate any previously stored token.\n\n### Highlights\n- **Discord Rich Presence Fixed (Windows):** Fixed Discord displaying Listening"
     },
     "mandatory": false,
     "platforms": {
       "windows": {
-        "installer_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.31/ArgonMusic-Setup-x64-v3.9.31.exe",
-        "portable_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.31/ArgonMusic-v3.9.31-Windows-x64-Portable.zip",
-        "size": 30082754,
-        "sha256": "1347c73eb66378905d5251f21e9f3ce3d36b4d420899a646ec19b19a226f317f"
+        "installer_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.32/ArgonMusic-Setup-x64-v3.9.32.exe",
+        "portable_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.32/ArgonMusic-v3.9.32-Windows-x64-Portable.zip",
+        "size": 30050133,
+        "sha256": "c02654c1bc71fb81a3d220c5c14f7572cca65430df6f99fe36f5480cbae136e5"
       },
       "android": {
-        "universal_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.31/ArgonMusic-v3.9.31-universal.apk",
-        "universal_size": 140281707,
-        "universal_sha256": "628e918df6e24bd754de579d7335b2a93cea9d0c1777bfc7019e14eb9eb10cc6",
-        "arm64_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.31/ArgonMusic-v3.9.31-arm64-v8a.apk",
-        "arm64_size": 49664684,
-        "arm64_sha256": "2786a5e0480153f5734e6d6584b50af106036cc46c35a265a8b1a045698ba4a8",
-        "tv_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.31/ArgonMusic-v3.9.31-argon_tv.apk",
-        "tv_size": 134907755,
-        "tv_sha256": "f54af76d77aaa1b5d2df4a1e404f829c1cd44ec359d2f6aa41d87ce29ff3fbc4"
+        "universal_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.32/ArgonMusic-v3.9.32-universal.apk",
+        "universal_size": 139773803,
+        "universal_sha256": "963d95cf205575a3d071e94ee38cf46a0b3951221c21c0d99039c20ccc571b68",
+        "arm64_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.32/ArgonMusic-v3.9.32-arm64-v8a.apk",
+        "arm64_size": 49533612,
+        "arm64_sha256": "472d89f300c13dd9589675923545c73e3b6149aa090641b47189b1aaf091f50d"
       }
     }
   },
-  "signature": "7bb55a4b66bebbb9ccd20594a748df43a89ed9bddc427eeb81c06460f7592c1351c02bb8f1ecc25d6f5df90ca4ae93b0332ed390c7f7f0b668792fe87a4a5709",
+  "signature": "ac66a74c2f5970c8910997ff3f907c9450b2590c99cfbca9ac053a7f893f905fb7014aebc9ec1020b367223102b72b03c232ce424a53431990c46ea68f33a80b",
   "public_key": "7c91e1fad4cb6660894dd265d705e2b7fc8dd4f77517e702b49598ebc57e319f",
-  "latest_version": "3.9.31",
-  "build_number": 90,
+  "latest_version": "3.9.32",
+  "build_number": 91,
   "min_supported_version": "2.0.0",
-  "published_at": "2026-12-13T09:21:07.456Z",
+  "published_at": "2026-12-13T16:41:16.978Z",
   "release_notes": {
-    "en": "Fixed some bugs.",
-    "hi": "Fixed some bugs.",
-    "es": "Fixed some bugs."
+    "en": "## ArgonMusic v3.9.32 — Discord Presence Fix, Lossless FLAC & Custom Addons Overhaul (TV Version Coming Soon)\n\n> **IMPORTANT SECURITY NOTICE (Android Discord):** ArgonMusic has completely removed the old Android Discord login method and automatically wipes any previously stored Discord token on launch. **If you previously connected Discord on Android inside ArgonMusic, please change your Discord password** to sign out old sessions and invalidate any previously stored token.\n\n### Highlights\n- **Discord Rich Presence Fixed (Windows):** Fixed Discord displaying Listening",
+    "hi": "## ArgonMusic v3.9.32 — Discord Presence Fix, Lossless FLAC & Custom Addons Overhaul (TV Version Coming Soon)\n\n> **IMPORTANT SECURITY NOTICE (Android Discord):** ArgonMusic has completely removed the old Android Discord login method and automatically wipes any previously stored Discord token on launch. **If you previously connected Discord on Android inside ArgonMusic, please change your Discord password** to sign out old sessions and invalidate any previously stored token.\n\n### Highlights\n- **Discord Rich Presence Fixed (Windows):** Fixed Discord displaying Listening",
+    "es": "## ArgonMusic v3.9.32 — Discord Presence Fix, Lossless FLAC & Custom Addons Overhaul (TV Version Coming Soon)\n\n> **IMPORTANT SECURITY NOTICE (Android Discord):** ArgonMusic has completely removed the old Android Discord login method and automatically wipes any previously stored Discord token on launch. **If you previously connected Discord on Android inside ArgonMusic, please change your Discord password** to sign out old sessions and invalidate any previously stored token.\n\n### Highlights\n- **Discord Rich Presence Fixed (Windows):** Fixed Discord displaying Listening"
   },
   "mandatory": false,
   "platforms": {
     "windows": {
-      "installer_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.31/ArgonMusic-Setup-x64-v3.9.31.exe",
-      "portable_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.31/ArgonMusic-v3.9.31-Windows-x64-Portable.zip",
-      "size": 30082754,
-      "sha256": "1347c73eb66378905d5251f21e9f3ce3d36b4d420899a646ec19b19a226f317f"
+      "installer_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.32/ArgonMusic-Setup-x64-v3.9.32.exe",
+      "portable_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.32/ArgonMusic-v3.9.32-Windows-x64-Portable.zip",
+      "size": 30050133,
+      "sha256": "c02654c1bc71fb81a3d220c5c14f7572cca65430df6f99fe36f5480cbae136e5"
     },
     "android": {
-      "universal_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.31/ArgonMusic-v3.9.31-universal.apk",
-      "universal_size": 140281707,
-      "universal_sha256": "628e918df6e24bd754de579d7335b2a93cea9d0c1777bfc7019e14eb9eb10cc6",
-      "arm64_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.31/ArgonMusic-v3.9.31-arm64-v8a.apk",
-      "arm64_size": 49664684,
-      "arm64_sha256": "2786a5e0480153f5734e6d6584b50af106036cc46c35a265a8b1a045698ba4a8",
-      "tv_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.31/ArgonMusic-v3.9.31-argon_tv.apk",
-      "tv_size": 134907755,
-      "tv_sha256": "f54af76d77aaa1b5d2df4a1e404f829c1cd44ec359d2f6aa41d87ce29ff3fbc4"
+      "universal_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.32/ArgonMusic-v3.9.32-universal.apk",
+      "universal_size": 139773803,
+      "universal_sha256": "963d95cf205575a3d071e94ee38cf46a0b3951221c21c0d99039c20ccc571b68",
+      "arm64_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.32/ArgonMusic-v3.9.32-arm64-v8a.apk",
+      "arm64_size": 49533612,
+      "arm64_sha256": "472d89f300c13dd9589675923545c73e3b6149aa090641b47189b1aaf091f50d"
     }
   }
 }

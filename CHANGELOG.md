@@ -2,6 +2,19 @@
 
 All notable changes to the ArgonMusic project are documented in this file.
 
+## [3.9.32] - 2026-12-13
+
+### Security Notice, Discord Presence Fix, Custom Addons & Lossless FLAC Overhaul (TV Version Coming Soon)
+- **IMPORTANT SECURITY NOTICE (Android Discord)**: ArgonMusic has completely removed the old Android Discord login method and automatically wipes any previously stored Discord token on launch. **If you previously connected Discord on Android inside ArgonMusic, please change your Discord password** to sign out old sessions and invalidate any previously stored token.
+- **Discord Rich Presence Fixed (Windows)**: Fixed presence showing "Listening to Youtube Music" — Discord now displays **"Listening to ArgonMusic"** with live cover artwork, the ArgonMusic logo, accurate playback progress timers, pause/stop handling, and the **"ArgonMusic Website"** button (`https://argonmusic.vercel.app`). *(Note: Discord hides your own Rich Presence buttons when viewing your own profile; view from a second account or friend to verify buttons.)*
+- **Custom Addons & Lossless FLAC Overhaul (Windows & Android)**:
+  - Fixed users not being able to add custom addons in **Settings → Built-in Addons** and **Settings → Audio**: installed custom lossless addons now appear immediately in both sections, persist cleanly across restarts, auto-normalize URLs without `https://`, support local/LAN servers (`192.168.x.x`, `10.x.x.x`, `172.16-31.x.x`, `localhost`), and support API keys (`X-API-Key` / `Authorization: Bearer`) proxied over a secure local loopback bridge so Rust's audio engine streams authenticated FLAC with Range support.
+  - Added first-class **Subsonic / OpenSubsonic / Navidrome** personal lossless FLAC server support with live connection health checks and direct raw FLAC streaming, plus **Internet Archive Open FLAC** direct search & relaxed fallback matching.
+  - Fixed **Audio Signal Path** & **Song Info** truthfully reporting Lossless FLAC / Lossless PCM streams and active Lossless Addon names, added an inline **Streaming Quality Target** switcher (`Lossless FLAC`, `Ultra 320k`, `High`, `Medium`, `Low`) inside Audio Signal Path with instant live track reload at current position, and fixed large non-Range (`200 OK`) lossless FLAC HTTP streams via automatic temp-file fallback.
+  - Replaced the broken blank Monochrome Turnstile popup in Signal Path & Settings with an honest lossless configuration guide (`monochrome.st` restricts its Turnstile gate to Monochrome's own Tauri desktop app).
+- **Year Rewind Removed**: Removed ArgonMusic Year Rewind across all builds and platforms while keeping local Listening Stats intact.
+- **ArgonMusic TV Edition**: Full Android TV / Google TV remake (Minimalist + Editorial Studio + Kinetic Motion) **coming soon** — the TV build will be added to this release as soon as it is ready.
+
 ## [3.9.31] - 2026-12-13
 
 ### Bug Fixes
