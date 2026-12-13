@@ -3,62 +3,62 @@
     "latest_version": "3.9.32",
     "build_number": 91,
     "min_supported_version": "2.0.0",
-    "published_at": "2026-12-13T17:48:39.037Z",
+    "published_at": "2026-12-13T18:23:01.887Z",
     "release_notes": {
-      "en": "## ArgonMusic v3.9.32 — Security Update, Discord RPC Fix, Universal Lossless Addons & Local FLAC, Artist Radio Fix, Clean Track Info & ArgonMusic TV Edition\n\n### Important Security Notice (Android Discord)\n- ArgonMusic has completely removed the old Android Discord login method and automatically wipes any previously stored Discord token on launch.\n- **If you previously connected Discord on Android inside ArgonMusic, please change your Discord password** to sign out old sessions and invalidate any previously stored token.\n\n### What's New & Fixed\n- **Discord Rich Presence (Windows)**: Fixed presence showing the wrong app name — Discord now shows **Listening",
-      "hi": "## ArgonMusic v3.9.32 — Security Update, Discord RPC Fix, Universal Lossless Addons & Local FLAC, Artist Radio Fix, Clean Track Info & ArgonMusic TV Edition\n\n### Important Security Notice (Android Discord)\n- ArgonMusic has completely removed the old Android Discord login method and automatically wipes any previously stored Discord token on launch.\n- **If you previously connected Discord on Android inside ArgonMusic, please change your Discord password** to sign out old sessions and invalidate any previously stored token.\n\n### What's New & Fixed\n- **Discord Rich Presence (Windows)**: Fixed presence showing the wrong app name — Discord now shows **Listening",
-      "es": "## ArgonMusic v3.9.32 — Security Update, Discord RPC Fix, Universal Lossless Addons & Local FLAC, Artist Radio Fix, Clean Track Info & ArgonMusic TV Edition\n\n### Important Security Notice (Android Discord)\n- ArgonMusic has completely removed the old Android Discord login method and automatically wipes any previously stored Discord token on launch.\n- **If you previously connected Discord on Android inside ArgonMusic, please change your Discord password** to sign out old sessions and invalidate any previously stored token.\n\n### What's New & Fixed\n- **Discord Rich Presence (Windows)**: Fixed presence showing the wrong app name — Discord now shows **Listening"
+      "en": "## ArgonMusic v3.9.32 — Security Update, Discord RPC Fix, Lossless Addons & Local FLAC, Artist Radio Fix, Clean Track Info & ArgonMusic TV Edition\n\n### Important Security Notice (Android Discord)\n- ArgonMusic has completely removed the old Android Discord login method and automatically wipes any previously stored Discord token on launch.\n- **If you previously connected Discord on Android inside ArgonMusic, please change your Discord password** to sign out old sessions and invalidate any previously stored token.\n\n### What's New & Fixed\n- **Discord Rich Presence (Windows)**: Fixed presence showing the wrong app name — Discord now shows **Listening",
+      "hi": "## ArgonMusic v3.9.32 — Security Update, Discord RPC Fix, Lossless Addons & Local FLAC, Artist Radio Fix, Clean Track Info & ArgonMusic TV Edition\n\n### Important Security Notice (Android Discord)\n- ArgonMusic has completely removed the old Android Discord login method and automatically wipes any previously stored Discord token on launch.\n- **If you previously connected Discord on Android inside ArgonMusic, please change your Discord password** to sign out old sessions and invalidate any previously stored token.\n\n### What's New & Fixed\n- **Discord Rich Presence (Windows)**: Fixed presence showing the wrong app name — Discord now shows **Listening",
+      "es": "## ArgonMusic v3.9.32 — Security Update, Discord RPC Fix, Lossless Addons & Local FLAC, Artist Radio Fix, Clean Track Info & ArgonMusic TV Edition\n\n### Important Security Notice (Android Discord)\n- ArgonMusic has completely removed the old Android Discord login method and automatically wipes any previously stored Discord token on launch.\n- **If you previously connected Discord on Android inside ArgonMusic, please change your Discord password** to sign out old sessions and invalidate any previously stored token.\n\n### What's New & Fixed\n- **Discord Rich Presence (Windows)**: Fixed presence showing the wrong app name — Discord now shows **Listening"
     },
     "mandatory": false,
     "platforms": {
       "windows": {
         "installer_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.32/ArgonMusic-Setup-x64-v3.9.32.exe",
         "portable_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.32/ArgonMusic-v3.9.32-Windows-x64-Portable.zip",
-        "size": 30126246,
-        "sha256": "e20d68b7a6d0f87b7887241bb8168aba9fdf79bbc430f0d52d4c9cbb8b40912d"
+        "size": 30127110,
+        "sha256": "7e433cecd4aa4be8c4b98fad6951b6c9353493b355342e6ba8023a22d2cec534"
       },
       "android": {
         "universal_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.32/ArgonMusic-v3.9.32-universal.apk",
         "universal_size": 140396395,
-        "universal_sha256": "081fb916ac0e90532e477d99771a2a6f64c13df1218cb74b15e0e370b0928bd7",
+        "universal_sha256": "46aae70c9007d1e1fcdd8b4dc0991b3a26f1327c6f14315b951dc54b5dfb2fc2",
         "arm64_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.32/ArgonMusic-v3.9.32-arm64-v8a.apk",
         "arm64_size": 49746604,
-        "arm64_sha256": "6f4a863949f48e9719cdce84d1f6cc54b3696f56b9becc9611036f3e48f4e1ca",
+        "arm64_sha256": "829894d26a2047cf00362387bf731abc5247c4185d8a00cbbcf56c25ff6a842a",
         "tv_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.32/ArgonMusic-v3.9.32-argon_tv.apk",
         "tv_size": 134989675,
-        "tv_sha256": "dbaa5460095a670c60ccc04177aaa69d267358dadf17002d7a4a17812809405a"
+        "tv_sha256": "6dec46152270a1cf4f8a834042ba217856debccf7c2ff0d8cd3ac808ab4e8e5c"
       }
     }
   },
-  "signature": "c0fab5a272ed2bcc6d7e01344b337c3cb0ab50af3bb933b0a606cce679e14d1e65004a9598972ca6d14cb69b626e661870d130e0f99ffe256f760ad2c347a905",
+  "signature": "1458e7d804137025fd182fb67d1e3fc569376ff2931cb0fe09cfd4d1df33f2889331a47c7fb49caf2476953a8c343c08b520308376ab016bf82e9c7171ab620a",
   "public_key": "7c91e1fad4cb6660894dd265d705e2b7fc8dd4f77517e702b49598ebc57e319f",
   "latest_version": "3.9.32",
   "build_number": 91,
   "min_supported_version": "2.0.0",
-  "published_at": "2026-12-13T17:48:39.037Z",
+  "published_at": "2026-12-13T18:23:01.887Z",
   "release_notes": {
-    "en": "## ArgonMusic v3.9.32 — Security Update, Discord RPC Fix, Universal Lossless Addons & Local FLAC, Artist Radio Fix, Clean Track Info & ArgonMusic TV Edition\n\n### Important Security Notice (Android Discord)\n- ArgonMusic has completely removed the old Android Discord login method and automatically wipes any previously stored Discord token on launch.\n- **If you previously connected Discord on Android inside ArgonMusic, please change your Discord password** to sign out old sessions and invalidate any previously stored token.\n\n### What's New & Fixed\n- **Discord Rich Presence (Windows)**: Fixed presence showing the wrong app name — Discord now shows **Listening",
-    "hi": "## ArgonMusic v3.9.32 — Security Update, Discord RPC Fix, Universal Lossless Addons & Local FLAC, Artist Radio Fix, Clean Track Info & ArgonMusic TV Edition\n\n### Important Security Notice (Android Discord)\n- ArgonMusic has completely removed the old Android Discord login method and automatically wipes any previously stored Discord token on launch.\n- **If you previously connected Discord on Android inside ArgonMusic, please change your Discord password** to sign out old sessions and invalidate any previously stored token.\n\n### What's New & Fixed\n- **Discord Rich Presence (Windows)**: Fixed presence showing the wrong app name — Discord now shows **Listening",
-    "es": "## ArgonMusic v3.9.32 — Security Update, Discord RPC Fix, Universal Lossless Addons & Local FLAC, Artist Radio Fix, Clean Track Info & ArgonMusic TV Edition\n\n### Important Security Notice (Android Discord)\n- ArgonMusic has completely removed the old Android Discord login method and automatically wipes any previously stored Discord token on launch.\n- **If you previously connected Discord on Android inside ArgonMusic, please change your Discord password** to sign out old sessions and invalidate any previously stored token.\n\n### What's New & Fixed\n- **Discord Rich Presence (Windows)**: Fixed presence showing the wrong app name — Discord now shows **Listening"
+    "en": "## ArgonMusic v3.9.32 — Security Update, Discord RPC Fix, Lossless Addons & Local FLAC, Artist Radio Fix, Clean Track Info & ArgonMusic TV Edition\n\n### Important Security Notice (Android Discord)\n- ArgonMusic has completely removed the old Android Discord login method and automatically wipes any previously stored Discord token on launch.\n- **If you previously connected Discord on Android inside ArgonMusic, please change your Discord password** to sign out old sessions and invalidate any previously stored token.\n\n### What's New & Fixed\n- **Discord Rich Presence (Windows)**: Fixed presence showing the wrong app name — Discord now shows **Listening",
+    "hi": "## ArgonMusic v3.9.32 — Security Update, Discord RPC Fix, Lossless Addons & Local FLAC, Artist Radio Fix, Clean Track Info & ArgonMusic TV Edition\n\n### Important Security Notice (Android Discord)\n- ArgonMusic has completely removed the old Android Discord login method and automatically wipes any previously stored Discord token on launch.\n- **If you previously connected Discord on Android inside ArgonMusic, please change your Discord password** to sign out old sessions and invalidate any previously stored token.\n\n### What's New & Fixed\n- **Discord Rich Presence (Windows)**: Fixed presence showing the wrong app name — Discord now shows **Listening",
+    "es": "## ArgonMusic v3.9.32 — Security Update, Discord RPC Fix, Lossless Addons & Local FLAC, Artist Radio Fix, Clean Track Info & ArgonMusic TV Edition\n\n### Important Security Notice (Android Discord)\n- ArgonMusic has completely removed the old Android Discord login method and automatically wipes any previously stored Discord token on launch.\n- **If you previously connected Discord on Android inside ArgonMusic, please change your Discord password** to sign out old sessions and invalidate any previously stored token.\n\n### What's New & Fixed\n- **Discord Rich Presence (Windows)**: Fixed presence showing the wrong app name — Discord now shows **Listening"
   },
   "mandatory": false,
   "platforms": {
     "windows": {
       "installer_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.32/ArgonMusic-Setup-x64-v3.9.32.exe",
       "portable_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.32/ArgonMusic-v3.9.32-Windows-x64-Portable.zip",
-      "size": 30126246,
-      "sha256": "e20d68b7a6d0f87b7887241bb8168aba9fdf79bbc430f0d52d4c9cbb8b40912d"
+      "size": 30127110,
+      "sha256": "7e433cecd4aa4be8c4b98fad6951b6c9353493b355342e6ba8023a22d2cec534"
     },
     "android": {
       "universal_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.32/ArgonMusic-v3.9.32-universal.apk",
       "universal_size": 140396395,
-      "universal_sha256": "081fb916ac0e90532e477d99771a2a6f64c13df1218cb74b15e0e370b0928bd7",
+      "universal_sha256": "46aae70c9007d1e1fcdd8b4dc0991b3a26f1327c6f14315b951dc54b5dfb2fc2",
       "arm64_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.32/ArgonMusic-v3.9.32-arm64-v8a.apk",
       "arm64_size": 49746604,
-      "arm64_sha256": "6f4a863949f48e9719cdce84d1f6cc54b3696f56b9becc9611036f3e48f4e1ca",
+      "arm64_sha256": "829894d26a2047cf00362387bf731abc5247c4185d8a00cbbcf56c25ff6a842a",
       "tv_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.32/ArgonMusic-v3.9.32-argon_tv.apk",
       "tv_size": 134989675,
-      "tv_sha256": "dbaa5460095a670c60ccc04177aaa69d267358dadf17002d7a4a17812809405a"
+      "tv_sha256": "6dec46152270a1cf4f8a834042ba217856debccf7c2ff0d8cd3ac808ab4e8e5c"
     }
   }
 }
