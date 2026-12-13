@@ -3,7 +3,7 @@
     "latest_version": "3.9.31",
     "build_number": 90,
     "min_supported_version": "2.0.0",
-    "published_at": "2026-12-13T08:01:28.074Z",
+    "published_at": "2026-12-13T09:21:07.456Z",
     "release_notes": {
       "en": "Fixed some bugs.",
       "hi": "Fixed some bugs.",
@@ -14,28 +14,28 @@
       "windows": {
         "installer_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.31/ArgonMusic-Setup-x64-v3.9.31.exe",
         "portable_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.31/ArgonMusic-v3.9.31-Windows-x64-Portable.zip",
-        "size": 30068520,
-        "sha256": "27f2f575e82f7a3b04d04779bf7cdd84bdbd701f965d8738b5652948ee181004"
+        "size": 30082754,
+        "sha256": "1347c73eb66378905d5251f21e9f3ce3d36b4d420899a646ec19b19a226f317f"
       },
       "android": {
         "universal_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.31/ArgonMusic-v3.9.31-universal.apk",
-        "universal_size": 140232555,
-        "universal_sha256": "33fab6c138245060109604972fb4bbd10c3c79db2562983700e70f26e760888a",
+        "universal_size": 140281707,
+        "universal_sha256": "628e918df6e24bd754de579d7335b2a93cea9d0c1777bfc7019e14eb9eb10cc6",
         "arm64_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.31/ArgonMusic-v3.9.31-arm64-v8a.apk",
         "arm64_size": 49664684,
-        "arm64_sha256": "5c35a24bf6c0e761c4b09e4950fcd85e89ba8fd6f053f81d2409155d81c77f4b",
+        "arm64_sha256": "2786a5e0480153f5734e6d6584b50af106036cc46c35a265a8b1a045698ba4a8",
         "tv_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.31/ArgonMusic-v3.9.31-argon_tv.apk",
-        "tv_size": 134874987,
-        "tv_sha256": "c0863cf34327789b9ff63fc0a3259855514b32ddcd98a688bf61c8d875798f8a"
+        "tv_size": 134907755,
+        "tv_sha256": "f54af76d77aaa1b5d2df4a1e404f829c1cd44ec359d2f6aa41d87ce29ff3fbc4"
       }
     }
   },
-  "signature": "fcbcf7bcad289c0fbefcd9e4d655c644e9f3631b207ec72dd47feb2578b891c2712f3f009644fcb9b0fb804a71e10a9e2da9d8723e4df871daab03b196cd8f0c",
+  "signature": "7bb55a4b66bebbb9ccd20594a748df43a89ed9bddc427eeb81c06460f7592c1351c02bb8f1ecc25d6f5df90ca4ae93b0332ed390c7f7f0b668792fe87a4a5709",
   "public_key": "7c91e1fad4cb6660894dd265d705e2b7fc8dd4f77517e702b49598ebc57e319f",
   "latest_version": "3.9.31",
   "build_number": 90,
   "min_supported_version": "2.0.0",
-  "published_at": "2026-12-13T08:01:28.074Z",
+  "published_at": "2026-12-13T09:21:07.456Z",
   "release_notes": {
     "en": "Fixed some bugs.",
     "hi": "Fixed some bugs.",
@@ -46,19 +46,19 @@
     "windows": {
       "installer_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.31/ArgonMusic-Setup-x64-v3.9.31.exe",
       "portable_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.31/ArgonMusic-v3.9.31-Windows-x64-Portable.zip",
-      "size": 30068520,
-      "sha256": "27f2f575e82f7a3b04d04779bf7cdd84bdbd701f965d8738b5652948ee181004"
+      "size": 30082754,
+      "sha256": "1347c73eb66378905d5251f21e9f3ce3d36b4d420899a646ec19b19a226f317f"
     },
     "android": {
       "universal_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.31/ArgonMusic-v3.9.31-universal.apk",
-      "universal_size": 140232555,
-      "universal_sha256": "33fab6c138245060109604972fb4bbd10c3c79db2562983700e70f26e760888a",
+      "universal_size": 140281707,
+      "universal_sha256": "628e918df6e24bd754de579d7335b2a93cea9d0c1777bfc7019e14eb9eb10cc6",
       "arm64_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.31/ArgonMusic-v3.9.31-arm64-v8a.apk",
       "arm64_size": 49664684,
-      "arm64_sha256": "5c35a24bf6c0e761c4b09e4950fcd85e89ba8fd6f053f81d2409155d81c77f4b",
+      "arm64_sha256": "2786a5e0480153f5734e6d6584b50af106036cc46c35a265a8b1a045698ba4a8",
       "tv_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.31/ArgonMusic-v3.9.31-argon_tv.apk",
-      "tv_size": 134874987,
-      "tv_sha256": "c0863cf34327789b9ff63fc0a3259855514b32ddcd98a688bf61c8d875798f8a"
+      "tv_size": 134907755,
+      "tv_sha256": "f54af76d77aaa1b5d2df4a1e404f829c1cd44ec359d2f6aa41d87ce29ff3fbc4"
     }
   }
 }
