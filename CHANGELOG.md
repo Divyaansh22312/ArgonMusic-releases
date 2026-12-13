@@ -2,6 +2,11 @@
 
 All notable changes to the ArgonMusic project are documented in this file.
 
+## [3.9.31] - 2026-12-13
+
+### Bug Fixes
+- Fixed some bugs.
+
 ## [3.9.30] - 2026-12-13
 
 ### Human-Crafted Editorial Studio & Full Now Playing Redesign, Spring Motion Engine, First-Run Terms Gate & App-Wide Audit Fixes

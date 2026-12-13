@@ -59,6 +59,7 @@ d2c5e700759b60f1ebeb87fb3e8aab8d453ee873d22212086e3a41f08597e4df  ArgonMusic-Set
 fd99feb1002abd384c4f154d11407db3004acf16bc38d27aaefcd67a199560cc  ArgonMusic-Setup-x64-v3.9.28.exe
 84418a42733f8fa25c4a796cbbaae5c3543bfc124898bf4611af6fb3d3676739  ArgonMusic-Setup-x64-v3.9.29.exe
 68c38ac97c49b63bccdcde380d801e2b281a7effea8e92d5f681285b9984e776  ArgonMusic-Setup-x64-v3.9.30.exe
+27f2f575e82f7a3b04d04779bf7cdd84bdbd701f965d8738b5652948ee181004  ArgonMusic-Setup-x64-v3.9.31.exe
 65cde4a1874bf730f78e5e771072800086a12c2831fdff2b8cd3e2ab107a71c4  ArgonMusic-Setup-x64.exe
 d7443423cdb4687432f4e636f48edc4263418b57f32fb9fdcf35385173bea98b  ArgonMusic-v1.0.0-Windows-x64-Portable.zip
 9889e2f88d754138abdc7e8a18b774408a2d24f79a313a098575058d5e70d083  ArgonMusic-v2.0-Android-arm64.apk
@@ -144,6 +145,7 @@ f4a2fe9ce6759a7c30baaf6064d72281a5b97ac5d9fcef939edfa1709520aa4a  ArgonMusic-v3.
 74834c9803e8f13d62392d8b4dfd2279655b9911736f58c830546d5ef8ea873f  ArgonMusic-v3.9.28-Windows-x64-Portable.zip
 bcc77cceb4857bd0c09e9f18bc90f9555028cc2993bf29ea3a52fde983f9dbce  ArgonMusic-v3.9.29-Windows-x64-Portable.zip
 496bb817adbdf7a968522b6a497aef293a1d49bd4c3d683c5dc4dbe6b155d0eb  ArgonMusic-v3.9.30-Windows-x64-Portable.zip
+0d3e1ecaab914df4b8bece65f227d8fbc7036b6b9ab1fd7c4126a7c9f7cfe637  ArgonMusic-v3.9.31-Windows-x64-Portable.zip
 2a0db80d35aae3c16aac625c1b98e7702c166d374efe28f653e5434c35913b08  ArgonMusic_Early_vs_v3.8.5_SideBySide.mp4
 abcb40b0c8e4ef3dd53bade862159641337b48b62e15c86d14757980588c959b  ArgonMusic_v1_to_v3.8_Showcase.mp4
 5de493007fdd9c644c8b976267ba9df7108442b1c74caaed07158c9dcc863c0e  ArgonMusic_v3.8.55_Features_Showcase.mp4
@@ -432,3 +434,8 @@ b709d5cd9ddd42c15774a9f8e2bf9cf4ef93a9c49211b266a85372ea5bf6edcc  android/ArgonM
 3a9c1a2e10a895c947a331823b33ed19b748d695b5c5df5e6d0c0d99dc69bdc8  android/ArgonMusic-v3.9.30-armeabi-v7a.apk
 3765ea14263f3166a7f92f8533ee2f7800563691fb8ef4f8da6a30b08f652cc8  android/ArgonMusic-v3.9.30-universal.apk
 7c94631da8bbb98320cbf12d0c16f0e258659cb61dee6866fa5fb54dee399619  android/ArgonMusic-v3.9.30-x86_64.apk
+c0863cf34327789b9ff63fc0a3259855514b32ddcd98a688bf61c8d875798f8a  android/ArgonMusic-v3.9.31-argon_tv.apk
+5c35a24bf6c0e761c4b09e4950fcd85e89ba8fd6f053f81d2409155d81c77f4b  android/ArgonMusic-v3.9.31-arm64-v8a.apk
+54d934d79cd60ce69357ca95e37cfaede880c0c4112e7a721401fde61842c82b  android/ArgonMusic-v3.9.31-armeabi-v7a.apk
+33fab6c138245060109604972fb4bbd10c3c79db2562983700e70f26e760888a  android/ArgonMusic-v3.9.31-universal.apk
+2c5326177bb52594c3fe473c6ce75c107d0b96866da0bba79ea6590da4ddc1fe  android/ArgonMusic-v3.9.31-x86_64.apk

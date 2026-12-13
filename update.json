@@ -1,64 +1,64 @@
 {
   "manifest": {
-    "latest_version": "3.9.30",
-    "build_number": 89,
+    "latest_version": "3.9.31",
+    "build_number": 90,
     "min_supported_version": "2.0.0",
-    "published_at": "2026-12-13T06:52:11.104Z",
+    "published_at": "2026-12-13T08:01:28.074Z",
     "release_notes": {
-      "en": "### What's New in ArgonMusic v3.9.30\n\n• **Human-Crafted Editorial Studio & Full Now Playing Redesign**: Completely rebuilt Editorial Studio Now Playing, Magazine Home, and Mini-Players with gallery-grade 1200px album framing, real extracted cover-art pigment washes, expressive serif/sans hierarchy, smooth Cover/Lyrics/Video segmented switching, animated live lyrics, tactile circular transport, and built-in Like & Queue controls — removing wireframe boxes, cartoon vinyl graphics, and synthetic AI-style copy.\n• **Refined Full Playing Now Stage & Real Artwork Color Harmony**: Replaced string-hash rainbow backdrops with real cover-art pigment extraction in Fullscreen Now Playing and Car Mode, fixed full-bleed cover art shrinking on pause, removed heavy floating card clutter and stacked neon glows, removed the duplicate menu button in Minimalist mode, and added smooth interactive spring drag-to-dismiss.\n• **Studio Spring Motion System**: Introduced calibrated critically-damped spring physics (ArgonSprings + SpringSimulation), staggered entrance choreography (ArgonStaggeredReveal), velocity-settled PressableScale release, refined machined scrubber & transport surfaces, and \u0007nimationSpeedScale-aware transitions across the app.\n• **Mandatory First-Run Terms of Service & Non-Affiliation Disclaimer Gate**: New users must now review and explicitly tick both the Terms of Service/Privacy Policy and Independent Non-Affiliation Disclaimer before entering the app; also updated Legal Notices, \tos.md, and README disclaimers.\n• **App-Wide Audit Fixes**: Fixed Quick Style Switcher dual-active Glass/Fluid state, prevented Year Rewind popup from interrupting first-run onboarding, fixed duplicate HumSearch mic capture on dialog rebuilds, and fixed playlist dialog controller leaks.",
-      "hi": "### What's New in ArgonMusic v3.9.30\n\n• **Human-Crafted Editorial Studio & Full Now Playing Redesign**: Completely rebuilt Editorial Studio Now Playing, Magazine Home, and Mini-Players with gallery-grade 1200px album framing, real extracted cover-art pigment washes, expressive serif/sans hierarchy, smooth Cover/Lyrics/Video segmented switching, animated live lyrics, tactile circular transport, and built-in Like & Queue controls — removing wireframe boxes, cartoon vinyl graphics, and synthetic AI-style copy.\n• **Refined Full Playing Now Stage & Real Artwork Color Harmony**: Replaced string-hash rainbow backdrops with real cover-art pigment extraction in Fullscreen Now Playing and Car Mode, fixed full-bleed cover art shrinking on pause, removed heavy floating card clutter and stacked neon glows, removed the duplicate menu button in Minimalist mode, and added smooth interactive spring drag-to-dismiss.\n• **Studio Spring Motion System**: Introduced calibrated critically-damped spring physics (ArgonSprings + SpringSimulation), staggered entrance choreography (ArgonStaggeredReveal), velocity-settled PressableScale release, refined machined scrubber & transport surfaces, and \u0007nimationSpeedScale-aware transitions across the app.\n• **Mandatory First-Run Terms of Service & Non-Affiliation Disclaimer Gate**: New users must now review and explicitly tick both the Terms of Service/Privacy Policy and Independent Non-Affiliation Disclaimer before entering the app; also updated Legal Notices, \tos.md, and README disclaimers.\n• **App-Wide Audit Fixes**: Fixed Quick Style Switcher dual-active Glass/Fluid state, prevented Year Rewind popup from interrupting first-run onboarding, fixed duplicate HumSearch mic capture on dialog rebuilds, and fixed playlist dialog controller leaks.",
-      "es": "### What's New in ArgonMusic v3.9.30\n\n• **Human-Crafted Editorial Studio & Full Now Playing Redesign**: Completely rebuilt Editorial Studio Now Playing, Magazine Home, and Mini-Players with gallery-grade 1200px album framing, real extracted cover-art pigment washes, expressive serif/sans hierarchy, smooth Cover/Lyrics/Video segmented switching, animated live lyrics, tactile circular transport, and built-in Like & Queue controls — removing wireframe boxes, cartoon vinyl graphics, and synthetic AI-style copy.\n• **Refined Full Playing Now Stage & Real Artwork Color Harmony**: Replaced string-hash rainbow backdrops with real cover-art pigment extraction in Fullscreen Now Playing and Car Mode, fixed full-bleed cover art shrinking on pause, removed heavy floating card clutter and stacked neon glows, removed the duplicate menu button in Minimalist mode, and added smooth interactive spring drag-to-dismiss.\n• **Studio Spring Motion System**: Introduced calibrated critically-damped spring physics (ArgonSprings + SpringSimulation), staggered entrance choreography (ArgonStaggeredReveal), velocity-settled PressableScale release, refined machined scrubber & transport surfaces, and \u0007nimationSpeedScale-aware transitions across the app.\n• **Mandatory First-Run Terms of Service & Non-Affiliation Disclaimer Gate**: New users must now review and explicitly tick both the Terms of Service/Privacy Policy and Independent Non-Affiliation Disclaimer before entering the app; also updated Legal Notices, \tos.md, and README disclaimers.\n• **App-Wide Audit Fixes**: Fixed Quick Style Switcher dual-active Glass/Fluid state, prevented Year Rewind popup from interrupting first-run onboarding, fixed duplicate HumSearch mic capture on dialog rebuilds, and fixed playlist dialog controller leaks."
+      "en": "Fixed some bugs.",
+      "hi": "Fixed some bugs.",
+      "es": "Fixed some bugs."
     },
     "mandatory": false,
     "platforms": {
       "windows": {
-        "installer_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.30/ArgonMusic-Setup-x64-v3.9.30.exe",
-        "portable_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.30/ArgonMusic-v3.9.30-Windows-x64-Portable.zip",
-        "size": 30068086,
-        "sha256": "68c38ac97c49b63bccdcde380d801e2b281a7effea8e92d5f681285b9984e776"
+        "installer_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.31/ArgonMusic-Setup-x64-v3.9.31.exe",
+        "portable_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.31/ArgonMusic-v3.9.31-Windows-x64-Portable.zip",
+        "size": 30068520,
+        "sha256": "27f2f575e82f7a3b04d04779bf7cdd84bdbd701f965d8738b5652948ee181004"
       },
       "android": {
-        "universal_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.30/ArgonMusic-v3.9.30-universal.apk",
-        "universal_size": 140150635,
-        "universal_sha256": "3765ea14263f3166a7f92f8533ee2f7800563691fb8ef4f8da6a30b08f652cc8",
-        "arm64_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.30/ArgonMusic-v3.9.30-arm64-v8a.apk",
+        "universal_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.31/ArgonMusic-v3.9.31-universal.apk",
+        "universal_size": 140232555,
+        "universal_sha256": "33fab6c138245060109604972fb4bbd10c3c79db2562983700e70f26e760888a",
+        "arm64_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.31/ArgonMusic-v3.9.31-arm64-v8a.apk",
         "arm64_size": 49664684,
-        "arm64_sha256": "0ad5a7f90c9a33f59c354c9be214d593758e04c3f10dcb1680662dd922fe3198",
-        "tv_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.30/ArgonMusic-v3.9.30-argon_tv.apk",
-        "tv_size": 134727531,
-        "tv_sha256": "31d60b5e4527fa2dac6d6d33f1b9bb4ca4fd288b073ad297b1a87638419139f5"
+        "arm64_sha256": "5c35a24bf6c0e761c4b09e4950fcd85e89ba8fd6f053f81d2409155d81c77f4b",
+        "tv_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.31/ArgonMusic-v3.9.31-argon_tv.apk",
+        "tv_size": 134874987,
+        "tv_sha256": "c0863cf34327789b9ff63fc0a3259855514b32ddcd98a688bf61c8d875798f8a"
       }
     }
   },
-  "signature": "211533a3a9ca7e57a6d56afcb77f9ddb3b0074de873993927cbdb1faa00121384a2769fa0d13904c2513049c2cb05dc7d66d58bf28590b954a0ec465a1905107",
+  "signature": "fcbcf7bcad289c0fbefcd9e4d655c644e9f3631b207ec72dd47feb2578b891c2712f3f009644fcb9b0fb804a71e10a9e2da9d8723e4df871daab03b196cd8f0c",
   "public_key": "7c91e1fad4cb6660894dd265d705e2b7fc8dd4f77517e702b49598ebc57e319f",
-  "latest_version": "3.9.30",
-  "build_number": 89,
+  "latest_version": "3.9.31",
+  "build_number": 90,
   "min_supported_version": "2.0.0",
-  "published_at": "2026-12-13T06:52:11.104Z",
+  "published_at": "2026-12-13T08:01:28.074Z",
   "release_notes": {
-    "en": "### What's New in ArgonMusic v3.9.30\n\n• **Human-Crafted Editorial Studio & Full Now Playing Redesign**: Completely rebuilt Editorial Studio Now Playing, Magazine Home, and Mini-Players with gallery-grade 1200px album framing, real extracted cover-art pigment washes, expressive serif/sans hierarchy, smooth Cover/Lyrics/Video segmented switching, animated live lyrics, tactile circular transport, and built-in Like & Queue controls — removing wireframe boxes, cartoon vinyl graphics, and synthetic AI-style copy.\n• **Refined Full Playing Now Stage & Real Artwork Color Harmony**: Replaced string-hash rainbow backdrops with real cover-art pigment extraction in Fullscreen Now Playing and Car Mode, fixed full-bleed cover art shrinking on pause, removed heavy floating card clutter and stacked neon glows, removed the duplicate menu button in Minimalist mode, and added smooth interactive spring drag-to-dismiss.\n• **Studio Spring Motion System**: Introduced calibrated critically-damped spring physics (ArgonSprings + SpringSimulation), staggered entrance choreography (ArgonStaggeredReveal), velocity-settled PressableScale release, refined machined scrubber & transport surfaces, and \u0007nimationSpeedScale-aware transitions across the app.\n• **Mandatory First-Run Terms of Service & Non-Affiliation Disclaimer Gate**: New users must now review and explicitly tick both the Terms of Service/Privacy Policy and Independent Non-Affiliation Disclaimer before entering the app; also updated Legal Notices, \tos.md, and README disclaimers.\n• **App-Wide Audit Fixes**: Fixed Quick Style Switcher dual-active Glass/Fluid state, prevented Year Rewind popup from interrupting first-run onboarding, fixed duplicate HumSearch mic capture on dialog rebuilds, and fixed playlist dialog controller leaks.",
-    "hi": "### What's New in ArgonMusic v3.9.30\n\n• **Human-Crafted Editorial Studio & Full Now Playing Redesign**: Completely rebuilt Editorial Studio Now Playing, Magazine Home, and Mini-Players with gallery-grade 1200px album framing, real extracted cover-art pigment washes, expressive serif/sans hierarchy, smooth Cover/Lyrics/Video segmented switching, animated live lyrics, tactile circular transport, and built-in Like & Queue controls — removing wireframe boxes, cartoon vinyl graphics, and synthetic AI-style copy.\n• **Refined Full Playing Now Stage & Real Artwork Color Harmony**: Replaced string-hash rainbow backdrops with real cover-art pigment extraction in Fullscreen Now Playing and Car Mode, fixed full-bleed cover art shrinking on pause, removed heavy floating card clutter and stacked neon glows, removed the duplicate menu button in Minimalist mode, and added smooth interactive spring drag-to-dismiss.\n• **Studio Spring Motion System**: Introduced calibrated critically-damped spring physics (ArgonSprings + SpringSimulation), staggered entrance choreography (ArgonStaggeredReveal), velocity-settled PressableScale release, refined machined scrubber & transport surfaces, and \u0007nimationSpeedScale-aware transitions across the app.\n• **Mandatory First-Run Terms of Service & Non-Affiliation Disclaimer Gate**: New users must now review and explicitly tick both the Terms of Service/Privacy Policy and Independent Non-Affiliation Disclaimer before entering the app; also updated Legal Notices, \tos.md, and README disclaimers.\n• **App-Wide Audit Fixes**: Fixed Quick Style Switcher dual-active Glass/Fluid state, prevented Year Rewind popup from interrupting first-run onboarding, fixed duplicate HumSearch mic capture on dialog rebuilds, and fixed playlist dialog controller leaks.",
-    "es": "### What's New in ArgonMusic v3.9.30\n\n• **Human-Crafted Editorial Studio & Full Now Playing Redesign**: Completely rebuilt Editorial Studio Now Playing, Magazine Home, and Mini-Players with gallery-grade 1200px album framing, real extracted cover-art pigment washes, expressive serif/sans hierarchy, smooth Cover/Lyrics/Video segmented switching, animated live lyrics, tactile circular transport, and built-in Like & Queue controls — removing wireframe boxes, cartoon vinyl graphics, and synthetic AI-style copy.\n• **Refined Full Playing Now Stage & Real Artwork Color Harmony**: Replaced string-hash rainbow backdrops with real cover-art pigment extraction in Fullscreen Now Playing and Car Mode, fixed full-bleed cover art shrinking on pause, removed heavy floating card clutter and stacked neon glows, removed the duplicate menu button in Minimalist mode, and added smooth interactive spring drag-to-dismiss.\n• **Studio Spring Motion System**: Introduced calibrated critically-damped spring physics (ArgonSprings + SpringSimulation), staggered entrance choreography (ArgonStaggeredReveal), velocity-settled PressableScale release, refined machined scrubber & transport surfaces, and \u0007nimationSpeedScale-aware transitions across the app.\n• **Mandatory First-Run Terms of Service & Non-Affiliation Disclaimer Gate**: New users must now review and explicitly tick both the Terms of Service/Privacy Policy and Independent Non-Affiliation Disclaimer before entering the app; also updated Legal Notices, \tos.md, and README disclaimers.\n• **App-Wide Audit Fixes**: Fixed Quick Style Switcher dual-active Glass/Fluid state, prevented Year Rewind popup from interrupting first-run onboarding, fixed duplicate HumSearch mic capture on dialog rebuilds, and fixed playlist dialog controller leaks."
+    "en": "Fixed some bugs.",
+    "hi": "Fixed some bugs.",
+    "es": "Fixed some bugs."
   },
   "mandatory": false,
   "platforms": {
     "windows": {
-      "installer_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.30/ArgonMusic-Setup-x64-v3.9.30.exe",
-      "portable_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.30/ArgonMusic-v3.9.30-Windows-x64-Portable.zip",
-      "size": 30068086,
-      "sha256": "68c38ac97c49b63bccdcde380d801e2b281a7effea8e92d5f681285b9984e776"
+      "installer_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.31/ArgonMusic-Setup-x64-v3.9.31.exe",
+      "portable_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.31/ArgonMusic-v3.9.31-Windows-x64-Portable.zip",
+      "size": 30068520,
+      "sha256": "27f2f575e82f7a3b04d04779bf7cdd84bdbd701f965d8738b5652948ee181004"
     },
     "android": {
-      "universal_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.30/ArgonMusic-v3.9.30-universal.apk",
-      "universal_size": 140150635,
-      "universal_sha256": "3765ea14263f3166a7f92f8533ee2f7800563691fb8ef4f8da6a30b08f652cc8",
-      "arm64_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.30/ArgonMusic-v3.9.30-arm64-v8a.apk",
+      "universal_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.31/ArgonMusic-v3.9.31-universal.apk",
+      "universal_size": 140232555,
+      "universal_sha256": "33fab6c138245060109604972fb4bbd10c3c79db2562983700e70f26e760888a",
+      "arm64_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.31/ArgonMusic-v3.9.31-arm64-v8a.apk",
       "arm64_size": 49664684,
-      "arm64_sha256": "0ad5a7f90c9a33f59c354c9be214d593758e04c3f10dcb1680662dd922fe3198",
-      "tv_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.30/ArgonMusic-v3.9.30-argon_tv.apk",
-      "tv_size": 134727531,
-      "tv_sha256": "31d60b5e4527fa2dac6d6d33f1b9bb4ca4fd288b073ad297b1a87638419139f5"
+      "arm64_sha256": "5c35a24bf6c0e761c4b09e4950fcd85e89ba8fd6f053f81d2409155d81c77f4b",
+      "tv_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.31/ArgonMusic-v3.9.31-argon_tv.apk",
+      "tv_size": 134874987,
+      "tv_sha256": "c0863cf34327789b9ff63fc0a3259855514b32ddcd98a688bf61c8d875798f8a"
     }
   }
 }
