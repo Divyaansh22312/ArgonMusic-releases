@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="docs/showcase/hero_banner.png" alt="ArgonMusic 3.9.25 — Bit-Perfect Rust Audio Core, 6 Spatial DSP Profiles, Editorial Studio UI, and Smooth 1080p Music Videos across Windows, Android & Android TV." width="100%" />
+<img src="docs/showcase/hero_banner.png" alt="ArgonMusic 3.9.30 — Real Windows Desktop Editorial Studio, Mobile Editorial Now Playing, and Vinyl Turntable captures." width="100%" />
 
 <br />
 
@@ -45,15 +45,15 @@ Whether you are streaming Hi-Res **Monochrome Lossless FLAC** addons, connecting
 ## Showcase
 
 <p align="center">
-  <img src="docs/showcase/ss1_ui_themes.png" alt="ArgonMusic 3.9.25 — Light Ivory, Obsidian Bloom, and Argon Fluid UI Themes" width="49%" />
-  <img src="docs/showcase/ss2_player_themes.png" alt="ArgonMusic 3.9.25 — Argon Glass, Kinetic Word-Synced Lyrics + Hi-Res FLAC, and Editorial Studio Now Playing" width="49%" />
+  <img src="docs/showcase/ss1_ui_themes.png" alt="ArgonMusic 3.9.30 — Real mobile captures of Light Ivory, Obsidian Bloom, and Argon Fluid UI themes" width="49%" />
+  <img src="docs/showcase/ss2_player_themes.png" alt="ArgonMusic 3.9.30 — Real Now Playing captures of Argon Glass, Vinyl Turntable, and redesigned Editorial Studio" width="49%" />
 </p>
 <p align="center">
-  <img src="docs/showcase/ss3_video_lyrics_tv.png" alt="ArgonMusic 3.9.25 — 1080p Fullscreen Landscape Music Videos, Gallery PNG Lyric Cards, and Android TV Parity" width="49%" />
-  <img src="docs/showcase/ss4_widgets_desktop.png" alt="ArgonMusic 3.9.25 — Android Home Screen Widgets and 60fps Windows Live Desktop Stage" width="49%" />
+  <img src="docs/showcase/ss3_video_lyrics_tv.png" alt="ArgonMusic 3.9.30 — Real Synced Lyrics stage and Android TV 10-foot UI captures" width="49%" />
+  <img src="docs/showcase/ss4_widgets_desktop.png" alt="ArgonMusic 3.9.30 — Real Desktop Editorial Studio player and Studio Settings & Audio Lab captures" width="49%" />
 </p>
 <p align="center">
-  <img src="docs/showcase/ss5_everything_else.png" alt="ArgonMusic 3.9.25 — Complete 10-Highlight Release Feature Grid" width="99%" />
+  <img src="docs/showcase/ss5_everything_else.png" alt="ArgonMusic 3.9.30 — Real Explore Genre Universe Map and First-Run Terms & Non-Affiliation Disclaimer captures" width="99%" />
 </p>
 
 ---
