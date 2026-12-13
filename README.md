@@ -9,7 +9,7 @@
 **A fast, distraction-free, ad-free Hi-Res music player for Windows, Android & Android TV — powered by a custom bit-perfect Rust audio engine.**
 
 [![Latest Release](https://img.shields.io/github/v/release/Divyaansh22312/ArgonMusic-releases?label=Latest%20Release&color=a855f7&style=for-the-badge)](https://github.com/Divyaansh22312/ArgonMusic-releases/releases/latest)
-[![Version](https://img.shields.io/badge/Version-v3.9.27-36C98A?style=for-the-badge)](https://github.com/Divyaansh22312/ArgonMusic-releases/releases/latest)
+[![Version](https://img.shields.io/badge/Version-v3.9.30-36C98A?style=for-the-badge)](https://github.com/Divyaansh22312/ArgonMusic-releases/releases/latest)
 [![Platforms](https://img.shields.io/badge/Platforms-Windows%20%7C%20Android%20%7C%20Android%20TV-1e293b?style=for-the-badge)](#downloads--installation)
 [![Engine](https://img.shields.io/badge/Audio%20Core-Rust%20Bit--Perfect-059669?style=for-the-badge)](#audiophile-rust-audio-engine)
 [![Privacy](https://img.shields.io/badge/Ads%20%26%20Tracking-Zero-0f172a?style=for-the-badge)](#about-argonmusic)
@@ -109,6 +109,12 @@ All official Windows, Android, and Android TV builds are published on the [**Rel
 ### Security & Integrity
 - Release manifests (`update.json`) are cryptographically signed with **Ed25519**.
 - All binaries are published with **SHA-256** verification hashes (`SHA256SUMS`).
+
+---
+
+## Disclaimer & Non-Affiliation
+
+> **Independent Project Notice:** ArgonMusic is an independent, unofficial, non-commercial personal music player built for audio playback and educational research. **ArgonMusic is NOT affiliated with, authorized, maintained, sponsored, or endorsed by Google LLC, YouTube, YouTube Music, Alphabet Inc., Spotify AB, Apple Inc., Tidal, Qobuz, Deezer, Discord Inc., Last.fm, Shazam, Dolby Laboratories, DTS, Dirac Research, Meridian Audio, THX Ltd., or any other third-party platform, streaming service, or brand.** All trademarks, artwork, lyrics, and logos belong to their respective owners. ArgonMusic does not host or distribute copyrighted media; users are solely responsible for compliance with applicable copyright laws and third-party terms of service. See [Terms of Service](tos.md) for full details.
 
 ---
 

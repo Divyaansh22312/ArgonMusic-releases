@@ -2,6 +2,29 @@
 
 All notable changes to the ArgonMusic project are documented in this file.
 
+## [3.9.30] - 2026-12-13
+
+### Human-Crafted Editorial Studio & Full Now Playing Redesign, Spring Motion Engine, First-Run Terms Gate & App-Wide Audit Fixes
+- **Redesigned Editorial Studio Mode (Now Playing, Magazine Home & Mini-Players) (`editorial_studio_player.dart`, `editorial_magazine_home.dart`, `mobile_mini_player.dart`, `bottom_player_bar.dart`)**:
+  - Replaced rigid Swiss-wireframe quadrant borders, flat 2D cartoon vinyl graphic, square play box, and synthetic magazine clichés with gallery-grade 1200px album framing, real extracted cover-art pigment atmosphere, tactile circular ink-and-paper transport, segmented Cover / Lyrics / Video switcher, smooth sliding live lyric preview, inline format telemetry, and built-in Like & Queue controls across desktop and mobile.
+  - Cleaned Editorial Studio Home typography and spacing, removing pill-badge clutter and synthetic issue copy while adding subtle staggered reveal choreography.
+- **Refined Full Playing Now Screen & Real Cover-Art Color Harmony (`fullscreen_now_playing.dart`, `car_mode_screen.dart`, `mochy_now_playing_styles.dart`)**:
+  - Replaced synthetic string-hash HSV rainbow backdrop colors in Fullscreen Now Playing and Car Mode with genuine extracted cover-art pigments via `ArtworkColorExtractor` + live color-ready reactivity.
+  - Fixed full-bleed cover art shrinking away from screen edges when paused, removed heavy floating bottom card & stacked double neon glows around the Play button, harmonized Sleep Timer and Best Part controls, and removed the duplicate `•••` button in Minimalist Now Playing mode.
+  - Replaced abrupt 12px snap-dismiss with interactive spring drag-to-dismiss (`ArgonSpringDismissWrapper`) across Standard and Editorial Now Playing stages.
+- **Studio Spring Motion System (`argon_motion.dart`, `argon_motion_widgets.dart`, `page_transition.dart`, `sidebar.dart`, `mobile_bottom_nav.dart`)**:
+  - Added calibrated critically-damped `ArgonSprings` (`snappy`, `tactile`, `gentle`, `spatial`), `ArgonStaggeredReveal`, and `ArgonSpringDismissWrapper` powered by real `SpringSimulation` physics, respecting both `reduceMotion` and `animationSpeedScale`.
+  - Upgraded `PressableScale` to velocity-settled spring release, refined `EqualizerBars` with organic harmonic meter envelopes (no blurry neon glow), refined `MorphingPlayPauseButton` & `HoverSeekSlider` to crisp machined studio surfaces, and unified navigation/overlay transitions with `ArgonMotion.outExpo`.
+- **Mandatory First-Run Terms of Service & Non-Affiliation Disclaimer Gate (`legal_screen.dart`, `adaptive_shell.dart`, `app_settings.dart`, `tos.md`, `README.md`)**:
+  - Added unskippable `TermsAgreementDialog` for new users requiring explicit consent ticks for both the Terms of Service / Privacy Policy and the full Non-Affiliation Disclaimer before entering onboarding or the app (persisted via `AppSettings.hasAcceptedTerms`).
+  - Updated `LegalScreen`, `tos.md`, `README.md`, and repository descriptions with a clear, comprehensive non-affiliation disclaimer.
+- **App-Wide Feature Audit & Stability Fixes (`quick_style_switcher.dart`, `home_screen.dart`, `search_screen.dart`, `library_screen.dart`, `settings_screen.dart`)**:
+  - Fixed Quick Style Switcher lighting up both `Argon Glass` and `Argon Fluid` simultaneously and failing to disable Fluid mode when choosing Glass.
+  - Prevented Year Rewind popup from firing on top of the first-run Terms/Onboarding flow for new users.
+  - Guarded HumSearch dialog capture so widget rebuilds cannot launch duplicate microphone recordings.
+  - Fixed `TextEditingController` leaks on Create/Rename Playlist dialogs in Library.
+  - Cleaned remaining third-party UI mention and outdated `v3.0` copy in Settings.
+
 ## [3.9.29] - 2026-12-10
 
 ### Studio Turntable Vinyl & Cinema MV Modes, Accurate Shazam/MeloFind Recognition, Audio Engine Startup Fix, 11 Lyrics Providers & Interactive Settings Overhaul
