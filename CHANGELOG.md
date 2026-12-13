@@ -4,7 +4,7 @@ All notable changes to the ArgonMusic project are documented in this file.
 
 ## [3.9.32] - 2026-12-13
 
-### Security Notice, Discord Presence Fix, Custom Addons & Lossless FLAC Overhaul (TV Version Coming Soon)
+### Security Notice, Discord Presence Fix, Lossless FLAC & Custom Addons Overhaul, and Full ArgonMusic TV Edition Remake
 - **IMPORTANT SECURITY NOTICE (Android Discord)**: ArgonMusic has completely removed the old Android Discord login method and automatically wipes any previously stored Discord token on launch. **If you previously connected Discord on Android inside ArgonMusic, please change your Discord password** to sign out old sessions and invalidate any previously stored token.
 - **Discord Rich Presence Fixed (Windows)**: Fixed presence showing "Listening to Youtube Music" — Discord now displays **"Listening to ArgonMusic"** with live cover artwork, the ArgonMusic logo, accurate playback progress timers, pause/stop handling, and the **"ArgonMusic Website"** button (`https://argonmusic.vercel.app`). *(Note: Discord hides your own Rich Presence buttons when viewing your own profile; view from a second account or friend to verify buttons.)*
 - **Custom Addons & Lossless FLAC Overhaul (Windows & Android)**:
@@ -13,7 +13,11 @@ All notable changes to the ArgonMusic project are documented in this file.
   - Fixed **Audio Signal Path** & **Song Info** truthfully reporting Lossless FLAC / Lossless PCM streams and active Lossless Addon names, added an inline **Streaming Quality Target** switcher (`Lossless FLAC`, `Ultra 320k`, `High`, `Medium`, `Low`) inside Audio Signal Path with instant live track reload at current position, and fixed large non-Range (`200 OK`) lossless FLAC HTTP streams via automatic temp-file fallback.
   - Replaced the broken blank Monochrome Turnstile popup in Signal Path & Settings with an honest lossless configuration guide (`monochrome.st` restricts its Turnstile gate to Monochrome's own Tauri desktop app).
 - **Year Rewind Removed**: Removed ArgonMusic Year Rewind across all builds and platforms while keeping local Listening Stats intact.
-- **ArgonMusic TV Edition**: Full Android TV / Google TV remake (Minimalist + Editorial Studio + Kinetic Motion) **coming soon** — the TV build will be added to this release as soon as it is ready.
+- **ArgonMusic TV Edition Remake (`ArgonMusic-v3.9.32-argon_tv.apk`)**:
+  - **Two Modes in One TV App**: First-run live-preview chooser + instant remote mode flip (`F2` / `Channel Up` / `Ctrl+M` / Settings) between **Minimalist Focus** (auto-fading slim rail, quiet focused header, spring parallax & dimmed neighbours, pre-rendered artwork color-wash Now Playing with auto-fading controls) and **Editorial Studio** (Cover Story hero, numbered editorial issues, genre spread, poster-cover Now Playing with italic pull-quote synced lyrics), preserving playback, position, and tab without restarting.
+  - **10-Foot Foundations & Remote Navigation**: True 10-foot scale (`>= 24sp` at 1080p, scaled for 4K & overscan-safe margins), `TvFocusMemory` per row/screen, long-press OK / Menu context menus, hold-to-accelerate remote seek (10s → 20s → 35s), Android TV Voice Search intent (`RecognizerIntent.ACTION_RECOGNIZE_SPEECH`), adaptive low-end GPU effect throttling, TalkBack semantics, Large Text, High-Contrast focus, and Reduce Motion.
+  - **Encrypted Local Phone-to-TV Pairing**: Zero-typing TV sign-in via QR code + 6-character one-time code over local LAN using authenticated Encrypt-then-MAC (`HMAC-SHA256` KDF + stream cipher + MAC) with explicit confirmation on both phone and TV, encrypted storage on TV, and zero secret logging.
+  - **Kinetic Motion on TV**: All 6 Kinetic ambient styles (`Kinetic Stack`, `Kinetic Stage Poster`, `Kinetic Stage Metro`, `Echo Wave`, `Constellation Web`, `Kinetic Type`) integrated for Now Playing background & Idle Ambient display with 30/60fps cap, music-reactive fallback, `K` key style cycling, and OLED burn-in drift + periodic corner repositioning.
 
 ## [3.9.31] - 2026-12-13
 
