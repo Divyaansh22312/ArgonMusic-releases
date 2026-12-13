@@ -56,6 +56,14 @@ Whether you are streaming Hi-Res **Monochrome Lossless FLAC** addons, connecting
   <img src="docs/showcase/feature_5_motion_lyrics_settings.png" alt="ArgonMusic — Spring Motion Controls, Track Swipe Gestures, Lyrics Stage Animations & 11+ Providers" width="49%" />
   <img src="docs/showcase/feature_6_explore_tv.png" alt="ArgonMusic — Interactive Genre Universe Map and Android TV 10-Foot Leanback UI" width="49%" />
 </p>
+<p align="center">
+  <img src="docs/showcase/feature_7_minimalist_cinematic.png" alt="ArgonMusic — Minimalist Artwork Focus Mode and Cinematic Focus Mode with Live Synced Lyrics" width="49%" />
+  <img src="docs/showcase/feature_8_ai_mixes_rewind.png" alt="ArgonMusic — Personalized AI Mixes, Natural-Language Prompt Mixes, and Year Rewind Story" width="49%" />
+</p>
+<p align="center">
+  <img src="docs/showcase/feature_9_audio_lab_devices.png" alt="ArgonMusic — Argon Audio Lab Pro DSP Pipeline and Live / Between-Songs Audio Output Switcher" width="49%" />
+  <img src="docs/showcase/feature_10_car_mode_share.png" alt="ArgonMusic — Distraction-Free Car Mode and High-DPI Cover & Story Share Card Studio" width="49%" />
+</p>
 
 ---
 
