@@ -3,62 +3,62 @@
     "latest_version": "3.9.32",
     "build_number": 91,
     "min_supported_version": "2.0.0",
-    "published_at": "2026-12-13T20:11:44.642Z",
+    "published_at": "2026-12-14T06:54:39.804Z",
     "release_notes": {
-      "en": "## ArgonMusic v3.9.32 — Official Discord Rich Presence (Windows & Android), Lossless Addons & Local FLAC, Artist Radio Fix, Clean Track Info & ArgonMusic TV Edition\r\n\r\n### Important Security Notice (Android Discord)\r\n- ArgonMusic has replaced the old Android Discord login method with the **official Discord Social SDK** and automatically wipes any previously stored legacy Discord token on launch.\r\n- **If you previously signed into Discord inside an older Android build of ArgonMusic, please change your Discord password** to invalidate any old session token.\r\n\r\n### What's New & Fixed\r\n- **Official Discord Rich Presence (Windows & Android)**:\r\n  - Uses ArgonMusic's official Discord Application (ArgonMusic) on both **Windows Desktop** (local IPC) and **Android** (**official Discord Social SDK**, no password or token capture — works automatically when the official Discord Android app is installed and signed in).\r\n  - Shows **Listening",
-      "hi": "## ArgonMusic v3.9.32 — Official Discord Rich Presence (Windows & Android), Lossless Addons & Local FLAC, Artist Radio Fix, Clean Track Info & ArgonMusic TV Edition\r\n\r\n### Important Security Notice (Android Discord)\r\n- ArgonMusic has replaced the old Android Discord login method with the **official Discord Social SDK** and automatically wipes any previously stored legacy Discord token on launch.\r\n- **If you previously signed into Discord inside an older Android build of ArgonMusic, please change your Discord password** to invalidate any old session token.\r\n\r\n### What's New & Fixed\r\n- **Official Discord Rich Presence (Windows & Android)**:\r\n  - Uses ArgonMusic's official Discord Application (ArgonMusic) on both **Windows Desktop** (local IPC) and **Android** (**official Discord Social SDK**, no password or token capture — works automatically when the official Discord Android app is installed and signed in).\r\n  - Shows **Listening",
-      "es": "## ArgonMusic v3.9.32 — Official Discord Rich Presence (Windows & Android), Lossless Addons & Local FLAC, Artist Radio Fix, Clean Track Info & ArgonMusic TV Edition\r\n\r\n### Important Security Notice (Android Discord)\r\n- ArgonMusic has replaced the old Android Discord login method with the **official Discord Social SDK** and automatically wipes any previously stored legacy Discord token on launch.\r\n- **If you previously signed into Discord inside an older Android build of ArgonMusic, please change your Discord password** to invalidate any old session token.\r\n\r\n### What's New & Fixed\r\n- **Official Discord Rich Presence (Windows & Android)**:\r\n  - Uses ArgonMusic's official Discord Application (ArgonMusic) on both **Windows Desktop** (local IPC) and **Android** (**official Discord Social SDK**, no password or token capture — works automatically when the official Discord Android app is installed and signed in).\r\n  - Shows **Listening"
+      "en": "ArgonMusic v3.9.32 TV Edition Update: Fixed TV remote D-pad controls on the Terms & Disclaimer gate and across all TV screens with unmistakable focus highlights, refined TV Minimalist/Editorial/Settings/Now Playing UI, and added up to 4K (2160p) & 2K (1440p) Music Video quality streaming with TV quality selector and H.264 fallback.",
+      "hi": "ArgonMusic v3.9.32 TV Edition Update: Fixed TV remote D-pad controls on the Terms & Disclaimer gate and across all TV screens with unmistakable focus highlights, refined TV Minimalist/Editorial/Settings/Now Playing UI, and added up to 4K (2160p) & 2K (1440p) Music Video quality streaming with TV quality selector and H.264 fallback.",
+      "es": "ArgonMusic v3.9.32 TV Edition Update: Fixed TV remote D-pad controls on the Terms & Disclaimer gate and across all TV screens with unmistakable focus highlights, refined TV Minimalist/Editorial/Settings/Now Playing UI, and added up to 4K (2160p) & 2K (1440p) Music Video quality streaming with TV quality selector and H.264 fallback."
     },
     "mandatory": false,
     "platforms": {
       "windows": {
         "installer_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.32/ArgonMusic-Setup-x64-v3.9.32.exe",
         "portable_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.32/ArgonMusic-v3.9.32-Windows-x64-Portable.zip",
-        "size": 30127021,
-        "sha256": "aa0d3935081e99c3d2f59beae78fe3a4a4be42bfbef9e7ebb72c90cee74f39c8"
+        "size": 30166133,
+        "sha256": "b46639c298c30d19eba9b0f7c86154d4e7890790f9ab64fd2e686de5e79bad29"
       },
       "android": {
         "universal_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.32/ArgonMusic-v3.9.32-universal.apk",
-        "universal_size": 165661034,
-        "universal_sha256": "fb4b84decbbbe9486e1fbf24bad209481a9c6eff92e5cf59d394711c3494c049",
+        "universal_size": 165955946,
+        "universal_sha256": "0338b0cc07c17b10d2ebce400e00061a4c1256271067054616795351bf28c945",
         "arm64_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.32/ArgonMusic-v3.9.32-arm64-v8a.apk",
-        "arm64_size": 59122519,
-        "arm64_sha256": "f5abcf7734b892082652e82a1d43466ba535d4e331c1d62c5f029a9256778695",
+        "arm64_size": 59253591,
+        "arm64_sha256": "5aac277e105705ef3872e8f04b78e6106d20b29127f49e82daab962f7d3ada76",
         "tv_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.32/ArgonMusic-v3.9.32-argon_tv.apk",
-        "tv_size": 160303466,
-        "tv_sha256": "759a0a32e1acc7440ef25ae4aaadb422f4cf7bfb835050775c40bf7476404a80"
+        "tv_size": 160450922,
+        "tv_sha256": "7249ec045612259322164b0d3acc38fc74ff4b7c5c4d0f70e8b6fa2fd987cef0"
       }
     }
   },
-  "signature": "a27c7a79f5c69a1d73bad7d685b9be8c9105be19c62d8b78fffbaa9ff3d964e77ddc1ffc7c71fa1030ecc98bbaac903d6d1ec31c50a877ccf42e39ebf1f9ee0c",
+  "signature": "ca0069070ddab82cd1acac078616bc040a851cb04c2cc81aa9ce07bb748c0d4df2a9a454e6314ed443f0765c7312331b2b6069cc452450e0581b4824eb9bc905",
   "public_key": "7c91e1fad4cb6660894dd265d705e2b7fc8dd4f77517e702b49598ebc57e319f",
   "latest_version": "3.9.32",
   "build_number": 91,
   "min_supported_version": "2.0.0",
-  "published_at": "2026-12-13T20:11:44.642Z",
+  "published_at": "2026-12-14T06:54:39.804Z",
   "release_notes": {
-    "en": "## ArgonMusic v3.9.32 — Official Discord Rich Presence (Windows & Android), Lossless Addons & Local FLAC, Artist Radio Fix, Clean Track Info & ArgonMusic TV Edition\r\n\r\n### Important Security Notice (Android Discord)\r\n- ArgonMusic has replaced the old Android Discord login method with the **official Discord Social SDK** and automatically wipes any previously stored legacy Discord token on launch.\r\n- **If you previously signed into Discord inside an older Android build of ArgonMusic, please change your Discord password** to invalidate any old session token.\r\n\r\n### What's New & Fixed\r\n- **Official Discord Rich Presence (Windows & Android)**:\r\n  - Uses ArgonMusic's official Discord Application (ArgonMusic) on both **Windows Desktop** (local IPC) and **Android** (**official Discord Social SDK**, no password or token capture — works automatically when the official Discord Android app is installed and signed in).\r\n  - Shows **Listening",
-    "hi": "## ArgonMusic v3.9.32 — Official Discord Rich Presence (Windows & Android), Lossless Addons & Local FLAC, Artist Radio Fix, Clean Track Info & ArgonMusic TV Edition\r\n\r\n### Important Security Notice (Android Discord)\r\n- ArgonMusic has replaced the old Android Discord login method with the **official Discord Social SDK** and automatically wipes any previously stored legacy Discord token on launch.\r\n- **If you previously signed into Discord inside an older Android build of ArgonMusic, please change your Discord password** to invalidate any old session token.\r\n\r\n### What's New & Fixed\r\n- **Official Discord Rich Presence (Windows & Android)**:\r\n  - Uses ArgonMusic's official Discord Application (ArgonMusic) on both **Windows Desktop** (local IPC) and **Android** (**official Discord Social SDK**, no password or token capture — works automatically when the official Discord Android app is installed and signed in).\r\n  - Shows **Listening",
-    "es": "## ArgonMusic v3.9.32 — Official Discord Rich Presence (Windows & Android), Lossless Addons & Local FLAC, Artist Radio Fix, Clean Track Info & ArgonMusic TV Edition\r\n\r\n### Important Security Notice (Android Discord)\r\n- ArgonMusic has replaced the old Android Discord login method with the **official Discord Social SDK** and automatically wipes any previously stored legacy Discord token on launch.\r\n- **If you previously signed into Discord inside an older Android build of ArgonMusic, please change your Discord password** to invalidate any old session token.\r\n\r\n### What's New & Fixed\r\n- **Official Discord Rich Presence (Windows & Android)**:\r\n  - Uses ArgonMusic's official Discord Application (ArgonMusic) on both **Windows Desktop** (local IPC) and **Android** (**official Discord Social SDK**, no password or token capture — works automatically when the official Discord Android app is installed and signed in).\r\n  - Shows **Listening"
+    "en": "ArgonMusic v3.9.32 TV Edition Update: Fixed TV remote D-pad controls on the Terms & Disclaimer gate and across all TV screens with unmistakable focus highlights, refined TV Minimalist/Editorial/Settings/Now Playing UI, and added up to 4K (2160p) & 2K (1440p) Music Video quality streaming with TV quality selector and H.264 fallback.",
+    "hi": "ArgonMusic v3.9.32 TV Edition Update: Fixed TV remote D-pad controls on the Terms & Disclaimer gate and across all TV screens with unmistakable focus highlights, refined TV Minimalist/Editorial/Settings/Now Playing UI, and added up to 4K (2160p) & 2K (1440p) Music Video quality streaming with TV quality selector and H.264 fallback.",
+    "es": "ArgonMusic v3.9.32 TV Edition Update: Fixed TV remote D-pad controls on the Terms & Disclaimer gate and across all TV screens with unmistakable focus highlights, refined TV Minimalist/Editorial/Settings/Now Playing UI, and added up to 4K (2160p) & 2K (1440p) Music Video quality streaming with TV quality selector and H.264 fallback."
   },
   "mandatory": false,
   "platforms": {
     "windows": {
       "installer_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.32/ArgonMusic-Setup-x64-v3.9.32.exe",
       "portable_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.32/ArgonMusic-v3.9.32-Windows-x64-Portable.zip",
-      "size": 30127021,
-      "sha256": "aa0d3935081e99c3d2f59beae78fe3a4a4be42bfbef9e7ebb72c90cee74f39c8"
+      "size": 30166133,
+      "sha256": "b46639c298c30d19eba9b0f7c86154d4e7890790f9ab64fd2e686de5e79bad29"
     },
     "android": {
       "universal_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.32/ArgonMusic-v3.9.32-universal.apk",
-      "universal_size": 165661034,
-      "universal_sha256": "fb4b84decbbbe9486e1fbf24bad209481a9c6eff92e5cf59d394711c3494c049",
+      "universal_size": 165955946,
+      "universal_sha256": "0338b0cc07c17b10d2ebce400e00061a4c1256271067054616795351bf28c945",
       "arm64_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.32/ArgonMusic-v3.9.32-arm64-v8a.apk",
-      "arm64_size": 59122519,
-      "arm64_sha256": "f5abcf7734b892082652e82a1d43466ba535d4e331c1d62c5f029a9256778695",
+      "arm64_size": 59253591,
+      "arm64_sha256": "5aac277e105705ef3872e8f04b78e6106d20b29127f49e82daab962f7d3ada76",
       "tv_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.32/ArgonMusic-v3.9.32-argon_tv.apk",
-      "tv_size": 160303466,
-      "tv_sha256": "759a0a32e1acc7440ef25ae4aaadb422f4cf7bfb835050775c40bf7476404a80"
+      "tv_size": 160450922,
+      "tv_sha256": "7249ec045612259322164b0d3acc38fc74ff4b7c5c4d0f70e8b6fa2fd987cef0"
     }
   }
 }
