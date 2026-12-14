@@ -1,64 +1,64 @@
 {
   "manifest": {
-    "latest_version": "3.9.32",
-    "build_number": 91,
+    "latest_version": "3.9.33",
+    "build_number": 92,
     "min_supported_version": "2.0.0",
-    "published_at": "2026-12-14T06:54:39.804Z",
+    "published_at": "2026-12-14T08:40:01.703Z",
     "release_notes": {
-      "en": "ArgonMusic v3.9.32 TV Edition Update: Fixed TV remote D-pad controls on the Terms & Disclaimer gate and across all TV screens with unmistakable focus highlights, refined TV Minimalist/Editorial/Settings/Now Playing UI, and added up to 4K (2160p) & 2K (1440p) Music Video quality streaming with TV quality selector and H.264 fallback.",
-      "hi": "ArgonMusic v3.9.32 TV Edition Update: Fixed TV remote D-pad controls on the Terms & Disclaimer gate and across all TV screens with unmistakable focus highlights, refined TV Minimalist/Editorial/Settings/Now Playing UI, and added up to 4K (2160p) & 2K (1440p) Music Video quality streaming with TV quality selector and H.264 fallback.",
-      "es": "ArgonMusic v3.9.32 TV Edition Update: Fixed TV remote D-pad controls on the Terms & Disclaimer gate and across all TV screens with unmistakable focus highlights, refined TV Minimalist/Editorial/Settings/Now Playing UI, and added up to 4K (2160p) & 2K (1440p) Music Video quality streaming with TV quality selector and H.264 fallback."
+      "en": "## ArgonMusic v3.9.33 (Build 92)\n\n### Android TV Redesign & Signing Fix\n- **Fixed TV In-App Update Signing**: Added zipalign (-p -f 4) before V1+V2+V3 apksigner signing, routed TV updates directly to the dedicated argon_tv APK manifest target, and improved Android 9–13+ TV PackageInstaller signature verification compatibility.\n- **Redesigned TV Home & Sidebar**: Removed the separate Mixes tab from the sidebar and moved all Personalized Mixes directly onto Home with unclipped shelves, corrected NOW PLAYING / SELECTED ITEM focus cues, and improved 960x540dp / 1080p / 4K spacing.\n- **Full-Bleed TV Now Playing & Idle Motion**: Hid the sidebar on Now Playing in favor of an auto-hiding floating top nav bar, spotlighted synced Lyrics alongside an About Artist button, added a non-colliding Kinetic Ambient backdrop, and introduced ~6s idle auto-minimize to unobstructed Kinetic Motion (or Music Video).\n\n### Audio, Video, Listen Together & Imports\n- **Lossless Sources & Playback Provider Order**: Added the Lossless Audio toggle and drag-reorderable Playback Provider Order sheet respected by UnifiedMusicRepository stream resolution.\n- **Up to 4K (2160p) Music Video**: Verified 2160p VP9/AV1 & 1440p playback support across Android, Windows, and TV with in-player quality availability labels.\n- **Listen Together Sync & Live Chat**: Fixed public relay sync_playback handling, post-track-change synthetic reset glitches, clock-sync fallbacks, drift hard-seek cooldowns, and bidirectional MetroProto Live Chat & Emoji Reactions.\n- **Playlist Import Fixes**: Fixed external/Spotify short-link & embed extraction and direct InnerTube YouTube/YTM playlist parsing with Library refresh on save.",
+      "hi": "## ArgonMusic v3.9.33 (Build 92)\n\n### Android TV Redesign & Signing Fix\n- **Fixed TV In-App Update Signing**: Added zipalign (-p -f 4) before V1+V2+V3 apksigner signing, routed TV updates directly to the dedicated argon_tv APK manifest target, and improved Android 9–13+ TV PackageInstaller signature verification compatibility.\n- **Redesigned TV Home & Sidebar**: Removed the separate Mixes tab from the sidebar and moved all Personalized Mixes directly onto Home with unclipped shelves, corrected NOW PLAYING / SELECTED ITEM focus cues, and improved 960x540dp / 1080p / 4K spacing.\n- **Full-Bleed TV Now Playing & Idle Motion**: Hid the sidebar on Now Playing in favor of an auto-hiding floating top nav bar, spotlighted synced Lyrics alongside an About Artist button, added a non-colliding Kinetic Ambient backdrop, and introduced ~6s idle auto-minimize to unobstructed Kinetic Motion (or Music Video).\n\n### Audio, Video, Listen Together & Imports\n- **Lossless Sources & Playback Provider Order**: Added the Lossless Audio toggle and drag-reorderable Playback Provider Order sheet respected by UnifiedMusicRepository stream resolution.\n- **Up to 4K (2160p) Music Video**: Verified 2160p VP9/AV1 & 1440p playback support across Android, Windows, and TV with in-player quality availability labels.\n- **Listen Together Sync & Live Chat**: Fixed public relay sync_playback handling, post-track-change synthetic reset glitches, clock-sync fallbacks, drift hard-seek cooldowns, and bidirectional MetroProto Live Chat & Emoji Reactions.\n- **Playlist Import Fixes**: Fixed external/Spotify short-link & embed extraction and direct InnerTube YouTube/YTM playlist parsing with Library refresh on save.",
+      "es": "## ArgonMusic v3.9.33 (Build 92)\n\n### Android TV Redesign & Signing Fix\n- **Fixed TV In-App Update Signing**: Added zipalign (-p -f 4) before V1+V2+V3 apksigner signing, routed TV updates directly to the dedicated argon_tv APK manifest target, and improved Android 9–13+ TV PackageInstaller signature verification compatibility.\n- **Redesigned TV Home & Sidebar**: Removed the separate Mixes tab from the sidebar and moved all Personalized Mixes directly onto Home with unclipped shelves, corrected NOW PLAYING / SELECTED ITEM focus cues, and improved 960x540dp / 1080p / 4K spacing.\n- **Full-Bleed TV Now Playing & Idle Motion**: Hid the sidebar on Now Playing in favor of an auto-hiding floating top nav bar, spotlighted synced Lyrics alongside an About Artist button, added a non-colliding Kinetic Ambient backdrop, and introduced ~6s idle auto-minimize to unobstructed Kinetic Motion (or Music Video).\n\n### Audio, Video, Listen Together & Imports\n- **Lossless Sources & Playback Provider Order**: Added the Lossless Audio toggle and drag-reorderable Playback Provider Order sheet respected by UnifiedMusicRepository stream resolution.\n- **Up to 4K (2160p) Music Video**: Verified 2160p VP9/AV1 & 1440p playback support across Android, Windows, and TV with in-player quality availability labels.\n- **Listen Together Sync & Live Chat**: Fixed public relay sync_playback handling, post-track-change synthetic reset glitches, clock-sync fallbacks, drift hard-seek cooldowns, and bidirectional MetroProto Live Chat & Emoji Reactions.\n- **Playlist Import Fixes**: Fixed external/Spotify short-link & embed extraction and direct InnerTube YouTube/YTM playlist parsing with Library refresh on save."
     },
     "mandatory": false,
     "platforms": {
       "windows": {
-        "installer_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.32/ArgonMusic-Setup-x64-v3.9.32.exe",
-        "portable_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.32/ArgonMusic-v3.9.32-Windows-x64-Portable.zip",
-        "size": 30166133,
-        "sha256": "b46639c298c30d19eba9b0f7c86154d4e7890790f9ab64fd2e686de5e79bad29"
+        "installer_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.33/ArgonMusic-Setup-x64-v3.9.33.exe",
+        "portable_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.33/ArgonMusic-v3.9.33-Windows-x64-Portable.zip",
+        "size": 30198297,
+        "sha256": "8a3cc755085b9c50971e8d75900720bf13f2fffcd9279c852d1f8754c0e69470"
       },
       "android": {
-        "universal_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.32/ArgonMusic-v3.9.32-universal.apk",
-        "universal_size": 165955946,
-        "universal_sha256": "0338b0cc07c17b10d2ebce400e00061a4c1256271067054616795351bf28c945",
-        "arm64_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.32/ArgonMusic-v3.9.32-arm64-v8a.apk",
-        "arm64_size": 59253591,
-        "arm64_sha256": "5aac277e105705ef3872e8f04b78e6106d20b29127f49e82daab962f7d3ada76",
-        "tv_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.32/ArgonMusic-v3.9.32-argon_tv.apk",
-        "tv_size": 160450922,
-        "tv_sha256": "7249ec045612259322164b0d3acc38fc74ff4b7c5c4d0f70e8b6fa2fd987cef0"
+        "universal_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.33/ArgonMusic-v3.9.33-universal.apk",
+        "universal_size": 166259249,
+        "universal_sha256": "f226599a52b963e3a07112a55eb4cbbbc31829c565f1ad1be73ba0fc167b42bd",
+        "arm64_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.33/ArgonMusic-v3.9.33-arm64-v8a.apk",
+        "arm64_size": 59327518,
+        "arm64_sha256": "c576413b85ab144eb3f06c1546dbff03dbbefbb508e275f0685bdbf182e319ca",
+        "tv_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.33/ArgonMusic-v3.9.33-argon_tv.apk",
+        "tv_size": 160885297,
+        "tv_sha256": "69c0252536fa29d3453f3aaed2dec08e03a4dcf9ada8e21e3a8376d8cd7f7c69"
       }
     }
   },
-  "signature": "ca0069070ddab82cd1acac078616bc040a851cb04c2cc81aa9ce07bb748c0d4df2a9a454e6314ed443f0765c7312331b2b6069cc452450e0581b4824eb9bc905",
+  "signature": "911cbf5e28543e6a610fe91ce4902ffbd43bd3682d5dc5380749f9fda7e19fd0a8efd49b018ae87f90e53c8b4294a122c0393d05470c8db1c62b6c6667093a09",
   "public_key": "7c91e1fad4cb6660894dd265d705e2b7fc8dd4f77517e702b49598ebc57e319f",
-  "latest_version": "3.9.32",
-  "build_number": 91,
+  "latest_version": "3.9.33",
+  "build_number": 92,
   "min_supported_version": "2.0.0",
-  "published_at": "2026-12-14T06:54:39.804Z",
+  "published_at": "2026-12-14T08:40:01.703Z",
   "release_notes": {
-    "en": "ArgonMusic v3.9.32 TV Edition Update: Fixed TV remote D-pad controls on the Terms & Disclaimer gate and across all TV screens with unmistakable focus highlights, refined TV Minimalist/Editorial/Settings/Now Playing UI, and added up to 4K (2160p) & 2K (1440p) Music Video quality streaming with TV quality selector and H.264 fallback.",
-    "hi": "ArgonMusic v3.9.32 TV Edition Update: Fixed TV remote D-pad controls on the Terms & Disclaimer gate and across all TV screens with unmistakable focus highlights, refined TV Minimalist/Editorial/Settings/Now Playing UI, and added up to 4K (2160p) & 2K (1440p) Music Video quality streaming with TV quality selector and H.264 fallback.",
-    "es": "ArgonMusic v3.9.32 TV Edition Update: Fixed TV remote D-pad controls on the Terms & Disclaimer gate and across all TV screens with unmistakable focus highlights, refined TV Minimalist/Editorial/Settings/Now Playing UI, and added up to 4K (2160p) & 2K (1440p) Music Video quality streaming with TV quality selector and H.264 fallback."
+    "en": "## ArgonMusic v3.9.33 (Build 92)\n\n### Android TV Redesign & Signing Fix\n- **Fixed TV In-App Update Signing**: Added zipalign (-p -f 4) before V1+V2+V3 apksigner signing, routed TV updates directly to the dedicated argon_tv APK manifest target, and improved Android 9–13+ TV PackageInstaller signature verification compatibility.\n- **Redesigned TV Home & Sidebar**: Removed the separate Mixes tab from the sidebar and moved all Personalized Mixes directly onto Home with unclipped shelves, corrected NOW PLAYING / SELECTED ITEM focus cues, and improved 960x540dp / 1080p / 4K spacing.\n- **Full-Bleed TV Now Playing & Idle Motion**: Hid the sidebar on Now Playing in favor of an auto-hiding floating top nav bar, spotlighted synced Lyrics alongside an About Artist button, added a non-colliding Kinetic Ambient backdrop, and introduced ~6s idle auto-minimize to unobstructed Kinetic Motion (or Music Video).\n\n### Audio, Video, Listen Together & Imports\n- **Lossless Sources & Playback Provider Order**: Added the Lossless Audio toggle and drag-reorderable Playback Provider Order sheet respected by UnifiedMusicRepository stream resolution.\n- **Up to 4K (2160p) Music Video**: Verified 2160p VP9/AV1 & 1440p playback support across Android, Windows, and TV with in-player quality availability labels.\n- **Listen Together Sync & Live Chat**: Fixed public relay sync_playback handling, post-track-change synthetic reset glitches, clock-sync fallbacks, drift hard-seek cooldowns, and bidirectional MetroProto Live Chat & Emoji Reactions.\n- **Playlist Import Fixes**: Fixed external/Spotify short-link & embed extraction and direct InnerTube YouTube/YTM playlist parsing with Library refresh on save.",
+    "hi": "## ArgonMusic v3.9.33 (Build 92)\n\n### Android TV Redesign & Signing Fix\n- **Fixed TV In-App Update Signing**: Added zipalign (-p -f 4) before V1+V2+V3 apksigner signing, routed TV updates directly to the dedicated argon_tv APK manifest target, and improved Android 9–13+ TV PackageInstaller signature verification compatibility.\n- **Redesigned TV Home & Sidebar**: Removed the separate Mixes tab from the sidebar and moved all Personalized Mixes directly onto Home with unclipped shelves, corrected NOW PLAYING / SELECTED ITEM focus cues, and improved 960x540dp / 1080p / 4K spacing.\n- **Full-Bleed TV Now Playing & Idle Motion**: Hid the sidebar on Now Playing in favor of an auto-hiding floating top nav bar, spotlighted synced Lyrics alongside an About Artist button, added a non-colliding Kinetic Ambient backdrop, and introduced ~6s idle auto-minimize to unobstructed Kinetic Motion (or Music Video).\n\n### Audio, Video, Listen Together & Imports\n- **Lossless Sources & Playback Provider Order**: Added the Lossless Audio toggle and drag-reorderable Playback Provider Order sheet respected by UnifiedMusicRepository stream resolution.\n- **Up to 4K (2160p) Music Video**: Verified 2160p VP9/AV1 & 1440p playback support across Android, Windows, and TV with in-player quality availability labels.\n- **Listen Together Sync & Live Chat**: Fixed public relay sync_playback handling, post-track-change synthetic reset glitches, clock-sync fallbacks, drift hard-seek cooldowns, and bidirectional MetroProto Live Chat & Emoji Reactions.\n- **Playlist Import Fixes**: Fixed external/Spotify short-link & embed extraction and direct InnerTube YouTube/YTM playlist parsing with Library refresh on save.",
+    "es": "## ArgonMusic v3.9.33 (Build 92)\n\n### Android TV Redesign & Signing Fix\n- **Fixed TV In-App Update Signing**: Added zipalign (-p -f 4) before V1+V2+V3 apksigner signing, routed TV updates directly to the dedicated argon_tv APK manifest target, and improved Android 9–13+ TV PackageInstaller signature verification compatibility.\n- **Redesigned TV Home & Sidebar**: Removed the separate Mixes tab from the sidebar and moved all Personalized Mixes directly onto Home with unclipped shelves, corrected NOW PLAYING / SELECTED ITEM focus cues, and improved 960x540dp / 1080p / 4K spacing.\n- **Full-Bleed TV Now Playing & Idle Motion**: Hid the sidebar on Now Playing in favor of an auto-hiding floating top nav bar, spotlighted synced Lyrics alongside an About Artist button, added a non-colliding Kinetic Ambient backdrop, and introduced ~6s idle auto-minimize to unobstructed Kinetic Motion (or Music Video).\n\n### Audio, Video, Listen Together & Imports\n- **Lossless Sources & Playback Provider Order**: Added the Lossless Audio toggle and drag-reorderable Playback Provider Order sheet respected by UnifiedMusicRepository stream resolution.\n- **Up to 4K (2160p) Music Video**: Verified 2160p VP9/AV1 & 1440p playback support across Android, Windows, and TV with in-player quality availability labels.\n- **Listen Together Sync & Live Chat**: Fixed public relay sync_playback handling, post-track-change synthetic reset glitches, clock-sync fallbacks, drift hard-seek cooldowns, and bidirectional MetroProto Live Chat & Emoji Reactions.\n- **Playlist Import Fixes**: Fixed external/Spotify short-link & embed extraction and direct InnerTube YouTube/YTM playlist parsing with Library refresh on save."
   },
   "mandatory": false,
   "platforms": {
     "windows": {
-      "installer_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.32/ArgonMusic-Setup-x64-v3.9.32.exe",
-      "portable_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.32/ArgonMusic-v3.9.32-Windows-x64-Portable.zip",
-      "size": 30166133,
-      "sha256": "b46639c298c30d19eba9b0f7c86154d4e7890790f9ab64fd2e686de5e79bad29"
+      "installer_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.33/ArgonMusic-Setup-x64-v3.9.33.exe",
+      "portable_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.33/ArgonMusic-v3.9.33-Windows-x64-Portable.zip",
+      "size": 30198297,
+      "sha256": "8a3cc755085b9c50971e8d75900720bf13f2fffcd9279c852d1f8754c0e69470"
     },
     "android": {
-      "universal_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.32/ArgonMusic-v3.9.32-universal.apk",
-      "universal_size": 165955946,
-      "universal_sha256": "0338b0cc07c17b10d2ebce400e00061a4c1256271067054616795351bf28c945",
-      "arm64_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.32/ArgonMusic-v3.9.32-arm64-v8a.apk",
-      "arm64_size": 59253591,
-      "arm64_sha256": "5aac277e105705ef3872e8f04b78e6106d20b29127f49e82daab962f7d3ada76",
-      "tv_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.32/ArgonMusic-v3.9.32-argon_tv.apk",
-      "tv_size": 160450922,
-      "tv_sha256": "7249ec045612259322164b0d3acc38fc74ff4b7c5c4d0f70e8b6fa2fd987cef0"
+      "universal_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.33/ArgonMusic-v3.9.33-universal.apk",
+      "universal_size": 166259249,
+      "universal_sha256": "f226599a52b963e3a07112a55eb4cbbbc31829c565f1ad1be73ba0fc167b42bd",
+      "arm64_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.33/ArgonMusic-v3.9.33-arm64-v8a.apk",
+      "arm64_size": 59327518,
+      "arm64_sha256": "c576413b85ab144eb3f06c1546dbff03dbbefbb508e275f0685bdbf182e319ca",
+      "tv_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.33/ArgonMusic-v3.9.33-argon_tv.apk",
+      "tv_size": 160885297,
+      "tv_sha256": "69c0252536fa29d3453f3aaed2dec08e03a4dcf9ada8e21e3a8376d8cd7f7c69"
     }
   }
 }

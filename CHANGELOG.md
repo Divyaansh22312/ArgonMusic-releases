@@ -2,6 +2,24 @@
 
 All notable changes to the ArgonMusic project are documented in this file.
 
+## [3.9.33] - 2026-12-14
+
+### TV APK Update Signing Fix, Redesigned TV UI & Fullscreen Now Playing, Lossless Provider Priority, Playlist Import & Listen Together Sync/Chat Fixes
+- **TV APK In-App Update Signing Fix (`packaging/android/build_apks.ps1`, `build.gradle.kts`, `update_service.dart`, `MainActivity.kt`)**:
+  - Enabled V1+V2+V3 APK signing schemes after `zipalign -p -f 4` so Android TV OEM `PackageInstaller` implementations never fail with `"APK not signed"` errors.
+  - Updated `UpdateService` & `UpdateManifest` to prefer dedicated `tv_url` (`argon_tv.apk`) when running on Android TV, added multi-flag signature extraction fallback for Android TV 9–11 ROMs, and added autofocus on the update button for instant remote navigation.
+- **ArgonMusic TV UI Redesign, Sidebar/Home Overhaul & Fullscreen Now Playing (`tv_shell.dart`, `tv_now_playing_stage.dart`, `tv_kinetic_ambient.dart`, `tv_focus_widgets.dart`)**:
+  - **Sidebar & Home Redesign**: Removed the separate `Mixes` sidebar tab and integrated **All Personalized Mixes** directly onto the **Home** page with layered accent cards; eliminated card left-edge slicing (`overscanX` list padding + `Clip.none`), fixed `ArgonMusic` brand label truncation on `960×540dp` TV screens, fixed `NOW PLAYING` eyebrow mislabeling on focused preview items, and eliminated 250ms position-tick tree rebuilds for smooth, lag-free TV scrolling.
+  - **Redesigned Fullscreen Now Playing**: Replaced the permanent sidebar in Now Playing with a clean auto-hiding floating top navigation bar, moved **Lyrics** (`Pull-Quote` / `SyncedLyricsView`) prominently onto the main canvas with **About Artist** as a focused action button, fixed Kinetic Ambient lyric collision over track metadata while active, and added **idle auto-minimize** (~6s of inactivity while playing smoothly minimizes the playbar and lets full-bleed **Kinetic Motion**—or **Music Video** if selected—play cleanly across the screen).
+- **Lossless Sources & Draggable Playback Provider Order (`lossless_sources_sheet.dart`, `app_settings.dart`, `unified_music_repository.dart`, `settings_screen.dart`, `tv_settings_view.dart`)**:
+  - Added the **Lossless Sources** card (master `Lossless Audio` toggle with standard-stream fallback) and a drag-reorderable **Playback Provider Order** sheet (`Local Lossless Library`, installed custom HTTP/Subsonic lossless addons, `Monochrome`, `Muzo Data`, `Internet Archive Open FLAC`, `JioSaavn 320k`, and terminal fallback) respected during stream resolution.
+- **Playlist Import Fixed (`spotify_import_service.dart`, `youtube_playlist_import_service.dart`, `spotify_import_dialog.dart`, `youtube_playlist_import_dialog.dart`, `library_screen.dart`)**:
+  - Added direct InnerTube `WEB_REMIX` (`VL` prefix + pagination continuations) and YouTube `WEB` browse parsing for public playlist URLs (`PL...`, `OLAK5uy_...`, `RD...`), added short-link resolution + `initial-state` embed fallback for external playlists, cross-detected URL types in both dialogs, and refreshed `LibraryScreen` upon save.
+- **Listen Together Sync & Live Chat Fixed (`listen_together_service.dart`, `listen_together_models.dart`, `metroproto_codec.dart`, `listen_together_modal.dart`, `player_controller.dart`)**:
+  - Handled `'sync_playback'` envelopes alongside `'playback_action'`, filtered out empty-origin server echoes & automatic buffer-barrier `pause(0)`/`seek(0)` resets after track changes, prevented duplicate async `playTrackItem` cancellations, stabilized unsynchronized clock drift using local elapsed timestamps + 7s hard-seek cooldowns, and enabled **bidirectional Live Chat & Emoji Reactions** across both LAN and online public relays.
+- **4K Music Video Polish (`music_video_player_widget.dart`, `video_stream_resolver.dart`)**:
+  - Verified live `2160p (4K)` & `1440p (2K)` stream resolution with HTTP 200 and surfaced live active resolution badges (`4K · 2160p`, etc.) inside mobile, desktop, and TV video quality selectors.
+
 ## [3.9.32] - 2026-12-13
 
 ### Security Notice, Discord Presence Fix, Lossless FLAC & Custom Addons Overhaul, and Full ArgonMusic TV Edition Remake
