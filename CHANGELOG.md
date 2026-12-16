@@ -2,6 +2,37 @@
 
 All notable changes to the ArgonMusic project are documented in this file.
 
+## [3.9.34] - 2026-12-16
+
+### Audio Volume & Fidelity Overhaul, 16-bit PCM Precision Fix, Music Video Sync Engine, AutoEQ Auto-Detect, Karaoke Mode & Stereo Reverb, Deep Links, AiSList Filter, Auto Day/Night Theme Fix & UI Optimization
+- **Audio Engine Volume, Quality & 16-bit PCM Fix (`rust_core/src/output_win.rs`, `dsp.rs`, `pipeline.rs`, `api/player.rs`, `AndroidAudioBridge.kt`, `signal_path_modal.dart`, `player_controller.dart`)**:
+  - **Android Volume & Richness Fix**: Switched non-USB-DAC Android output to primary `Android Media AudioTrack` (`USAGE_MEDIA` + `CONTENT_TYPE_MUSIC` + `PERFORMANCE_MODE_NONE`) with explicit `AudioTrack.getMaxVolume()`, eliminating the low-volume Oboe/AAudio fast-mixer bypass while preserving USB DAC Bit-Perfect Direct mode.
+  - **Higher-Fidelity DSP & Prebuffer**: Upgraded `TruePeakLimiter` knee to `0.95` (-0.45 dBFS) for full dynamic punch, upgraded `RubatoResampler` to 32-tap / 64× BlackmanHarris2 sinc (>85 dB stopband), raised startup prebuffer to 500ms (`48,000` samples), and added limiter-protected **Volume Boost (0 to +6 dB)**.
+  - **True 16-bit PCM vs 32-bit Float Reporting & Output**: Fixed the audio engine and Signal Path modal always reporting 32-bit float even when 16-bit PCM was selected; toggling precision now hot-reopens active streams on both Android (`ENCODING_PCM_16BIT` vs `ENCODING_PCM_FLOAT`) and Windows (`i16` vs `f32`) and reports truthfully.
+- **Music Video Sync Engine Overhaul (`video_stream_resolver.dart`, `music_video_player_widget.dart`, `rust_core/src/dsp.rs`)**:
+  - Added 3-layer automatic audio-to-music-video alignment: (1) YouTube Music `/next` piecewise `segmentMap` (`primaryVideoStartTimeMilliseconds` ↔ `counterpartVideoStartTimeMilliseconds`), (2) SponsorBlock `music_offtopic` intro skip fallback, and (3) Rust acoustic envelope cross-correlation (`compute_av_sync_offset_ms`) fallback.
+  - Tightened master-clock PLL loop (650ms cadence, 650ms hard-seek threshold, 95ms gentle ±4% speed glide, post-play snap) so music videos stay tightly locked to audio across intros, skits, and seeks.
+- **Karaoke Mode & Stereo Studio Reverb (`rust_core/src/dsp.rs`, `fullscreen_lyrics_screen.dart`, `karaoke_word_line.dart`, `synced_lyrics_view.dart`, `equalizer_sheet.dart`)**:
+  - Implemented 3-band Mid/Side **Karaoke Vocal Remover** (cuts lead center vocals while preserving `<170 Hz` bass and stereo sides) paired with animated word-by-word pop-out karaoke lyrics (including synthetic word timing for line-synced songs).
+  - Upgraded **AlgorithmicReverb** to true Stereo Freeverb (6 prime combs + 4 allpasses per channel with 23-sample stereo spread) with 6 presets (`Off`, `Room`, `Studio`, `Concert Hall`, `Cathedral`, `Plate`) and Room Size / Wet Mix controls.
+- **Headphone Sound Correction (AutoEQ) Auto-Detect & Real Rust Biquads (`auto_eq_service.dart`, `auto_eq_sheet.dart`, `AndroidAudioBridge.kt`)**:
+  - Expanded built-in AutoEQ database to 23 real headphone/IEM models, added fuzzy Bluetooth/USB/wired device detection & 1-tap Auto-Detect & Apply, and wired parametric biquad filters directly into `rust_core::dsp::CustomParametricEq`.
+- **Auto Day/Night Theme Fix, Startup Logo Pop-in, Onboarding & Background Resume Animations (`main.dart`, `startup_splash_overlay.dart`, `onboarding_modal.dart`, `adaptive_shell.dart`)**:
+  - Fixed `Auto by time of day` failing to switch between paired Light (07:00–19:00) and Dark themes by routing `MaterialApp.builder` through `AppSettings.isLightMode(context)` with a 60s clock watcher and lifecycle-resume check.
+  - Added smooth startup logo pop-in animation (`StartupLogoOverlay`), background-resume fade-in + micro-scale animation, and streamlined first-run onboarding: **Ask Username → Terms & Conditions → Permissions → Vibe**.
+- **Hide AI-Generated Songs (`aislist_filter_service.dart`, `unified_music_repository.dart`, `home_screen.dart`, `settings_screen.dart`)**:
+  - Integrated the community AiSList blocklist (`aisloplist.com`, CC BY-NC 4.0) with ETag disk caching to filter AI-generated music out of Home, Search, and Radio.
+- **Home, Explore Moods, Playlists, Minimalist Lyrics, Menus & Performance (`home_screen.dart`, `explore_screen.dart`, `library_screen.dart`, `detail_screen.dart`, `fullscreen_now_playing.dart`, `track_context_menu.dart`, `mobile_shell.dart`, `argon_shell_backdrop.dart`)**:
+  - Removed the Stats section & Audio Debug Overlay; added `ArgonMusic 3.9.34` footer with clickable **GitHub**, **Website**, and **Reddit** links in Settings.
+  - Removed the separate `Mixes` tab and shifted all personalized mixes + live Playlists & Mixes directly onto **Home**, plus a **Quick Studio Tools** bar (Import Playlist, EQ & Reverb, Karaoke, AutoEQ, Lossless Addons).
+  - Added interactive **Mood Mixes & Playlists** tabs (`Chill`, `Energize`, `Commute`, `Focus`, `Workout`, `Romance`, `Party`, `Feel Good`, `Sad`, `Sleep`) at the top of **Explore**.
+  - Added a direct **Import Playlist** button inside the **Playlists** tab and full-bleed cover-art-derived color gradient backgrounds for playlists & albums in `DetailScreen`.
+  - Streamlined 3-dots (`...`) menus to essential listening actions; updated Minimalist player lyrics preview to show **`"Feel the bass..."`** during intro/interlude instrumental gaps.
+  - Optimized UI responsiveness by lazy-initializing `MobileShell` pages on demand and decoupling `ArgonShellBackdrop` rebuilds from foreground pages.
+- **Deep Links & User-Authenticated Lossless Addons (`AndroidManifest.xml`, `MainActivity.kt`, `file_open_service.dart`, `qobuz_tidal_auth_service.dart`, `lossless_sources_sheet.dart`)**:
+  - Added Android `ACTION_VIEW` & `ACTION_SEND` deep link handling so opening or sharing music/playlist links offers ArgonMusic and starts playback directly.
+  - Added user-authenticated **Tidal Lossless** & **Qobuz Hi-Res** account login inside **Lossless Sources** with official subscription entitlement verification (no scraping or ripping).
+
 ## [3.9.33] - 2026-12-14
 
 ### TV APK Update Signing Fix, Redesigned TV UI & Fullscreen Now Playing, Lossless Provider Priority, Playlist Import & Listen Together Sync/Chat Fixes
