@@ -1,64 +1,64 @@
 {
   "manifest": {
     "latest_version": "3.9.34",
-    "build_number": 96,
+    "build_number": 100,
     "min_supported_version": "2.0.0",
-    "published_at": "2026-12-16T11:39:04.022Z",
+    "published_at": "2026-12-16T14:13:32.651Z",
     "release_notes": {
-      "en": "Fixed Music Video discovery and playback (visitor_id session acquisition, VISIONOS direct/HLS priority, bounded-Range loopback proxy for ANDROID/IOS streams, and multi-candidate official MV matching) alongside STFT karaoke vocal mute, studio reverb, clip-free bass EQ, redesigned Vinyl mode, interactive Musical Universe, and playlist covers/creator.",
-      "hi": "Fixed Music Video discovery and playback (visitor_id session acquisition, VISIONOS direct/HLS priority, bounded-Range loopback proxy for ANDROID/IOS streams, and multi-candidate official MV matching) alongside STFT karaoke vocal mute, studio reverb, clip-free bass EQ, redesigned Vinyl mode, interactive Musical Universe, and playlist covers/creator.",
-      "es": "Fixed Music Video discovery and playback (visitor_id session acquisition, VISIONOS direct/HLS priority, bounded-Range loopback proxy for ANDROID/IOS streams, and multi-candidate official MV matching) alongside STFT karaoke vocal mute, studio reverb, clip-free bass EQ, redesigned Vinyl mode, interactive Musical Universe, and playlist covers/creator."
+      "en": "Fixed Music Video sync, song-switch audio-first gating, piecewise SponsorBlock skit skipping, Android segmented HLS playback, acoustic overlap guard, and Windows 1.0x sync; alongside STFT karaoke vocal mute, studio reverb, clip-free bass EQ, redesigned Vinyl mode, interactive Musical Universe, and playlist cover/creator updates.",
+      "hi": "Fixed Music Video sync, song-switch audio-first gating, piecewise SponsorBlock skit skipping, Android segmented HLS playback, acoustic overlap guard, and Windows 1.0x sync; alongside STFT karaoke vocal mute, studio reverb, clip-free bass EQ, redesigned Vinyl mode, interactive Musical Universe, and playlist cover/creator updates.",
+      "es": "Fixed Music Video sync, song-switch audio-first gating, piecewise SponsorBlock skit skipping, Android segmented HLS playback, acoustic overlap guard, and Windows 1.0x sync; alongside STFT karaoke vocal mute, studio reverb, clip-free bass EQ, redesigned Vinyl mode, interactive Musical Universe, and playlist cover/creator updates."
     },
     "mandatory": false,
     "platforms": {
       "windows": {
         "installer_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.34/ArgonMusic-Setup-x64-v3.9.34.exe",
         "portable_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.34/ArgonMusic-v3.9.34-Windows-x64-Portable.zip",
-        "size": 30168000,
-        "sha256": "a120bf7f75fa5af7407fde801a093a37082304506023670550aae47e4852ae02"
+        "size": 30183856,
+        "sha256": "fabb55e63341d29240d3a6744708575f500db3b3acf497b22337cb299b7f4a35"
       },
       "android": {
         "universal_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.34/ArgonMusic-v3.9.34-universal.apk",
-        "universal_size": 165427761,
-        "universal_sha256": "c50b6c77caac2224de381f00758abef8b9a211640fcfa4aebf196e391bb66695",
+        "universal_size": 165509681,
+        "universal_sha256": "736e0cd739306017e664d979ef4fc977e4a865a7209201126dd11ac818e454c5",
         "arm64_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.34/ArgonMusic-v3.9.34-arm64-v8a.apk",
-        "arm64_size": 59032606,
-        "arm64_sha256": "76c656bbbdba42d67395ef3a0d1dacfad05ad53ead703e9a1115ab1b5e95adee",
+        "arm64_size": 59098142,
+        "arm64_sha256": "3c81955ad4ff0f0bbd09fc8a65b85d1ccfc442855e5b467ceafec0d85b8a8895",
         "tv_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.34/ArgonMusic-v3.9.34-argon_tv.apk",
-        "tv_size": 160021041,
-        "tv_sha256": "f9a30036019bc86c5dfda893dfd40a002724f27eefbfe1c7d05382376af3ccf8"
+        "tv_size": 160037425,
+        "tv_sha256": "3f0fa65cb5dccefa7b7fb6d0eed3e901a59cb5831f6f57a950f0c725969336e1"
       }
     }
   },
-  "signature": "b2d130764f3401ad20b2a9b975849545657b3aa2314e8e4c00aae325832e99d4db2d7085ed2862b8535376da0591d6883cee3d15bbff92c701ad863d4a722009",
+  "signature": "b4aed8e5067dc1ee4c733e96e56d39482ed593a7faee7b5a5497a954af16b44aedc173274626cc884528ee3190d31b649d422536cfcdd130ffa55310acba4b07",
   "public_key": "7c91e1fad4cb6660894dd265d705e2b7fc8dd4f77517e702b49598ebc57e319f",
   "latest_version": "3.9.34",
-  "build_number": 96,
+  "build_number": 100,
   "min_supported_version": "2.0.0",
-  "published_at": "2026-12-16T11:39:04.022Z",
+  "published_at": "2026-12-16T14:13:32.651Z",
   "release_notes": {
-    "en": "Fixed Music Video discovery and playback (visitor_id session acquisition, VISIONOS direct/HLS priority, bounded-Range loopback proxy for ANDROID/IOS streams, and multi-candidate official MV matching) alongside STFT karaoke vocal mute, studio reverb, clip-free bass EQ, redesigned Vinyl mode, interactive Musical Universe, and playlist covers/creator.",
-    "hi": "Fixed Music Video discovery and playback (visitor_id session acquisition, VISIONOS direct/HLS priority, bounded-Range loopback proxy for ANDROID/IOS streams, and multi-candidate official MV matching) alongside STFT karaoke vocal mute, studio reverb, clip-free bass EQ, redesigned Vinyl mode, interactive Musical Universe, and playlist covers/creator.",
-    "es": "Fixed Music Video discovery and playback (visitor_id session acquisition, VISIONOS direct/HLS priority, bounded-Range loopback proxy for ANDROID/IOS streams, and multi-candidate official MV matching) alongside STFT karaoke vocal mute, studio reverb, clip-free bass EQ, redesigned Vinyl mode, interactive Musical Universe, and playlist covers/creator."
+    "en": "Fixed Music Video sync, song-switch audio-first gating, piecewise SponsorBlock skit skipping, Android segmented HLS playback, acoustic overlap guard, and Windows 1.0x sync; alongside STFT karaoke vocal mute, studio reverb, clip-free bass EQ, redesigned Vinyl mode, interactive Musical Universe, and playlist cover/creator updates.",
+    "hi": "Fixed Music Video sync, song-switch audio-first gating, piecewise SponsorBlock skit skipping, Android segmented HLS playback, acoustic overlap guard, and Windows 1.0x sync; alongside STFT karaoke vocal mute, studio reverb, clip-free bass EQ, redesigned Vinyl mode, interactive Musical Universe, and playlist cover/creator updates.",
+    "es": "Fixed Music Video sync, song-switch audio-first gating, piecewise SponsorBlock skit skipping, Android segmented HLS playback, acoustic overlap guard, and Windows 1.0x sync; alongside STFT karaoke vocal mute, studio reverb, clip-free bass EQ, redesigned Vinyl mode, interactive Musical Universe, and playlist cover/creator updates."
   },
   "mandatory": false,
   "platforms": {
     "windows": {
       "installer_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.34/ArgonMusic-Setup-x64-v3.9.34.exe",
       "portable_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.34/ArgonMusic-v3.9.34-Windows-x64-Portable.zip",
-      "size": 30168000,
-      "sha256": "a120bf7f75fa5af7407fde801a093a37082304506023670550aae47e4852ae02"
+      "size": 30183856,
+      "sha256": "fabb55e63341d29240d3a6744708575f500db3b3acf497b22337cb299b7f4a35"
     },
     "android": {
       "universal_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.34/ArgonMusic-v3.9.34-universal.apk",
-      "universal_size": 165427761,
-      "universal_sha256": "c50b6c77caac2224de381f00758abef8b9a211640fcfa4aebf196e391bb66695",
+      "universal_size": 165509681,
+      "universal_sha256": "736e0cd739306017e664d979ef4fc977e4a865a7209201126dd11ac818e454c5",
       "arm64_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.34/ArgonMusic-v3.9.34-arm64-v8a.apk",
-      "arm64_size": 59032606,
-      "arm64_sha256": "76c656bbbdba42d67395ef3a0d1dacfad05ad53ead703e9a1115ab1b5e95adee",
+      "arm64_size": 59098142,
+      "arm64_sha256": "3c81955ad4ff0f0bbd09fc8a65b85d1ccfc442855e5b467ceafec0d85b8a8895",
       "tv_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.34/ArgonMusic-v3.9.34-argon_tv.apk",
-      "tv_size": 160021041,
-      "tv_sha256": "f9a30036019bc86c5dfda893dfd40a002724f27eefbfe1c7d05382376af3ccf8"
+      "tv_size": 160037425,
+      "tv_sha256": "3f0fa65cb5dccefa7b7fb6d0eed3e901a59cb5831f6f57a950f0c725969336e1"
     }
   }
 }
