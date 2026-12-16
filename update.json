@@ -1,64 +1,64 @@
 {
   "manifest": {
     "latest_version": "3.9.34",
-    "build_number": 94,
+    "build_number": 95,
     "min_supported_version": "2.0.0",
-    "published_at": "2026-12-16T08:54:49.496Z",
+    "published_at": "2026-12-16T10:34:52.623Z",
     "release_notes": {
-      "en": "ArgonMusic v3.9.34 (Build 94) — Fixed Android AudioTrack fidelity (typed FloatArray/ShortArray writes & native mixer rate alignment), eliminated slow song loading via parallel lossless provider race, upgraded Karaoke Mode center vocal nulling while preserving backing instruments and natural default lyrics providers (YouLyPlus/BetterLyrics/LRCLIB), fixed Music Video stuttering & sync (direct H.264 MP4 on Android + calm 1.5s sync loop), removed Audio Signal Path UI entries, and restored Story Studio, Lyric Story Card, Constellation Ambient Display, Visualizer, Musical Universe 3D, Sonic Match, Bookmarks/A-B Loop, Spatial Audio, and Car Mode in the 3-dot menu.",
-      "hi": "ArgonMusic v3.9.34 (Build 94) — Fixed Android AudioTrack fidelity (typed FloatArray/ShortArray writes & native mixer rate alignment), eliminated slow song loading via parallel lossless provider race, upgraded Karaoke Mode center vocal nulling while preserving backing instruments and natural default lyrics providers (YouLyPlus/BetterLyrics/LRCLIB), fixed Music Video stuttering & sync (direct H.264 MP4 on Android + calm 1.5s sync loop), removed Audio Signal Path UI entries, and restored Story Studio, Lyric Story Card, Constellation Ambient Display, Visualizer, Musical Universe 3D, Sonic Match, Bookmarks/A-B Loop, Spatial Audio, and Car Mode in the 3-dot menu.",
-      "es": "ArgonMusic v3.9.34 (Build 94) — Fixed Android AudioTrack fidelity (typed FloatArray/ShortArray writes & native mixer rate alignment), eliminated slow song loading via parallel lossless provider race, upgraded Karaoke Mode center vocal nulling while preserving backing instruments and natural default lyrics providers (YouLyPlus/BetterLyrics/LRCLIB), fixed Music Video stuttering & sync (direct H.264 MP4 on Android + calm 1.5s sync loop), removed Audio Signal Path UI entries, and restored Story Studio, Lyric Story Card, Constellation Ambient Display, Visualizer, Musical Universe 3D, Sonic Match, Bookmarks/A-B Loop, Spatial Audio, and Car Mode in the 3-dot menu."
+      "en": "Music Video discovery & sync fixes, STFT karaoke vocal mute, studio reverb, clip-free EQ/Bass, redesigned Vinyl mode, interactive Musical Universe controls, and playlist cover/creator updates.",
+      "hi": "Music Video discovery & sync fixes, STFT karaoke vocal mute, studio reverb, clip-free EQ/Bass, redesigned Vinyl mode, interactive Musical Universe controls, and playlist cover/creator updates.",
+      "es": "Music Video discovery & sync fixes, STFT karaoke vocal mute, studio reverb, clip-free EQ/Bass, redesigned Vinyl mode, interactive Musical Universe controls, and playlist cover/creator updates."
     },
     "mandatory": false,
     "platforms": {
       "windows": {
         "installer_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.34/ArgonMusic-Setup-x64-v3.9.34.exe",
         "portable_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.34/ArgonMusic-v3.9.34-Windows-x64-Portable.zip",
-        "size": 30144466,
-        "sha256": "5d06a7a9295da3f97da4a9d14fe62bcdae7a17078d5e2ded020d29649dddcfda"
+        "size": 30161784,
+        "sha256": "f777d482d77403796b978aba4b4cbba660a99796fd39d9c8d9c5c5a94a654feb"
       },
       "android": {
         "universal_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.34/ArgonMusic-v3.9.34-universal.apk",
-        "universal_size": 165329457,
-        "universal_sha256": "63d2592722585d1f72bc9898c05479a4798ef72d5643fd703ad8f05846dfb479",
+        "universal_size": 165394993,
+        "universal_sha256": "dc5e9c11295e6dc42cd465677cf74bb810b38324dce3aba43e64c97097e3d266",
         "arm64_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.34/ArgonMusic-v3.9.34-arm64-v8a.apk",
-        "arm64_size": 59016222,
-        "arm64_sha256": "ab6a5097e241344141792a6d1e64070708c2b62967adefdaf0ac35102a0c3957",
+        "arm64_size": 59032606,
+        "arm64_sha256": "2b0609008ce16ec549267b97ab2184c5a4a980b0751f4f89f5897e74feedb029",
         "tv_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.34/ArgonMusic-v3.9.34-argon_tv.apk",
-        "tv_size": 159791665,
-        "tv_sha256": "7a9fa70c098922d7b950ba535b918615d344c55c40bbb9a76024615a386fcb5d"
+        "tv_size": 159857201,
+        "tv_sha256": "8f25758d1fe7645e0d92494a43ee50987c2ade709812c4f3e20150f1db1aa769"
       }
     }
   },
-  "signature": "25bccce2dc54edc552b7ce0430223035c8cdae3167f923ffc3609a4a2b22dfefed586b5ff0f5c2d42c615e8574ccff0d1a1830de13ae8e7df7369aacd63b170a",
+  "signature": "16f89ea60c298c1643147b8a24f476abb47a7e35efa4ac36626a57ba4899b1562c68649f3ee632b9fa46d349597f0977ffc19dd184016d357a9e6b60f2f38407",
   "public_key": "7c91e1fad4cb6660894dd265d705e2b7fc8dd4f77517e702b49598ebc57e319f",
   "latest_version": "3.9.34",
-  "build_number": 94,
+  "build_number": 95,
   "min_supported_version": "2.0.0",
-  "published_at": "2026-12-16T08:54:49.496Z",
+  "published_at": "2026-12-16T10:34:52.623Z",
   "release_notes": {
-    "en": "ArgonMusic v3.9.34 (Build 94) — Fixed Android AudioTrack fidelity (typed FloatArray/ShortArray writes & native mixer rate alignment), eliminated slow song loading via parallel lossless provider race, upgraded Karaoke Mode center vocal nulling while preserving backing instruments and natural default lyrics providers (YouLyPlus/BetterLyrics/LRCLIB), fixed Music Video stuttering & sync (direct H.264 MP4 on Android + calm 1.5s sync loop), removed Audio Signal Path UI entries, and restored Story Studio, Lyric Story Card, Constellation Ambient Display, Visualizer, Musical Universe 3D, Sonic Match, Bookmarks/A-B Loop, Spatial Audio, and Car Mode in the 3-dot menu.",
-    "hi": "ArgonMusic v3.9.34 (Build 94) — Fixed Android AudioTrack fidelity (typed FloatArray/ShortArray writes & native mixer rate alignment), eliminated slow song loading via parallel lossless provider race, upgraded Karaoke Mode center vocal nulling while preserving backing instruments and natural default lyrics providers (YouLyPlus/BetterLyrics/LRCLIB), fixed Music Video stuttering & sync (direct H.264 MP4 on Android + calm 1.5s sync loop), removed Audio Signal Path UI entries, and restored Story Studio, Lyric Story Card, Constellation Ambient Display, Visualizer, Musical Universe 3D, Sonic Match, Bookmarks/A-B Loop, Spatial Audio, and Car Mode in the 3-dot menu.",
-    "es": "ArgonMusic v3.9.34 (Build 94) — Fixed Android AudioTrack fidelity (typed FloatArray/ShortArray writes & native mixer rate alignment), eliminated slow song loading via parallel lossless provider race, upgraded Karaoke Mode center vocal nulling while preserving backing instruments and natural default lyrics providers (YouLyPlus/BetterLyrics/LRCLIB), fixed Music Video stuttering & sync (direct H.264 MP4 on Android + calm 1.5s sync loop), removed Audio Signal Path UI entries, and restored Story Studio, Lyric Story Card, Constellation Ambient Display, Visualizer, Musical Universe 3D, Sonic Match, Bookmarks/A-B Loop, Spatial Audio, and Car Mode in the 3-dot menu."
+    "en": "Music Video discovery & sync fixes, STFT karaoke vocal mute, studio reverb, clip-free EQ/Bass, redesigned Vinyl mode, interactive Musical Universe controls, and playlist cover/creator updates.",
+    "hi": "Music Video discovery & sync fixes, STFT karaoke vocal mute, studio reverb, clip-free EQ/Bass, redesigned Vinyl mode, interactive Musical Universe controls, and playlist cover/creator updates.",
+    "es": "Music Video discovery & sync fixes, STFT karaoke vocal mute, studio reverb, clip-free EQ/Bass, redesigned Vinyl mode, interactive Musical Universe controls, and playlist cover/creator updates."
   },
   "mandatory": false,
   "platforms": {
     "windows": {
       "installer_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.34/ArgonMusic-Setup-x64-v3.9.34.exe",
       "portable_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.34/ArgonMusic-v3.9.34-Windows-x64-Portable.zip",
-      "size": 30144466,
-      "sha256": "5d06a7a9295da3f97da4a9d14fe62bcdae7a17078d5e2ded020d29649dddcfda"
+      "size": 30161784,
+      "sha256": "f777d482d77403796b978aba4b4cbba660a99796fd39d9c8d9c5c5a94a654feb"
     },
     "android": {
       "universal_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.34/ArgonMusic-v3.9.34-universal.apk",
-      "universal_size": 165329457,
-      "universal_sha256": "63d2592722585d1f72bc9898c05479a4798ef72d5643fd703ad8f05846dfb479",
+      "universal_size": 165394993,
+      "universal_sha256": "dc5e9c11295e6dc42cd465677cf74bb810b38324dce3aba43e64c97097e3d266",
       "arm64_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.34/ArgonMusic-v3.9.34-arm64-v8a.apk",
-      "arm64_size": 59016222,
-      "arm64_sha256": "ab6a5097e241344141792a6d1e64070708c2b62967adefdaf0ac35102a0c3957",
+      "arm64_size": 59032606,
+      "arm64_sha256": "2b0609008ce16ec549267b97ab2184c5a4a980b0751f4f89f5897e74feedb029",
       "tv_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.34/ArgonMusic-v3.9.34-argon_tv.apk",
-      "tv_size": 159791665,
-      "tv_sha256": "7a9fa70c098922d7b950ba535b918615d344c55c40bbb9a76024615a386fcb5d"
+      "tv_size": 159857201,
+      "tv_sha256": "8f25758d1fe7645e0d92494a43ee50987c2ade709812c4f3e20150f1db1aa769"
     }
   }
 }

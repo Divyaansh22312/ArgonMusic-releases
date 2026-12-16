@@ -4,7 +4,22 @@ All notable changes to the ArgonMusic project are documented in this file.
 
 ## [3.9.34] - 2026-12-16
 
-### Audio Volume & Fidelity Overhaul, 16-bit PCM Precision Fix, Music Video Sync Engine, AutoEQ Auto-Detect, Karaoke Mode & Stereo Reverb, Deep Links, AiSList Filter, Auto Day/Night Theme Fix & UI Optimization
+### Music Video Discovery & Sync Overhaul, STFT Karaoke Vocal Mute, Stereo Reverb & EQ Bass Fix, Redesigned Vinyl Mode, Interactive Universe & Playlist Covers
+- **Music Video Discovery & Smooth Acoustic Sync (`video_stream_resolver.dart`, `music_video_player_widget.dart`, `fullscreen_now_playing.dart`, `main.dart`)**:
+  - Added YouTube Music dedicated Video Search (`EgWKAQIQAWoMEAMQBBAJEAoQBRAV`) alongside YouTube Search, fixed `/next` counterpart parameters (`playlistId`, `isAudioOnly`, `enablePersistentPlaylistPanel`), fixed whitespace/edition-suffix normalization (`- Remastered`, `- From "..."`, multi-artist labels), and removed deprecated `ANDROID_VR` (`LOGIN_REQUIRED`) so official Music Videos are reliably discovered and streamed via `ANDROID` / `VISIONOS` / `IOS`.
+  - Disabled `fvp` `fastSeek` keyframe snapping on Windows, removed jitter-causing `0.97x`/`1.03x` video speed warbling, prevented duplicate `MusicVideoPlayerWidget` mounting across style switches, and restored non-blocking Rust acoustic envelope cross-correlation (`computeAvSyncOffsetMs`) for automatic A/V beat alignment.
+- **STFT Karaoke Vocal Mute, Lush Stereo Reverb & Clip-Free EQ/Bass (`rust_core/src/dsp.rs`, `pipeline.rs`)**:
+  - Replaced naive Mid/Side subtraction with a real-time 1024-pt Overlap-Add STFT Spectral Center-Coherence Vocal Remover (~10ms latency) that mutes center-panned vocals (210 Hz – 4.8 kHz) while keeping sub-bass/kick, cymbals, and stereo backing music at full volume.
+  - Upgraded `AlgorithmicReverb` to full 8-comb stereo Freeverb with true stereo cross-feed, 110 Hz wet-return highpass, and audible studio wet scaling.
+  - Added automatic EQ headroom compensation in `AudioPipeline`, in-place biquad coefficient updates (zero slider-drag clicks), and smooth envelope-following `TruePeakLimiter::process_interleaved_smooth` so **More Bass** / **Deep Sub-Bass** presets play punchy without jitter or distortion.
+- **Redesigned Vinyl Turntable Mode (`mochy_now_playing_styles.dart`)**:
+  - Removed the `OPUS` / `AAC` codec pill and redesigned `ArgonVinylFullscreenStage` into a centered studio turntable plinth deck with horizontal transport controls and frosted lyric bar.
+- **Interactive Musical Universe Controls (`musical_universe_widget.dart`, `fullscreen_now_playing.dart`)**:
+  - Fixed empty-canvas hit-testing (`HitTestBehavior.opaque`), mouse-wheel pointer-centered zoom, pinch zoom scaling, keyboard WASD/Arrow/`+`/`-` navigation, added an on-screen interactive Pan & Zoom pad, and disabled `ArgonSpringDismissWrapper` gesture interception while Universe is active.
+- **Playlists (`app_settings.dart`, `add_to_playlist_dialog.dart`, `library_screen.dart`, `animated_playlist_cover.dart`, `detail_screen.dart`)**:
+  - Updated user-created playlists to display `Created by <username>` instead of `Created via Argon Music`, defaulted playlist covers to real song cover art / 2×2 collages, and derived playlist detail backgrounds and blurred backdrops from real track cover colors.
+- **Removed Lossless Marketing Copy (`README.md`, `settings_screen.dart`, `aboutapp.md`, `pubspec.yaml`)**:
+  - Removed lossless marketing slogans from GitHub README and the Settings footer while preserving full local/high-fidelity playback capabilities.
 - **Audio Engine Volume, Quality, Native Mixer Alignment & 16-bit PCM Fix (`rust_core/src/output_win.rs`, `dsp.rs`, `pipeline.rs`, `api/player.rs`, `AndroidAudioBridge.kt`, `player_controller.dart`)**:
   - **Android Audio Fidelity & Loudness Fix**: Switched non-USB-DAC Android output to primary `Android Media AudioTrack` (`USAGE_MEDIA` + `CONTENT_TYPE_MUSIC` + `PERFORMANCE_MODE_NONE`) matching Android AudioFlinger's native mixer rate (`PROPERTY_OUTPUT_SAMPLE_RATE`) with canonical typed `AudioTrack.write(FloatArray)` / `AudioTrack.write(ShortArray)` writes and explicit `ByteOrder.LITTLE_ENDIAN`, eliminating Qualcomm/Motorola HAL float distortion and double-resampling while delivering full native loudness.
   - **Fast Song Startup & Parallel Lossless Race (`unified_music_repository.dart`)**: Replaced slow sequential lossless module timeouts with a bounded parallel first-valid-hit race (`1.5s` High/Ultra, `2.8s` Lossless), restoring snappy song loading.
