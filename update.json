@@ -1,64 +1,64 @@
 {
   "manifest": {
     "latest_version": "3.9.34",
-    "build_number": 100,
+    "build_number": 101,
     "min_supported_version": "2.0.0",
-    "published_at": "2026-12-16T14:13:32.651Z",
+    "published_at": "2026-12-17T13:55:06.046Z",
     "release_notes": {
-      "en": "Fixed Music Video sync, song-switch audio-first gating, piecewise SponsorBlock skit skipping, Android segmented HLS playback, acoustic overlap guard, and Windows 1.0x sync; alongside STFT karaoke vocal mute, studio reverb, clip-free bass EQ, redesigned Vinyl mode, interactive Musical Universe, and playlist cover/creator updates.",
-      "hi": "Fixed Music Video sync, song-switch audio-first gating, piecewise SponsorBlock skit skipping, Android segmented HLS playback, acoustic overlap guard, and Windows 1.0x sync; alongside STFT karaoke vocal mute, studio reverb, clip-free bass EQ, redesigned Vinyl mode, interactive Musical Universe, and playlist cover/creator updates.",
-      "es": "Fixed Music Video sync, song-switch audio-first gating, piecewise SponsorBlock skit skipping, Android segmented HLS playback, acoustic overlap guard, and Windows 1.0x sync; alongside STFT karaoke vocal mute, studio reverb, clip-free bass EQ, redesigned Vinyl mode, interactive Musical Universe, and playlist cover/creator updates."
+      "en": "Studio AI Karaoke (UVR MDX-Net Karaoke 2 with 94.6% instrument retention & zero phase cancellation), fast parallel song loading (<1s) & UI smoothness, Prism Glass & Prism Glass Light themes, sorted Phone/PC device-mockup Appearance picker, Solar Eclipse ambient mode + Win32 Desktop Stage glyph clipping fix, upgraded Android widgets + Ambient Display 4x3 widget, and live-tested QA bug fixes.",
+      "hi": "Studio AI Karaoke (UVR MDX-Net Karaoke 2 with 94.6% instrument retention & zero phase cancellation), fast parallel song loading (<1s) & UI smoothness, Prism Glass & Prism Glass Light themes, sorted Phone/PC device-mockup Appearance picker, Solar Eclipse ambient mode + Win32 Desktop Stage glyph clipping fix, upgraded Android widgets + Ambient Display 4x3 widget, and live-tested QA bug fixes.",
+      "es": "Studio AI Karaoke (UVR MDX-Net Karaoke 2 with 94.6% instrument retention & zero phase cancellation), fast parallel song loading (<1s) & UI smoothness, Prism Glass & Prism Glass Light themes, sorted Phone/PC device-mockup Appearance picker, Solar Eclipse ambient mode + Win32 Desktop Stage glyph clipping fix, upgraded Android widgets + Ambient Display 4x3 widget, and live-tested QA bug fixes."
     },
     "mandatory": false,
     "platforms": {
       "windows": {
         "installer_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.34/ArgonMusic-Setup-x64-v3.9.34.exe",
         "portable_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.34/ArgonMusic-v3.9.34-Windows-x64-Portable.zip",
-        "size": 30183856,
-        "sha256": "fabb55e63341d29240d3a6744708575f500db3b3acf497b22337cb299b7f4a35"
+        "size": 34575964,
+        "sha256": "acea47c13f5e172e1a400dd48705630c0f175aae5c7c66ab630a0d3c5418a719"
       },
       "android": {
         "universal_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.34/ArgonMusic-v3.9.34-universal.apk",
-        "universal_size": 165509681,
-        "universal_sha256": "736e0cd739306017e664d979ef4fc977e4a865a7209201126dd11ac818e454c5",
+        "universal_size": 218205423,
+        "universal_sha256": "4e1de9794ec59fa9eea2d7e3cb0c42966817b83ccb6ac0b27a1b94c8c56e61a6",
         "arm64_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.34/ArgonMusic-v3.9.34-arm64-v8a.apk",
-        "arm64_size": 59098142,
-        "arm64_sha256": "3c81955ad4ff0f0bbd09fc8a65b85d1ccfc442855e5b467ceafec0d85b8a8895",
+        "arm64_size": 77452702,
+        "arm64_sha256": "e99945e8af8227e08c3e5e0c7faa0b941cb3bc76496d93f2af595f5cd9d56a0b",
         "tv_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.34/ArgonMusic-v3.9.34-argon_tv.apk",
-        "tv_size": 160037425,
-        "tv_sha256": "3f0fa65cb5dccefa7b7fb6d0eed3e901a59cb5831f6f57a950f0c725969336e1"
+        "tv_size": 212602095,
+        "tv_sha256": "ac85e521ae467acbf62b23ad85933da125911bfaeeeae6f35986d76ba3680b7e"
       }
     }
   },
-  "signature": "b4aed8e5067dc1ee4c733e96e56d39482ed593a7faee7b5a5497a954af16b44aedc173274626cc884528ee3190d31b649d422536cfcdd130ffa55310acba4b07",
+  "signature": "4a2421640166f7b05d0a190916283204f02fb386b4c03cf96ebd469fa27610c24c1d3675ab131fe1cd1db8f3b773d625f89754b535dd6b494ce271cb7c204901",
   "public_key": "7c91e1fad4cb6660894dd265d705e2b7fc8dd4f77517e702b49598ebc57e319f",
   "latest_version": "3.9.34",
-  "build_number": 100,
+  "build_number": 101,
   "min_supported_version": "2.0.0",
-  "published_at": "2026-12-16T14:13:32.651Z",
+  "published_at": "2026-12-17T13:55:06.046Z",
   "release_notes": {
-    "en": "Fixed Music Video sync, song-switch audio-first gating, piecewise SponsorBlock skit skipping, Android segmented HLS playback, acoustic overlap guard, and Windows 1.0x sync; alongside STFT karaoke vocal mute, studio reverb, clip-free bass EQ, redesigned Vinyl mode, interactive Musical Universe, and playlist cover/creator updates.",
-    "hi": "Fixed Music Video sync, song-switch audio-first gating, piecewise SponsorBlock skit skipping, Android segmented HLS playback, acoustic overlap guard, and Windows 1.0x sync; alongside STFT karaoke vocal mute, studio reverb, clip-free bass EQ, redesigned Vinyl mode, interactive Musical Universe, and playlist cover/creator updates.",
-    "es": "Fixed Music Video sync, song-switch audio-first gating, piecewise SponsorBlock skit skipping, Android segmented HLS playback, acoustic overlap guard, and Windows 1.0x sync; alongside STFT karaoke vocal mute, studio reverb, clip-free bass EQ, redesigned Vinyl mode, interactive Musical Universe, and playlist cover/creator updates."
+    "en": "Studio AI Karaoke (UVR MDX-Net Karaoke 2 with 94.6% instrument retention & zero phase cancellation), fast parallel song loading (<1s) & UI smoothness, Prism Glass & Prism Glass Light themes, sorted Phone/PC device-mockup Appearance picker, Solar Eclipse ambient mode + Win32 Desktop Stage glyph clipping fix, upgraded Android widgets + Ambient Display 4x3 widget, and live-tested QA bug fixes.",
+    "hi": "Studio AI Karaoke (UVR MDX-Net Karaoke 2 with 94.6% instrument retention & zero phase cancellation), fast parallel song loading (<1s) & UI smoothness, Prism Glass & Prism Glass Light themes, sorted Phone/PC device-mockup Appearance picker, Solar Eclipse ambient mode + Win32 Desktop Stage glyph clipping fix, upgraded Android widgets + Ambient Display 4x3 widget, and live-tested QA bug fixes.",
+    "es": "Studio AI Karaoke (UVR MDX-Net Karaoke 2 with 94.6% instrument retention & zero phase cancellation), fast parallel song loading (<1s) & UI smoothness, Prism Glass & Prism Glass Light themes, sorted Phone/PC device-mockup Appearance picker, Solar Eclipse ambient mode + Win32 Desktop Stage glyph clipping fix, upgraded Android widgets + Ambient Display 4x3 widget, and live-tested QA bug fixes."
   },
   "mandatory": false,
   "platforms": {
     "windows": {
       "installer_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.34/ArgonMusic-Setup-x64-v3.9.34.exe",
       "portable_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.34/ArgonMusic-v3.9.34-Windows-x64-Portable.zip",
-      "size": 30183856,
-      "sha256": "fabb55e63341d29240d3a6744708575f500db3b3acf497b22337cb299b7f4a35"
+      "size": 34575964,
+      "sha256": "acea47c13f5e172e1a400dd48705630c0f175aae5c7c66ab630a0d3c5418a719"
     },
     "android": {
       "universal_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.34/ArgonMusic-v3.9.34-universal.apk",
-      "universal_size": 165509681,
-      "universal_sha256": "736e0cd739306017e664d979ef4fc977e4a865a7209201126dd11ac818e454c5",
+      "universal_size": 218205423,
+      "universal_sha256": "4e1de9794ec59fa9eea2d7e3cb0c42966817b83ccb6ac0b27a1b94c8c56e61a6",
       "arm64_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.34/ArgonMusic-v3.9.34-arm64-v8a.apk",
-      "arm64_size": 59098142,
-      "arm64_sha256": "3c81955ad4ff0f0bbd09fc8a65b85d1ccfc442855e5b467ceafec0d85b8a8895",
+      "arm64_size": 77452702,
+      "arm64_sha256": "e99945e8af8227e08c3e5e0c7faa0b941cb3bc76496d93f2af595f5cd9d56a0b",
       "tv_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.34/ArgonMusic-v3.9.34-argon_tv.apk",
-      "tv_size": 160037425,
-      "tv_sha256": "3f0fa65cb5dccefa7b7fb6d0eed3e901a59cb5831f6f57a950f0c725969336e1"
+      "tv_size": 212602095,
+      "tv_sha256": "ac85e521ae467acbf62b23ad85933da125911bfaeeeae6f35986d76ba3680b7e"
     }
   }
 }

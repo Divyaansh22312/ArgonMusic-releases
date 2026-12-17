@@ -2,7 +2,25 @@
 
 All notable changes to the ArgonMusic project are documented in this file.
 
-## [3.9.34] - 2026-12-16
+## [3.9.34] - 2026-12-17
+
+### Studio AI Karaoke (UVR MDX-Net Karaoke 2), Fast Parallel Song Loading & Smoothness, Solar Eclipse Ambient Mode, Prism Glass Theme & Sorted Device-Mockup Picker, Android Ambient Display Widget
+- **Studio AI Karaoke Mode (`rust_core/src/karaoke_ai.rs`, `pipeline.rs`, `karaoke_ai_bridge.dart`, `equalizer_sheet.dart`)**:
+  - Replaced legacy center-cut vocal suppression with real-time on-device **UVR-MDX-NET Karaoke 2** neural complex-STFT instrumental synthesis via ONNX Runtime (`94.6%` stereo instrument retention, clean lead vocal removal, zero phase cancellation via `mix * (1 - strength) + inst * strength` live vocal-level blending).
+  - Enabled ARM64 XNNPACK acceleration and disabled ORT arena retention (`with_arena_allocator(false)`, `with_memory_pattern(false)`) to slash native RAM usage on mobile by >800 MB, expanded karaoke ring buffer headroom to 16 seconds, and eliminated muffled Mid-Side fallback while aligning.
+- **Fast Song Startup (<1s) & Cross-Platform UI Smoothness (`unified_music_repository.dart`, `player_controller.dart`, `http_stream.rs`, `innertube.rs`, `performance_manager.dart`, `argon_shell_backdrop.dart`)**:
+  - Replaced sequential 5.5s stream resolution waterfall with parallel provider launching (strictly selecting in user `providerOrder`), 25-minute TTL LRU stream cache with in-flight deduplication, 2-track ahead stream prefetch, `96 KB` initial HTTP range chunk, and TCP keepalive/`tcp_nodelay`.
+  - Removed destructive mid-scroll image cache wipes, isolated shell backdrop rebuilds to track artwork changes only, and added `RepaintBoundary` + matched 384px card decode resolution across mobile & desktop shelves.
+- **Appearance Themes Redesign & New `Prism Glass` Theme (`argon_theme.dart`, `argon_theme_catalog.dart`, `theme_picker_panel.dart`)**:
+  - Added **Prism Glass** (Dark) and **Prism Glass Light** (Light) studio liquid-glass themes inspired by Apple Music / BitChord aesthetics with crisp high-contrast switch styling and clean Fluid UI reset when switching to other themes.
+  - Redesigned **Style & Themes** into sorted categories (`Dark`, `Light`, `Artistic`, `Seasonal`) with horizontal rounded **Phone Mockups** on mobile and **PC Desktop Window Mockups** on desktop.
+- **New `Solar Eclipse` Ambient Display Mode & Win32 Desktop Stage Clipping Fix (`kinetic_ambient_painters.dart`, `constellation_lyrics_engine.dart`, `windows_desktop_stage_painter.h`)**:
+  - Added the **Solar Eclipse** (`kinetic_eclipse`) ambient mode for both fullscreen Flutter Ambient Display and native Windows Live Desktop Stage (obsidian eclipse core, 40 beat-reactive corona flares, tilted orbital comet rings, chromatic equator hero word, and mirrored horizon spectrum).
+  - Fixed cursive/script glyph bottom clipping under the Metro Timeline dot on Windows Desktop Stage (`StringFormatFlagsNoClip` + generous cell height) and fixed a `ConstellationLyricsEngine.buildPhrases` clamp crash on overlapping duet lyric timestamps.
+- **Upgraded Android Home Screen Widgets + New Ambient Display Widget (`ArgonWidgetProvider.kt`, `argon_widget_ambient.xml`)**:
+  - Added the 4×3 **ArgonMusic Ambient Display** home screen widget featuring a serif `TextClock` + date, dynamic album-art ambient glow backdrop, live synced lyrics spotlight, and frosted glass transport controls, and refreshed all existing Android widgets with liquid-glass obsidian styling.
+- **Live QA Bug Fixes (`animated_artwork_widget.dart`, `library_screen.dart`, `spatial_audio_sheet.dart`)**:
+  - Fixed clipped `MOTION ART` overlay on full-bleed Now Playing, moved the custom playlist `"N tracks"` pill to top-left to avoid overlapping cover titles, and fixed `Switch` thumb contrast on dark crimson themes.
 
 ### Music Video Discovery & Sync Overhaul, STFT Karaoke Vocal Mute, Stereo Reverb & EQ Bass Fix, Redesigned Vinyl Mode, Interactive Universe & Playlist Covers
 - **Music Video Discovery & Smooth Acoustic Sync (`video_stream_resolver.dart`, `music_video_player_widget.dart`, `fullscreen_now_playing.dart`, `main.dart`)**:
