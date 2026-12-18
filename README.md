@@ -67,7 +67,11 @@ Whether you are streaming through built-in addons, connecting your self-hosted *
   <img src="docs/showcase/feature_2_kinetic_ambient.png" alt="ArgonMusic v3.9.35 — Three New Kinetic Ambient Displays: Timepiece Clockwork Dial, Neon Verse & Chromatic Drift" width="49%" />
 </p>
 <p align="center">
-  <img src="docs/showcase/feature_1_now_playing.png" alt="ArgonMusic v3.9.35 — Ambient-Blended Vinyl Turntable, Word-Synced Fullscreen Lyrics with Karaoke & Argon Glass on Android" width="49%" />
+  <img src="docs/showcase/feature_13_android_experience.png" alt="ArgonMusic v3.9.35 Android Edition — Clean Home, Explore Mood Mixes, Library & Import, and Studio Audio Settings" width="49%" />
+  <img src="docs/showcase/feature_14_android_ambient.png" alt="ArgonMusic v3.9.35 Android Kinetic Ambient Modes — Neon Verse, Chromatic Drift, Constellation Web & Kinetic Stage" width="49%" />
+</p>
+<p align="center">
+  <img src="docs/showcase/feature_1_now_playing.png" alt="ArgonMusic v3.9.35 — Ambient-Blended Vinyl Turntable, Word-Synced Fullscreen Lyrics with Karaoke & Live Argon Glass on Android" width="49%" />
   <img src="docs/showcase/feature_12_lyric_search_library.png" alt="ArgonMusic v3.9.35 — Advanced Lyric Search Across Windows & Android and Upgraded PC Library & Playlists" width="49%" />
 </p>
 <p align="center">
