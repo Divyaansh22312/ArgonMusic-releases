@@ -2,6 +2,25 @@
 
 All notable changes to the ArgonMusic project are documented in this file.
 
+## [3.9.35] - 2026-12-18
+
+### Seamless Shell & Clean Home Redesign, Personalized Recommendations, Advanced Lyric Search, PC Playlist Upgrade, Chromatic Drift / Neon Verse / Timepiece Ambient Modes, and Player Polish
+- **Seamless Sidebar & Clean Home Redesign (`sidebar.dart`, `home_screen.dart`, `settings_screen.dart`, `home_shelf_card.dart`, `previously_listened_section.dart`)**:
+  - Merged `ArgonSidebar` smoothly into the Home canvas with fast animated width transitions and eliminated the cluttered top shortcut chip strip for a cleaner, authentic editorial feel.
+  - Hardened narrow mobile & desktop layouts with width-guarded `LayoutBuilder` responsive breaks, `AppDatabase.playlistsRevision` live playlist updates, and automatic narrow settings drilldown scroll reset.
+- **Personalized Home & Explore Mixes (`taste_profile.dart`, `candidate_generator.dart`, `personalized_mix_service.dart`, `home_screen.dart`, `explore_screen.dart`)**:
+  - Eliminated static/cold-start shelf repetition once user taste data exists (likes, follows, listening history, seeded genres); personalized `TimeOfDayCandidateGenerator`, Home Mixes, and Explore Mood Mixes from real listening activity.
+- **Advanced Lyric Search (`lyric_search_service.dart`, `search_screen.dart`)**:
+  - Added a dedicated **Lyrics** search tab with exact/fuzzy lyric phrase matching across cached/fetched synced lyrics and metadata to surface songs directly from remembered lyric snippets.
+- **Upgraded PC Created Playlists (`library_screen.dart`, `detail_screen.dart`)**:
+  - Enhanced desktop playlist management with inline `"Add Songs"` search/quick-add, real track-art covers, and instant sidebar sync.
+- **Three Signature Ambient Display Kinetic Modes (`kinetic_ambient_painters.dart`, `constellation_ambient_screen.dart`, `windows_desktop_stage_painter.h`, `windows_desktop_widget.h`)**:
+  - **Chromatic Drift (`kinetic_prism`)**: Replaced `Solar Eclipse` (`kinetic_eclipse` automatically migrates to `kinetic_prism`) with drifting spectral blooms, diagonal prism refraction ray, and cyan/magenta optical chromatic word split.
+  - **Neon Verse (`kinetic_neon`)**: Atmospheric drifting low-opacity wireframe geometry, full-phrase sequential word-by-word neon spring animation, and a translucent Argon bottom floating pill mini-player bar.
+  - **Timepiece (`kinetic_timepiece`)**: Revolving left-anchored astrolabe escapement dial with counter-rotating planetary gears, veiled circular artwork window, 3 o'clock horizon pointer needle, and curved orbital lyric perimeter lines.
+- **Now Playing, Music Video & Vinyl Fixes (`player_controller.dart`, `argon_motion_widgets.dart`, `fullscreen_now_playing.dart`, `music_video_player_widget.dart`, `mochy_now_playing_styles.dart`)**:
+  - Prevented elapsed timestamps from exceeding song duration (`livePos > durationMs`) when resolved streams differ slightly from catalog duration, aligned `HoverSeekSlider` hover tooltip geometry to exact track padding, tucked Music Video fullscreen controls cleanly out of burned-in subtitle space, and blended the Vinyl Turntable plinth translucently into the ambient album backdrop.
+
 ## [3.9.34] - 2026-12-17
 
 ### Studio AI Karaoke (UVR MDX-Net Karaoke 2), Fast Parallel Song Loading & Smoothness, Solar Eclipse Ambient Mode, Prism Glass Theme & Sorted Device-Mockup Picker, Android Ambient Display Widget

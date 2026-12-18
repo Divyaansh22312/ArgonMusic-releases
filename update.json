@@ -1,64 +1,64 @@
 {
   "manifest": {
-    "latest_version": "3.9.34",
-    "build_number": 101,
+    "latest_version": "3.9.35",
+    "build_number": 102,
     "min_supported_version": "2.0.0",
-    "published_at": "2026-12-17T13:55:06.046Z",
+    "published_at": "2026-12-18T18:08:13.970Z",
     "release_notes": {
-      "en": "Studio AI Karaoke (UVR MDX-Net Karaoke 2 with 94.6% instrument retention & zero phase cancellation), fast parallel song loading (<1s) & UI smoothness, Prism Glass & Prism Glass Light themes, sorted Phone/PC device-mockup Appearance picker, Solar Eclipse ambient mode + Win32 Desktop Stage glyph clipping fix, upgraded Android widgets + Ambient Display 4x3 widget, and live-tested QA bug fixes.",
-      "hi": "Studio AI Karaoke (UVR MDX-Net Karaoke 2 with 94.6% instrument retention & zero phase cancellation), fast parallel song loading (<1s) & UI smoothness, Prism Glass & Prism Glass Light themes, sorted Phone/PC device-mockup Appearance picker, Solar Eclipse ambient mode + Win32 Desktop Stage glyph clipping fix, upgraded Android widgets + Ambient Display 4x3 widget, and live-tested QA bug fixes.",
-      "es": "Studio AI Karaoke (UVR MDX-Net Karaoke 2 with 94.6% instrument retention & zero phase cancellation), fast parallel song loading (<1s) & UI smoothness, Prism Glass & Prism Glass Light themes, sorted Phone/PC device-mockup Appearance picker, Solar Eclipse ambient mode + Win32 Desktop Stage glyph clipping fix, upgraded Android widgets + Ambient Display 4x3 widget, and live-tested QA bug fixes."
+      "en": "ArgonMusic v3.9.35: Seamless glide sidebar & clean Home redesign, personalized mixes & mood mixes from real taste, advanced lyric search, upgraded PC playlists, Chromatic Drift + Neon Verse + Timepiece kinetic ambient modes, and seekbar/Music Video/Vinyl visual & playback fixes.",
+      "hi": "ArgonMusic v3.9.35: Seamless glide sidebar & clean Home redesign, personalized mixes & mood mixes from real taste, advanced lyric search, upgraded PC playlists, Chromatic Drift + Neon Verse + Timepiece kinetic ambient modes, and seekbar/Music Video/Vinyl visual & playback fixes.",
+      "es": "ArgonMusic v3.9.35: Seamless glide sidebar & clean Home redesign, personalized mixes & mood mixes from real taste, advanced lyric search, upgraded PC playlists, Chromatic Drift + Neon Verse + Timepiece kinetic ambient modes, and seekbar/Music Video/Vinyl visual & playback fixes."
     },
     "mandatory": false,
     "platforms": {
       "windows": {
-        "installer_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.34/ArgonMusic-Setup-x64-v3.9.34.exe",
-        "portable_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.34/ArgonMusic-v3.9.34-Windows-x64-Portable.zip",
-        "size": 34575964,
-        "sha256": "acea47c13f5e172e1a400dd48705630c0f175aae5c7c66ab630a0d3c5418a719"
+        "installer_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.35/ArgonMusic-Setup-x64-v3.9.35.exe",
+        "portable_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.35/ArgonMusic-v3.9.35-Windows-x64-Portable.zip",
+        "size": 34637286,
+        "sha256": "68e8ee63c381ff44a043c1427819eb22ff537de476b65deb4327e1aa4a4743e2"
       },
       "android": {
-        "universal_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.34/ArgonMusic-v3.9.34-universal.apk",
-        "universal_size": 218205423,
-        "universal_sha256": "4e1de9794ec59fa9eea2d7e3cb0c42966817b83ccb6ac0b27a1b94c8c56e61a6",
-        "arm64_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.34/ArgonMusic-v3.9.34-arm64-v8a.apk",
-        "arm64_size": 77452702,
-        "arm64_sha256": "e99945e8af8227e08c3e5e0c7faa0b941cb3bc76496d93f2af595f5cd9d56a0b",
-        "tv_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.34/ArgonMusic-v3.9.34-argon_tv.apk",
-        "tv_size": 212602095,
-        "tv_sha256": "ac85e521ae467acbf62b23ad85933da125911bfaeeeae6f35986d76ba3680b7e"
+        "universal_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.35/ArgonMusic-v3.9.35-universal.apk",
+        "universal_size": 218533103,
+        "universal_sha256": "771b1a66aa808a18f64d44ea4347f8959700ad3115f6d1a4c9b8b7eaf0a27193",
+        "arm64_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.35/ArgonMusic-v3.9.35-arm64-v8a.apk",
+        "arm64_size": 77518238,
+        "arm64_sha256": "5f4c657955a59abaa4adf55a387ae7e36351c5e03f51a32ae5ba3d0c2fea0cba",
+        "tv_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.35/ArgonMusic-v3.9.35-argon_tv.apk",
+        "tv_size": 212962543,
+        "tv_sha256": "874afd2e3f16bb26ef9b1bf6a496415adc680493389a611130411691d59667e8"
       }
     }
   },
-  "signature": "4a2421640166f7b05d0a190916283204f02fb386b4c03cf96ebd469fa27610c24c1d3675ab131fe1cd1db8f3b773d625f89754b535dd6b494ce271cb7c204901",
+  "signature": "6500b26ea21635e13725687f9fbdf01e9d20f906582598df7fe8bbfea827b1bfd12e0deeb902b9a1f2d72bc76f78e5167c256a9a4ce0738d5deffc15c6279d09",
   "public_key": "7c91e1fad4cb6660894dd265d705e2b7fc8dd4f77517e702b49598ebc57e319f",
-  "latest_version": "3.9.34",
-  "build_number": 101,
+  "latest_version": "3.9.35",
+  "build_number": 102,
   "min_supported_version": "2.0.0",
-  "published_at": "2026-12-17T13:55:06.046Z",
+  "published_at": "2026-12-18T18:08:13.970Z",
   "release_notes": {
-    "en": "Studio AI Karaoke (UVR MDX-Net Karaoke 2 with 94.6% instrument retention & zero phase cancellation), fast parallel song loading (<1s) & UI smoothness, Prism Glass & Prism Glass Light themes, sorted Phone/PC device-mockup Appearance picker, Solar Eclipse ambient mode + Win32 Desktop Stage glyph clipping fix, upgraded Android widgets + Ambient Display 4x3 widget, and live-tested QA bug fixes.",
-    "hi": "Studio AI Karaoke (UVR MDX-Net Karaoke 2 with 94.6% instrument retention & zero phase cancellation), fast parallel song loading (<1s) & UI smoothness, Prism Glass & Prism Glass Light themes, sorted Phone/PC device-mockup Appearance picker, Solar Eclipse ambient mode + Win32 Desktop Stage glyph clipping fix, upgraded Android widgets + Ambient Display 4x3 widget, and live-tested QA bug fixes.",
-    "es": "Studio AI Karaoke (UVR MDX-Net Karaoke 2 with 94.6% instrument retention & zero phase cancellation), fast parallel song loading (<1s) & UI smoothness, Prism Glass & Prism Glass Light themes, sorted Phone/PC device-mockup Appearance picker, Solar Eclipse ambient mode + Win32 Desktop Stage glyph clipping fix, upgraded Android widgets + Ambient Display 4x3 widget, and live-tested QA bug fixes."
+    "en": "ArgonMusic v3.9.35: Seamless glide sidebar & clean Home redesign, personalized mixes & mood mixes from real taste, advanced lyric search, upgraded PC playlists, Chromatic Drift + Neon Verse + Timepiece kinetic ambient modes, and seekbar/Music Video/Vinyl visual & playback fixes.",
+    "hi": "ArgonMusic v3.9.35: Seamless glide sidebar & clean Home redesign, personalized mixes & mood mixes from real taste, advanced lyric search, upgraded PC playlists, Chromatic Drift + Neon Verse + Timepiece kinetic ambient modes, and seekbar/Music Video/Vinyl visual & playback fixes.",
+    "es": "ArgonMusic v3.9.35: Seamless glide sidebar & clean Home redesign, personalized mixes & mood mixes from real taste, advanced lyric search, upgraded PC playlists, Chromatic Drift + Neon Verse + Timepiece kinetic ambient modes, and seekbar/Music Video/Vinyl visual & playback fixes."
   },
   "mandatory": false,
   "platforms": {
     "windows": {
-      "installer_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.34/ArgonMusic-Setup-x64-v3.9.34.exe",
-      "portable_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.34/ArgonMusic-v3.9.34-Windows-x64-Portable.zip",
-      "size": 34575964,
-      "sha256": "acea47c13f5e172e1a400dd48705630c0f175aae5c7c66ab630a0d3c5418a719"
+      "installer_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.35/ArgonMusic-Setup-x64-v3.9.35.exe",
+      "portable_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.35/ArgonMusic-v3.9.35-Windows-x64-Portable.zip",
+      "size": 34637286,
+      "sha256": "68e8ee63c381ff44a043c1427819eb22ff537de476b65deb4327e1aa4a4743e2"
     },
     "android": {
-      "universal_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.34/ArgonMusic-v3.9.34-universal.apk",
-      "universal_size": 218205423,
-      "universal_sha256": "4e1de9794ec59fa9eea2d7e3cb0c42966817b83ccb6ac0b27a1b94c8c56e61a6",
-      "arm64_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.34/ArgonMusic-v3.9.34-arm64-v8a.apk",
-      "arm64_size": 77452702,
-      "arm64_sha256": "e99945e8af8227e08c3e5e0c7faa0b941cb3bc76496d93f2af595f5cd9d56a0b",
-      "tv_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.34/ArgonMusic-v3.9.34-argon_tv.apk",
-      "tv_size": 212602095,
-      "tv_sha256": "ac85e521ae467acbf62b23ad85933da125911bfaeeeae6f35986d76ba3680b7e"
+      "universal_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.35/ArgonMusic-v3.9.35-universal.apk",
+      "universal_size": 218533103,
+      "universal_sha256": "771b1a66aa808a18f64d44ea4347f8959700ad3115f6d1a4c9b8b7eaf0a27193",
+      "arm64_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.35/ArgonMusic-v3.9.35-arm64-v8a.apk",
+      "arm64_size": 77518238,
+      "arm64_sha256": "5f4c657955a59abaa4adf55a387ae7e36351c5e03f51a32ae5ba3d0c2fea0cba",
+      "tv_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.35/ArgonMusic-v3.9.35-argon_tv.apk",
+      "tv_size": 212962543,
+      "tv_sha256": "874afd2e3f16bb26ef9b1bf6a496415adc680493389a611130411691d59667e8"
     }
   }
 }
