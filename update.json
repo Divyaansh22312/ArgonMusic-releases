@@ -3,19 +3,19 @@
     "latest_version": "3.9.36",
     "build_number": 103,
     "min_supported_version": "2.0.0",
-    "published_at": "2026-12-19T16:11:18.052Z",
+    "published_at": "2026-12-19T18:01:19.127Z",
     "release_notes": {
-      "en": "Bug fixes and improvements.",
-      "hi": "Bug fixes and improvements.",
-      "es": "Bug fixes and improvements."
+      "en": "Updated Windows builds for v3.9.36: fixed Intel Arc / Iris Xe D3D11 crash (0xC0000005 in igd10umt64xe.DLL) by using FFmpeg/dav1d software video decoding and deferred post-frame texture disposal, plus detailed Windows crash diagnostics. Also includes smooth Google sign-in (Windows & Android/Fiio JM21), automatic library sync (playlists, albums & liked songs), and calmer Windows Settings.",
+      "hi": "Updated Windows builds for v3.9.36: fixed Intel Arc / Iris Xe D3D11 crash (0xC0000005 in igd10umt64xe.DLL) by using FFmpeg/dav1d software video decoding and deferred post-frame texture disposal, plus detailed Windows crash diagnostics. Also includes smooth Google sign-in (Windows & Android/Fiio JM21), automatic library sync (playlists, albums & liked songs), and calmer Windows Settings.",
+      "es": "Updated Windows builds for v3.9.36: fixed Intel Arc / Iris Xe D3D11 crash (0xC0000005 in igd10umt64xe.DLL) by using FFmpeg/dav1d software video decoding and deferred post-frame texture disposal, plus detailed Windows crash diagnostics. Also includes smooth Google sign-in (Windows & Android/Fiio JM21), automatic library sync (playlists, albums & liked songs), and calmer Windows Settings."
     },
     "mandatory": false,
     "platforms": {
       "windows": {
         "installer_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.36/ArgonMusic-Setup-x64-v3.9.36.exe",
         "portable_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.36/ArgonMusic-v3.9.36-Windows-x64-Portable.zip",
-        "size": 34660049,
-        "sha256": "fad037e0100a5c5f6fe10d67ea204ca2b0b58c2530fb2c32350e21f4599aa7c3"
+        "size": 34661820,
+        "sha256": "6d2f87e70537778ebd0af85e6f0a49c76599820ef5d7f69888b80bde33268a91"
       },
       "android": {
         "universal_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.36/ArgonMusic-v3.9.36-universal.apk",
@@ -30,24 +30,24 @@
       }
     }
   },
-  "signature": "bf5f06ee94c7c8eaef4a2a43292020daf0475c5411df71256f5f37058a866e94996f0ef377855d5b453f04e8aa6ac8991b446cb7781ce4a49fcba423efb41d0a",
+  "signature": "c4d91711346b6d8597d006531e14dc430b4c8e66b8a7e06ce15431a928923e4ca4944914f7c946056c01d80f73064513517b2b058a447d72d136ea4f07839f06",
   "public_key": "7c91e1fad4cb6660894dd265d705e2b7fc8dd4f77517e702b49598ebc57e319f",
   "latest_version": "3.9.36",
   "build_number": 103,
   "min_supported_version": "2.0.0",
-  "published_at": "2026-12-19T16:11:18.052Z",
+  "published_at": "2026-12-19T18:01:19.127Z",
   "release_notes": {
-    "en": "Bug fixes and improvements.",
-    "hi": "Bug fixes and improvements.",
-    "es": "Bug fixes and improvements."
+    "en": "Updated Windows builds for v3.9.36: fixed Intel Arc / Iris Xe D3D11 crash (0xC0000005 in igd10umt64xe.DLL) by using FFmpeg/dav1d software video decoding and deferred post-frame texture disposal, plus detailed Windows crash diagnostics. Also includes smooth Google sign-in (Windows & Android/Fiio JM21), automatic library sync (playlists, albums & liked songs), and calmer Windows Settings.",
+    "hi": "Updated Windows builds for v3.9.36: fixed Intel Arc / Iris Xe D3D11 crash (0xC0000005 in igd10umt64xe.DLL) by using FFmpeg/dav1d software video decoding and deferred post-frame texture disposal, plus detailed Windows crash diagnostics. Also includes smooth Google sign-in (Windows & Android/Fiio JM21), automatic library sync (playlists, albums & liked songs), and calmer Windows Settings.",
+    "es": "Updated Windows builds for v3.9.36: fixed Intel Arc / Iris Xe D3D11 crash (0xC0000005 in igd10umt64xe.DLL) by using FFmpeg/dav1d software video decoding and deferred post-frame texture disposal, plus detailed Windows crash diagnostics. Also includes smooth Google sign-in (Windows & Android/Fiio JM21), automatic library sync (playlists, albums & liked songs), and calmer Windows Settings."
   },
   "mandatory": false,
   "platforms": {
     "windows": {
       "installer_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.36/ArgonMusic-Setup-x64-v3.9.36.exe",
       "portable_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.36/ArgonMusic-v3.9.36-Windows-x64-Portable.zip",
-      "size": 34660049,
-      "sha256": "fad037e0100a5c5f6fe10d67ea204ca2b0b58c2530fb2c32350e21f4599aa7c3"
+      "size": 34661820,
+      "sha256": "6d2f87e70537778ebd0af85e6f0a49c76599820ef5d7f69888b80bde33268a91"
     },
     "android": {
       "universal_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.36/ArgonMusic-v3.9.36-universal.apk",

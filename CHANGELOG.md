@@ -18,6 +18,10 @@ All notable changes to the ArgonMusic project are documented in this file.
   - Added additive, idempotent SQLite persistence (never duplicates synced items and never deletes your local playlists, downloads, or likes), live sync status banners with a one-tap **Sync** button in **Library** and **Settings > Account & Integrations**, UTF-8 safe JSON decoding, and authenticated fallback loading for private playlists.
 - **Calmer, Less Overwhelming Windows Settings (`settings_screen.dart`)**:
   - Removed the irrelevant **On mobile data** row and redundant **Quick Studio Controls** card on Windows desktop, renamed **On Wi-Fi** to **Streaming Quality** on Windows, visually emphasized the 8 core everyday categories while keeping all categories accessible and alphabetically sorted, and switched the footer version label to read dynamically from `UpdateService.currentAppVersion`.
+- **Windows Intel Arc / Iris Xe GPU Driver Crash Fix (`main.dart`, `animated_artwork_widget.dart`, `music_video_player_widget.dart`, `rust_core/src/crash_handler.rs`)**:
+  - Switched Windows `fvp` video decoding from `D3D11`/`DXVA` hardware decoding to `FFmpeg`/`dav1d` software decoding (with `maxWidth: 1920`, `maxHeight: 1080`, `d3d11.sync.cpu: 1`) to prevent `0xC0000005` access violations inside Intel's `igd10umt64xe.DLL` driver.
+  - Deferred `VideoPlayerController.dispose()` until after the current frame finishes compositing in both `AnimatedArtworkWidget` and `MusicVideoPlayerWidget` to prevent D3D11 texture use-after-free races on track switch.
+  - Upgraded the Windows unhandled exception handler in `rust_core` to log exception code, address, faulting module name, and offset to `crash.log`, and resolve `logs/crash.dmp` reliably next to the executable.
 
 ## [3.9.35] - 2026-12-18
 
