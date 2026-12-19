@@ -2,6 +2,23 @@
 
 All notable changes to the ArgonMusic project are documented in this file.
 
+## [3.9.36] - 2026-12-19
+
+### Smooth Google Sign-In (Windows & Android/Fiio JM21), Automatic Library Sync (Playlists, Albums & Liked Songs), and Cleaner Windows Settings
+- **Effortless Windows Sign-In (`youtube_auth_service.dart`, `account_management_dialog.dart`, `manual_cookie_dialog.dart`, `settings_screen.dart`)**:
+  - Fixed a WebView2 User-Agent bug where `setApplicationNameForUserAgent` appended a duplicate browser string that caused Google Sign-In to reject the built-in sign-in window.
+  - Switched to the official YouTube Music sign-in URL (`service=youtube&ltmpl=music`), waited for `.youtube.com` session cookies (`LOGIN_INFO` + `SAPISID`) before closing the window, and deduplicated cookies preferring `.youtube.com` over `.google.com`.
+  - Made **Sign in with Google** the clear one-click primary button and tucked **Manual Cookie Sign-In / Paste Cookie** under a collapsible **Trouble signing in? Advanced options** section. Added clear error messages if WebView2 Runtime is unavailable, and upgraded cookie parsing to accept `Cookie:` headers and Netscape `cookies.txt` files.
+- **Android & DAP (Fiio JM21) Sign-In Loop Fix (`mobile_auth_dialog.dart`)**:
+  - Enabled third-party cookies on Android WebView (required for Google's cross-domain sign-in handoff) and cleaned `; wv` / `Version/4.0` from the device's own Chromium User-Agent instead of spoofing a hardcoded Chrome version.
+  - Expanded the navigation allowlist to cover regional Google and YouTube country domains (`google.co.in`, `google.co.uk`, `google.de`, etc.) and internal sign-in helper frames so redirects never stall.
+  - Added a white WebView background, `onWebResourceError` and `onHttpError` reporting, a 12-second stuck-loading detector, redirect-loop detection, AppBar Back/Reload/Cookie actions, and one-tap **Alternate Sign-In**, **Reset & Retry**, and **Paste Cookie** recovery buttons.
+- **Automatic Library Sync (`youtube_library_sync_service.dart`, `library_screen.dart`, `detail_screen.dart`, `youtube_music_provider.dart`, `rust_core/src/innertube.rs`)**:
+  - Fixed the issue where only previously played songs showed up after signing in: ArgonMusic now automatically syncs your **playlists**, **saved albums**, and **liked songs** from your account right after login, on app startup, and when opening Library.
+  - Added additive, idempotent SQLite persistence (never duplicates synced items and never deletes your local playlists, downloads, or likes), live sync status banners with a one-tap **Sync** button in **Library** and **Settings > Account & Integrations**, UTF-8 safe JSON decoding, and authenticated fallback loading for private playlists.
+- **Calmer, Less Overwhelming Windows Settings (`settings_screen.dart`)**:
+  - Removed the irrelevant **On mobile data** row and redundant **Quick Studio Controls** card on Windows desktop, renamed **On Wi-Fi** to **Streaming Quality** on Windows, visually emphasized the 8 core everyday categories while keeping all categories accessible and alphabetically sorted, and switched the footer version label to read dynamically from `UpdateService.currentAppVersion`.
+
 ## [3.9.35] - 2026-12-18
 
 ### Seamless Shell & Clean Home Redesign, Personalized Recommendations, Advanced Lyric Search, PC Playlist Upgrade, Chromatic Drift / Neon Verse / Timepiece Ambient Modes, and Player Polish
