@@ -2,6 +2,33 @@
 
 All notable changes to the ArgonMusic project are documented in this file.
 
+## [3.9.37] - 2026-12-20
+
+### PS5-Style Opening Animation, BitChord/Spotify-Style TV Improvisation, Vinyl Stage Redesign, Rockly Flow, Collection Customiser, Anywhere E2E Phone Remote, Enhanced Listen Together & Argon-Lite (Rust)
+- **PS5-Style Opening Animation (`startup_splash_overlay.dart`)**:
+  - Added a cinematic PS5 game-launch splash sequence with golden concentric shockwave pulses, sweeping specular light glare across the Argon emblem, radiant horizon flare, and smooth zoom-through reveal.
+- **Default Gold Theme (`app_settings.dart`)**:
+  - Promoted **Dark (Gold)** (`Gold`) to the default ArgonMusic theme across fresh installs and builds.
+- **Redesigned Vinyl Now Playing Stage (`mochy_now_playing_styles.dart`, `page_transition.dart`, `bottom_player_bar.dart`)**:
+  - Rebuilt Vinyl Mode with a blurred full-bleed album art backdrop, spinning black LP with concentric grooves & circular cover label, pivoting silver tonearm, right-hand synced lyrics with three-dot (`• • •`) instrumental pulse, centered serif title/artist, top-right utility circles, and a frosted floating bottom dock with scrubber, repeat/autoplay/shuffle pill, transport, larger volume slider, and corner exit button.
+  - Upgraded Mini Player → Fullscreen Player transitions (`ArgonNowPlayingOverlayTransition`) and enlarged the desktop volume slider.
+- **Rockly Flow (`rockly_flow_header.dart`, `detail_screen.dart`, `library_screen.dart`, `history_screen.dart`)**:
+  - Added scroll-driven parallax artwork and progressive Gaussian blur headers across Mixes, Liked Music, Most Played Songs, and Local Folders.
+- **Album & Playlist Customisations (`collection_customizer_overlay.dart`, `playlist_cover_models.dart`, `detail_screen.dart`)**:
+  - Added a 360° HSV Colour Picker Wheel, Artwork Maker/Picker (custom gradients, icons, or local image), and a customisation panel that smoothly collapses into a draggable/floating circle orb.
+- **Improved Song Caching (`predictive_cache_service.dart`, `player_controller.dart`)**:
+  - Added hybrid memory + persistent disk LRU audio caching with 4-hour URL TTL and automatic next-2 track prefetching.
+- **Upgraded Listen Together (`listen_together_models.dart`, `listen_together_service.dart`, `listen_together_modal.dart`, `relay/src/main.rs`)**:
+  - Added selectable audio quality tiers (`standard`, `high256`, `lossless`), room theme/visual customisations, persistent live room chat, and a synchronized **Watch Music Video Together** stage.
+- **Cleaner Home & Wider Explore Mixes (`home_screen.dart`, `editorial_magazine_home.dart`, `explore_screen.dart`)**:
+  - Removed the Trending shelf from Home, removed the Genre Explorer Map from Explore, and widened Explore Mixes with a dedicated **Chill Mixes** section first followed by additional mood sections.
+- **TV App Improvisation (`tv_shell.dart`, `tv_now_playing_stage.dart`)**:
+  - Reimagined Argon TV with a cinematic crossfading spotlight hero, smoothly expanding left navigation rail, 10-foot Vinyl + Synced Lyrics stage, and direct Phone Remote QR pairing.
+- **Anywhere E2E-Encrypted Phone Remote (`phone_remote_service.dart`, `phone_remote_sheet.dart`, `relay/src/main.rs`)**:
+  - Pair any phone by scanning a QR code and approving once (verified with a 4-digit SAS code) to control play/pause, skip, seek, volume, catalog search, and live synced lyrics over any network with end-to-end encryption.
+- **Argon-Lite Pre-Release (`lite/`, Windows + Android + Linux)**:
+  - Introduced **Argon-Lite**, a Rust + Tauri v2 + React/TypeScript build sharing the exact 1:1 ArgonMusic UI, features, and native `rust_core` audio engine while running under **250 MB RAM** (~134 MB verified on Windows) and **< 8% CPU** (~0.5% verified).
+
 ## [3.9.36] - 2026-12-19
 
 ### Smooth Google Sign-In (Windows & Android/Fiio JM21), Automatic Library Sync (Playlists, Albums & Liked Songs), and Cleaner Windows Settings
