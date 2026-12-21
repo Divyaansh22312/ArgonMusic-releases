@@ -4,7 +4,7 @@ All notable changes to the ArgonMusic project are documented in this file.
 
 ## [3.9.37] - 2026-12-20
 
-### PS5-Style Opening Animation, BitChord/Spotify-Style TV Improvisation, Vinyl Stage Redesign, Rockly Flow, Collection Customiser, Anywhere E2E Phone Remote, Enhanced Listen Together & Argon-Lite (Rust)
+### PS5-Style Opening Animation, BitChord/Spotify-Style TV Improvisation, Vinyl Stage Redesign, Rockly Flow, Collection Customiser, Anywhere E2E Phone Remote & Enhanced Listen Together
 - **PS5-Style Opening Animation (`startup_splash_overlay.dart`)**:
   - Added a cinematic PS5 game-launch splash sequence with golden concentric shockwave pulses, sweeping specular light glare across the Argon emblem, radiant horizon flare, and smooth zoom-through reveal.
 - **Default Gold Theme (`app_settings.dart`)**:
@@ -26,8 +26,6 @@ All notable changes to the ArgonMusic project are documented in this file.
   - Reimagined Argon TV with a cinematic crossfading spotlight hero, smoothly expanding left navigation rail, 10-foot Vinyl + Synced Lyrics stage, and direct Phone Remote QR pairing.
 - **Anywhere E2E-Encrypted Phone Remote (`phone_remote_service.dart`, `phone_remote_sheet.dart`, `relay/src/main.rs`)**:
   - Pair any phone by scanning a QR code and approving once (verified with a 4-digit SAS code) to control play/pause, skip, seek, volume, catalog search, and live synced lyrics over any network with end-to-end encryption.
-- **Argon-Lite Pre-Release (`lite/`, Windows + Android + Linux)**:
-  - Introduced **Argon-Lite**, a Rust + Tauri v2 + React/TypeScript build sharing the exact 1:1 ArgonMusic UI, features, and native `rust_core` audio engine while running under **250 MB RAM** (~134 MB verified on Windows) and **< 8% CPU** (~0.5% verified).
 
 ## [3.9.36] - 2026-12-19
 
