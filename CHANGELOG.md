@@ -2,6 +2,41 @@
 
 All notable changes to the ArgonMusic project are documented in this file.
 
+## [3.9.38] - 2026-12-22
+
+### Major RAM/CPU & 165Hz Optimisation, Gaming Mode, Qobuz Hi-Res FLAC, Wave-Style Source Order, Progress Bar Styles, Neo Block Theme, 8-Step Animated Onboarding, iPod Cover Flow, Folder Tree Playlists, CUE Sheets, True Offline Mode & Native Platform Upgrades
+- **#1 Priority: Deep RAM, CPU & 165Hz Performance Optimisation + Gaming Mode (`karaoke_ai.rs`, `karaoke_ai_bridge.dart`, `fvp_registrar.dart`, `performance_manager.dart`, `argon_shell_backdrop.dart`, `bottom_player_bar.dart`, `theme_effects_layer.dart`, `constellation_ambient_screen.dart`, `animated_playlist_cover.dart`, `mochy_now_playing_styles.dart`, `main.cpp`)**:
+  - Eliminated eager startup ONNX model loading (~350–450 MB) and added `argon_karaoke_ai_unload()` to free the neural session immediately when Karaoke Mode turns off.
+  - Replaced full-screen `Opacity` + `ImageFiltered(ImageFilter.blur)` / `sigma: 54` GPU render targets and bottom-bar `BackdropFilter` snapshots with zero-`saveLayer` micro-decoded bilinear ambient washes, capped Windows Skia GPU resource cache to 32 MB, removed per-snowflake `MaskFilter.blur` and throttled snowfall to 30fps, hoisted Ambient Display artwork out of the animation ticker, and deferred Windows `fvp` registration until video playback.
+  - Verified live benchmarks: Windows steady-state RAM cut from **746–1,069 MB** down to **493.7 MB Working Set / 463.7 MB Private**; Android (`moto g45 5G`) **183.7 MB idle PSS / 267.4 MB active playback PSS**, **976 ms launch**, **0 crashes**.
+  - Added **Gaming Mode** (ultra-lean 10 MB image cache, disables blurs/particles/shaders/animations, evicts off-screen heavy tabs for 165Hz multitasking).
+- **Qobuz Hi-Res FLAC Addon & Wave-Style Source Priority (`lossless_module_service.dart`, `lossless_sources_sheet.dart`, `unified_music_repository.dart`)**:
+  - Added built-in **Qobuz** declarative HTTP addon (`https://qbz-api.fly.dev`) verified live for unencrypted **16-bit/44.1 kHz** and **24-bit/88.2 kHz Hi-Res FLAC** streaming with strict `TrackMatcher` verification and rate-limit backoff.
+  - Upgraded **Quality & Sources** to a clean `Automatic` | `High` | `Lossless` segmented selector, drag-reorderable **Source Order** (`Downloads`, `Local files`, `Qobuz [Hi-Res]`, `Monochrome [FLAC]`, `Standard Catalog`, `Muzo Data [Requires key]`), and **Lossless only on Wi-Fi** / **Allow alternative source** preferences.
+- **Audio Engine Hardening, Gapless Playback, RTS 3D & YouTube Search Privacy (`http_stream.rs`, `dsp.rs`, `innertube.rs`, `player_controller.dart`, `spatial_audio_models.dart`)**:
+  - Added **RTS 3D** spatial audio DSP profile alongside Dolby Atmos, DTS:X, Dirac Live, Meridian, and THX.
+  - Tightened HTTP stream quick recovery (`75ms` initial backoff, up to 5 retries) and added 9-second pre-end **Gapless** next-track stream pre-resolution.
+  - Fixed Google/YouTube account search history pollution by stripping cookies and `SAPISIDHASH` Authorization from InnerTube `/search` requests (preserving auth for personal library/home sync).
+- **True Offline Mode, CUE Sheets & Legacy Encodings (`cue_sheet_parser.dart`, `local_library_provider.dart`, `unified_music_repository.dart`)**:
+  - Added **True Offline Mode** restricting playback strictly to Downloads & Local Files (including offline Music Videos) with zero data usage.
+  - Added full **CUE Sheet** parsing (`FILE`, `TRACK`, `TITLE`, `PERFORMER`, `INDEX 00/01`, `REM GENRE/DATE`) with automatic **UTF-8 / UTF-16 / Windows-1252 / Windows-1251 (Cyrillic)** legacy encoding decoding and seamless virtual track start/end playback boundaries.
+- **Downloads, Playlists, iPod Cover Flow, Music Video Matching & Album UI (`download_manager.dart`, `add_to_playlist_dialog.dart`, `ipod_cover_flow_view.dart`, `playlist_folder_tree_view.dart`, `cover_studio_dialog.dart`, `video_stream_resolver.dart`, `detail_screen.dart`, `library_screen.dart`)**:
+  - Downloaded files are now cleanly named after the song (`Title - Artist.flac`/`.opus`/`.m4a`).
+  - Added **Download All Songs** and **Download All Music Videos** (offline MV cache for instant zero-data Music Video switching), tightened Official Music Video matching to reject jukeboxes/teasers/trailers/wrong artists.
+  - Added duplicate prevention in **Add to Playlist** showing an **"Already in this playlist"** badge and blocking re-adds.
+  - Added **iPod Cover Flow** 3D carousel view in playlists (with mirror reflections, song/artist underneath, tap to play fullscreen), **Folder Tree View** preserving nested directory structure (`Folder/Subfolder/Playlist`), **Custom Local Image & Animated `.gif` Playlist Covers**, and an upgraded **Album UI** metadata badge bar.
+- **Progress Bar Styles, Neo Block Theme, Tactile 3D Haptics, 8-Step Onboarding, 3D Lyrics & Minimal Instagram Stories (`argon_motion_widgets.dart`, `progress_bar_style_picker.dart`, `argon_theme.dart`, `argon_liquid_glass.dart`, `onboarding_modal.dart`, `lyrics_3d_view.dart`, `story_studio_sheet.dart`)**:
+  - Added 4 selectable **Progress Bar** styles (**Glow**, **Wave**, **Plain**, **Squiggle**) with a 2×2 visual preview picker.
+  - Added **Neo Block** colorful blocky-ish theme with crisp borders, hard offset shadows, and bold accent pops.
+  - Added **Tactile 3D Press** perspective tilt & spring rebound + **Haptic Feedback**, **8-Step Interactive Animated Onboarding** with live Quick Theme preview and confetti burst, **3D Perspective Lyrics Mode**, and a cleaner **Minimal Instagram Story** layout with a tiny ArgonMusic logo watermark.
+- **15+ App Languages, Multi-Language Lyrics Translation, Daily Listening Charts & Phone Remote Fixes (`app_localizations.dart`, `lyrics_translation_service.dart`, `replay_stats_modal.dart`, `phone_remote_service.dart`)**:
+  - Expanded App Language and Lyrics Translation to **15 major languages** (English, French, Spanish, Hindi, Bangla, German, Portuguese, Japanese, Korean, Arabic, Russian, Indonesian, Italian, Turkish, Chinese).
+  - Upgraded **Daily Listening Charts** with interactive 7/14/30-day listening bar charts, today's minutes, most played artist, total minutes, streak, and peak listening hour.
+  - Fixed Phone Remote reconnect sequence lockout, added 20s WebSocket keepalive, secondary relay fallback, auto-reconnect, queue preview, and remote like/jump controls.
+- **Windows System Tray Player, Full SMTC & Android Floating Mini-Player / Smart Island / Fixed Widgets (`windows_taskbar_integration.h`, `FloatingMiniPlayerService.kt`, `ArgonMediaService.kt`, `ArgonWidgetProvider.kt`)**:
+  - Added native Win32 **System Tray Player** with live song tooltip & Play/Pause/Next/Prev/Show/Exit menu (destroys cleanly on exit with 0 lingering processes) plus full **WinRT SMTC** seek bar (`PlaybackPositionChangeRequested`), FastForward/Rewind, and `WM_APPCOMMAND` hardware media keys.
+  - Added opt-in draggable Android **Floating Mini-Player with Live Synced Lyrics**, **Smart Island / Dynamic Island** live notification capsule hints, and fixed Android **Live Lyrics & Ambient Display** widgets with cached dynamic blurred album-art ambient backdrops.
+
 ## [3.9.37] - 2026-12-20
 
 ### PS5-Style Opening Animation, BitChord/Spotify-Style TV Improvisation, Vinyl Stage Redesign, Rockly Flow, Collection Customiser, Anywhere E2E Phone Remote & Enhanced Listen Together

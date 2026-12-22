@@ -54,16 +54,20 @@ Whether you are streaming through built-in addons, syncing your playlists and li
 | **Android Mobile Installs** | **1,135+** APK downloads (`arm64-v8a`, `universal`, `armeabi-v7a`, `x86_64`) |
 | **Windows Desktop Installs** | **337+** Setup Installer & Portable ZIP downloads |
 | **Android TV Installs** | **124+** dedicated 10-foot Leanback TV Edition downloads |
-| **Latest Build** | **v3.9.37 (Build 104)** — Ed25519-signed & SHA-256 verified |
+| **Latest Build** | **v3.9.38 (Build 105)** — Ed25519-signed & SHA-256 verified |
 
 ---
 
 ## Showcase
 
-*All screenshots below are real, unedited captures from ArgonMusic **v3.9.37** running live on Windows, Android, and Android TV.*
+*All screenshots below are real, unedited captures from ArgonMusic **v3.9.38** running live on Windows, Android, and Android TV.*
 
 <p align="center">
-  <img src="docs/showcase/feature_11_shell_home.png" alt="ArgonMusic v3.9.37 — Default Dark (Gold) Theme, Seamless Glide Sidebar, Clean Home Canvas & Widened Explore Mood Mixes" width="49%" />
+  <img src="docs/showcase/v3.9.38_windows_home.png" alt="ArgonMusic v3.9.38 — Windows Desktop Release (Optimized RAM, 165Hz Fluid UI, System Tray & Full SMTC)" width="64%" />
+  <img src="docs/showcase/v3.9.38_android_playback.png" alt="ArgonMusic v3.9.38 — Android Live Playback (183 MB Idle / 267 MB Playback PSS, Qobuz FLAC, Cover Flow & Floating Lyrics)" width="30%" />
+</p>
+<p align="center">
+  <img src="docs/showcase/feature_11_shell_home.png" alt="ArgonMusic — Default Dark (Gold) Theme, Seamless Glide Sidebar, Clean Home Canvas & Widened Explore Mood Mixes" width="49%" />
   <img src="docs/showcase/feature_1_now_playing.png" alt="ArgonMusic v3.9.37 — Redesigned Vinyl Now Playing Stage with Live Synced Lyrics & 10-Foot TV Vinyl Stage with Rust DSP Telemetry" width="49%" />
 </p>
 <p align="center">
