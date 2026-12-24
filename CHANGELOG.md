@@ -2,6 +2,32 @@
 
 All notable changes to the ArgonMusic project are documented in this file.
 
+## [3.9.39] - 2026-12-24
+
+### Android Playback & Safety Fixes, Kinetic Lock-Screen Lyrics Mode, Non-Overlapping Constellations, Car Mode Redesign, DJ Studio & Sonic Boom Overhaul, Windows Taskbar Miniplayer Bar, Royal Aurum Theme Effects & Automix by Default
+- **Android Playback Reliability & Play-Protect Safety (`AndroidManifest.xml`, `MainActivity.kt`, `FloatingMiniPlayerService.kt`, `adaptive_shell.dart`, `player_controller.dart`, `download_manager.dart`)**:
+  - Removed `SYSTEM_ALERT_WINDOW` ("Display over other apps") permission completely and migrated Android's floating mini-player to 100% safe native **Picture-in-Picture (PiP)** so Android never marks ArgonMusic as a dangerous overlay app.
+  - Wired global in-app playback error/status notifications and an unmistakable top **"Offline Mode is ON — Go Online"** banner so playback can never silently fail when True Offline Mode is active.
+  - Fixed Android 15 Scoped Storage `downloads_index.json` permission fallback in `DownloadManager` for clean cross-install offline access.
+- **Gold Theme Contrast & Special Theme Animations Fixed (`argon_theme.dart`, `quick_style_switcher.dart`, `argon_shell_backdrop.dart`)**:
+  - Added luminance-aware `onAccent` contrast foreground across all themes and fixed Royal Aurum's `playButtonForeground` so selected chips, buttons, tabs, and switches in Royal Aurum and Gold themes are always crisp and legible (eliminating gold-on-gold invisible text).
+  - Re-enabled power-efficient 24fps animated special theme backdrops so **Royal Aurum** velvet silk animations, shimmering gold dust particles, dynamic album ruby glow, **Obsidian Bloom** botanical leaves/spores, **Nebula**, **Ember**, **Lagoon**, **Arctic Moss**, and **Seigaiha** all animate smoothly.
+- **Overhauled Constellations + New Kinetic Lock Mode + Fullscreen Ambient Constellation (`constellation_lyrics_engine.dart`, `kinetic_ambient_painters.dart`, `constellation_ambient_screen.dart`, `quick_style_switcher.dart`)**:
+  - Rebuilt constellation word placement with word-length-aware collision relaxation, tighter phrase density, and screen-space non-overlapping bounding boxes so lyric words never collide or tangle.
+  - Added live animated cover-art atmospheric fog & drifting light haze behind Constellation & Kinetic modes, plus 1-tap **Ambient Constellation (Fullscreen)** and **Kinetic Lock Mode** launchers.
+  - Added the new **Kinetic Lock** (`kinetic_pulse`) lyric mode with glowing neon edge perimeter frames, custom vector inline icons (heart, person, brain, city, diamond, starburst, flame, moon, droplet, music note), sweeping pointed neon highlight ribbons, zoom focal words, and motion-blur entrance transitions.
+- **Redesigned Car Mode, AI DJ Studio & Sonic Boom Mode (`car_mode_screen.dart`, `ai_dj_screen.dart`, `home_screen.dart`, `sonic_match_sheet.dart`)**:
+  - Rebuilt **Car Mode** with a fullscreen cover-art ambient backdrop, persistent right-side **Up Next** queue panel, and an inline road-safe **Browse & Search** view with Back navigation so you can scroll and search for new songs without exiting Car Mode.
+  - Made **Argon AI DJ** prominent across Mobile Home, Desktop Home, Quick Hub, and **Minimalist Mode**, and upgraded `AiDjScreen` with a live beat-reactive spinning turntable deck, BPM/Key/Energy telemetry, live Automix blend preview, quick energy/chill steering, and an interactive Sonic Boom toggle.
+  - Upgraded **Sonic Boom & Acoustic Match** with live sub-bass shockwave DSP boost, beat-reactive header, and one-tap **Sonic Boom Mix** playback.
+- **Music Video Side Lyrics, Centered Playlist Download All, Aesthetic Genres, Personalized Suggestions, Smooth Transitions, Automix Default & Windows Taskbar Miniplayer (`music_video_player_widget.dart`, `detail_screen.dart`, `genre_browse_screen.dart`, `search_screen.dart`, `page_transition.dart`, `mobile_shell.dart`, `desktop_shell.dart`, `windows_taskbar_miniplayer.h`)**:
+  - Added synced 3-line (**Previous / Current / Next**) Music Video lyrics positioned on the **Right side by default**, with instant toggle between **Right / Left / Bottom / Off** in both the MV overlay and Settings.
+  - Added a prominent, centered **Download All** button in playlists & mixes showing real-time progress and completion state.
+  - Redesigned **Browse All Genres** with vibrant curated gradient glass tiles, angled floating cover art, and crisp typography.
+  - Replaced static Daft Punk / Lo-Fi search suggestions with dynamic **personalized suggestions** generated from your top artists, recent listens, likes, and taste genres.
+  - Added smooth GPU-composited **Detail Overlay Transitions** (`ArgonDetailOverlayTransition`) when opening or closing any Mix, Album, Playlist, or Artist, optimized fast-scroll thumbnail decode caps & shadows in `ArgonArtworkImage`, and enabled **Automix** (`Smooth`, 4.0s equal-power fade + 14s pre-resolution) by default.
+  - Added a native Win32 **Windows Taskbar Miniplayer Bar** widget displaying song title, artist, Previous / Play-Pause / Next buttons, and clickable seekable duration bar — freely draggable anywhere along the Windows taskbar or positioned via Left / Center / Right / Custom presets in Settings (closes cleanly with zero lingering processes).
+
 ## [3.9.38] - 2026-12-22
 
 ### Major RAM/CPU & 165Hz Optimisation, Gaming Mode, Qobuz Hi-Res FLAC, Wave-Style Source Order, Progress Bar Styles, Neo Block Theme, 8-Step Animated Onboarding, iPod Cover Flow, Folder Tree Playlists, CUE Sheets, True Offline Mode & Native Platform Upgrades
