@@ -3,7 +3,7 @@
     "latest_version": "3.9.39",
     "build_number": 106,
     "min_supported_version": "2.0.0",
-    "published_at": "2026-12-24T07:44:36.004Z",
+    "published_at": "2026-12-24T09:27:48.921Z",
     "release_notes": {
       "en": "## ArgonMusic v3.9.39 — Kinetic Lock Lyrics, Android Playback & Safety Overhaul, Car Mode & DJ Upgrade, Windows Taskbar Miniplayer\n\n### Android Playback & Safety\n- **Play-Protect Safe (Zero Overlay Permission)**: Removed `SYSTEM_ALERT_WINDOW` (Display",
       "hi": "## ArgonMusic v3.9.39 — Kinetic Lock Lyrics, Android Playback & Safety Overhaul, Car Mode & DJ Upgrade, Windows Taskbar Miniplayer\n\n### Android Playback & Safety\n- **Play-Protect Safe (Zero Overlay Permission)**: Removed `SYSTEM_ALERT_WINDOW` (Display",
@@ -14,28 +14,28 @@
       "windows": {
         "installer_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.39/ArgonMusic-Setup-x64-v3.9.39.exe",
         "portable_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.39/ArgonMusic-v3.9.39-Windows-x64-Portable.zip",
-        "size": 34931639,
-        "sha256": "37f565246bc9b1759e685160544745bd2151393b48d47f623a413e6b90345ffa"
+        "size": 34945887,
+        "sha256": "ed8e0b231c1d99849e11f55d7bbba224d152cafb926a515ce95fc029de23e527"
       },
       "android": {
         "universal_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.39/ArgonMusic-v3.9.39-universal.apk",
-        "universal_size": 220744943,
-        "universal_sha256": "cbc683d0e01f98a994acbad1d2d383301f594c279ac70793757d317aa4b7af3e",
+        "universal_size": 220794095,
+        "universal_sha256": "0dc4cf78b417b5e49c8dbd58f83e9e2d5f9bd8cefb2b6c2fa99eb013c2ce3b8c",
         "arm64_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.39/ArgonMusic-v3.9.39-arm64-v8a.apk",
         "arm64_size": 78239134,
-        "arm64_sha256": "bfcb76ebbebc4a6cc1ca7f1a9b41cc3c91b651e0400814bab312f80dba00d6ba",
+        "arm64_sha256": "d00000c3da51d8fb9bb2e93b27588092f34deffafcb80d1e2217263152ab86c7",
         "tv_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.39/ArgonMusic-v3.9.39-argon_tv.apk",
-        "tv_size": 217091311,
-        "tv_sha256": "0656be669d6a7eb52d61357f0c86acd07368bb6a199d804f291d46c3751c4fa3"
+        "tv_size": 217124079,
+        "tv_sha256": "90fb8c4eee066ab63bd9169c7c5ce0c21b8b8f1d1ddf4aec8746c7889dcea14d"
       }
     }
   },
-  "signature": "861bcb5ef0ab722cb9ba0c6a0a13d5e94227f9c8c1c82257aae788a3ced448628e8b0331c61bb6a9a3f2efa9129e779675c3474b8ab2ad60ee5e3f05646aab02",
+  "signature": "745754b3271f363ee1c68145116ed46b1ceae900e85fe0f1f8ff2c13c52a163e58170936563c56075e631b3c9fcf4d3722ea0bda92dde956f1e830b9e23e4206",
   "public_key": "7c91e1fad4cb6660894dd265d705e2b7fc8dd4f77517e702b49598ebc57e319f",
   "latest_version": "3.9.39",
   "build_number": 106,
   "min_supported_version": "2.0.0",
-  "published_at": "2026-12-24T07:44:36.004Z",
+  "published_at": "2026-12-24T09:27:48.921Z",
   "release_notes": {
     "en": "## ArgonMusic v3.9.39 — Kinetic Lock Lyrics, Android Playback & Safety Overhaul, Car Mode & DJ Upgrade, Windows Taskbar Miniplayer\n\n### Android Playback & Safety\n- **Play-Protect Safe (Zero Overlay Permission)**: Removed `SYSTEM_ALERT_WINDOW` (Display",
     "hi": "## ArgonMusic v3.9.39 — Kinetic Lock Lyrics, Android Playback & Safety Overhaul, Car Mode & DJ Upgrade, Windows Taskbar Miniplayer\n\n### Android Playback & Safety\n- **Play-Protect Safe (Zero Overlay Permission)**: Removed `SYSTEM_ALERT_WINDOW` (Display",
@@ -46,19 +46,19 @@
     "windows": {
       "installer_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.39/ArgonMusic-Setup-x64-v3.9.39.exe",
       "portable_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.39/ArgonMusic-v3.9.39-Windows-x64-Portable.zip",
-      "size": 34931639,
-      "sha256": "37f565246bc9b1759e685160544745bd2151393b48d47f623a413e6b90345ffa"
+      "size": 34945887,
+      "sha256": "ed8e0b231c1d99849e11f55d7bbba224d152cafb926a515ce95fc029de23e527"
     },
     "android": {
       "universal_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.39/ArgonMusic-v3.9.39-universal.apk",
-      "universal_size": 220744943,
-      "universal_sha256": "cbc683d0e01f98a994acbad1d2d383301f594c279ac70793757d317aa4b7af3e",
+      "universal_size": 220794095,
+      "universal_sha256": "0dc4cf78b417b5e49c8dbd58f83e9e2d5f9bd8cefb2b6c2fa99eb013c2ce3b8c",
       "arm64_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.39/ArgonMusic-v3.9.39-arm64-v8a.apk",
       "arm64_size": 78239134,
-      "arm64_sha256": "bfcb76ebbebc4a6cc1ca7f1a9b41cc3c91b651e0400814bab312f80dba00d6ba",
+      "arm64_sha256": "d00000c3da51d8fb9bb2e93b27588092f34deffafcb80d1e2217263152ab86c7",
       "tv_url": "https://github.com/Divyaansh22312/ArgonMusic-releases/releases/download/v3.9.39/ArgonMusic-v3.9.39-argon_tv.apk",
-      "tv_size": 217091311,
-      "tv_sha256": "0656be669d6a7eb52d61357f0c86acd07368bb6a199d804f291d46c3751c4fa3"
+      "tv_size": 217124079,
+      "tv_sha256": "90fb8c4eee066ab63bd9169c7c5ce0c21b8b8f1d1ddf4aec8746c7889dcea14d"
     }
   }
 }
