@@ -1161,7 +1161,7 @@ This major release introduces the **Musical Universe**—a visual constellation 
 ---
 
 ### 👥 4. Contributor Attribution & Metadata Cleanup
-- Cleaned up author email metadata in release distribution repository to correctly attribute all release publications to `Divyaansh22312 <divyaanshjoshi29@gmail.com>`.
+- Cleaned up author metadata in release distribution repository to correctly attribute all release publications to `Divyaansh22312`.
 
 ---
 

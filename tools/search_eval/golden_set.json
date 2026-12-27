@@ -1,0 +1,66 @@
+[
+  {"id": "sty_01", "category": "stylised", "query": "fein", "tab": "songs", "expectedType": "track", "expectedTitleContains": "FE!N", "expectedArtistContains": "Travis Scott", "allowTopResult": true},
+  {"id": "sty_02", "category": "stylised", "query": "fe!n", "tab": "songs", "expectedType": "track", "expectedTitleContains": "FE!N", "expectedArtistContains": "Travis Scott", "allowTopResult": true},
+  {"id": "sty_03", "category": "stylised", "query": "fein travis", "tab": "songs", "expectedType": "track", "expectedTitleContains": "FE!N", "expectedArtistContains": "Travis Scott", "allowTopResult": true},
+  {"id": "sty_04", "category": "stylised", "query": "st@rboy", "tab": "songs", "expectedType": "track", "expectedTitleContains": "Starboy", "expectedArtistContains": "The Weeknd", "allowTopResult": true},
+  {"id": "sty_05", "category": "stylised", "query": "bl!nding lights", "tab": "songs", "expectedType": "track", "expectedTitleContains": "Blinding Lights", "expectedArtistContains": "The Weeknd", "allowTopResult": true},
+  {"id": "sty_06", "category": "stylised", "query": "s!ck0 m0de", "tab": "songs", "expectedType": "track", "expectedTitleContains": "SICKO MODE", "expectedArtistContains": "Travis Scott", "allowTopResult": true},
+  {"id": "sty_07", "category": "stylised", "query": "g.o.a.t. diljit", "tab": "songs", "expectedType": "track", "expectedTitleContains": "G.O.A.T.", "expectedArtistContains": "Diljit Dosanjh", "allowTopResult": true},
+
+  {"id": "typ_01", "category": "typo", "query": "trvis scott", "tab": "artists", "expectedType": "artist", "expectedTitleContains": "Travis Scott", "expectedArtistContains": "Travis Scott", "allowTopResult": true},
+  {"id": "typ_02", "category": "typo", "query": "blnding lights", "tab": "songs", "expectedType": "track", "expectedTitleContains": "Blinding Lights", "expectedArtistContains": "The Weeknd", "allowTopResult": true},
+  {"id": "typ_03", "category": "typo", "query": "bohemian rapsody", "tab": "songs", "expectedType": "track", "expectedTitleContains": "Bohemian Rhapsody", "expectedArtistContains": "Queen", "allowTopResult": true},
+  {"id": "typ_04", "category": "typo", "query": "shape of yuo", "tab": "songs", "expectedType": "track", "expectedTitleContains": "Shape of You", "expectedArtistContains": "Ed Sheeran", "allowTopResult": true},
+  {"id": "typ_05", "category": "typo", "query": "arijit sing", "tab": "artists", "expectedType": "artist", "expectedTitleContains": "Arijit Singh", "expectedArtistContains": "Arijit Singh", "allowTopResult": true},
+  {"id": "typ_06", "category": "typo", "query": "taylr swift", "tab": "artists", "expectedType": "artist", "expectedTitleContains": "Taylor Swift", "expectedArtistContains": "Taylor Swift", "allowTopResult": true},
+
+  {"id": "prt_01", "category": "partial", "query": "bohemian", "tab": "songs", "expectedType": "track", "expectedTitleContains": "Bohemian Rhapsody", "expectedArtistContains": "Queen", "allowTopResult": true},
+  {"id": "prt_02", "category": "partial", "query": "espresso sabrina", "tab": "songs", "expectedType": "track", "expectedTitleContains": "Espresso", "expectedArtistContains": "Sabrina Carpenter", "allowTopResult": true},
+  {"id": "prt_03", "category": "partial", "query": "anti hero", "tab": "songs", "expectedType": "track", "expectedTitleContains": "Anti-Hero", "expectedArtistContains": "Taylor Swift", "allowTopResult": true},
+  {"id": "prt_04", "category": "partial", "query": "smells like teen", "tab": "songs", "expectedType": "track", "expectedTitleContains": "Smells Like Teen Spirit", "expectedArtistContains": "Nirvana", "allowTopResult": true},
+  {"id": "prt_05", "category": "partial", "query": "hotel califor", "tab": "songs", "expectedType": "track", "expectedTitleContains": "Hotel California", "expectedArtistContains": "Eagles", "allowTopResult": true},
+
+  {"id": "art_01", "category": "artist", "query": "Travis Scott", "tab": "artists", "expectedType": "artist", "expectedTitleContains": "Travis Scott", "expectedArtistContains": "Travis Scott", "allowTopResult": true},
+  {"id": "art_02", "category": "artist", "query": "Taylor Swift", "tab": "artists", "expectedType": "artist", "expectedTitleContains": "Taylor Swift", "expectedArtistContains": "Taylor Swift", "allowTopResult": true},
+  {"id": "art_03", "category": "artist", "query": "The Weeknd", "tab": "artists", "expectedType": "artist", "expectedTitleContains": "The Weeknd", "expectedArtistContains": "The Weeknd", "allowTopResult": true},
+  {"id": "art_04", "category": "artist", "query": "Arijit Singh", "tab": "artists", "expectedType": "artist", "expectedTitleContains": "Arijit Singh", "expectedArtistContains": "Arijit Singh", "allowTopResult": true},
+  {"id": "art_05", "category": "artist", "query": "Diljit Dosanjh", "tab": "artists", "expectedType": "artist", "expectedTitleContains": "Diljit", "expectedArtistContains": "Diljit", "allowTopResult": true},
+  {"id": "art_06", "category": "artist", "query": "Playboi Carti", "tab": "artists", "expectedType": "artist", "expectedTitleContains": "Playboi Carti", "expectedArtistContains": "Playboi Carti", "allowTopResult": true},
+
+  {"id": "alb_01", "category": "album", "query": "UTOPIA", "tab": "albums", "expectedType": "album", "expectedTitleContains": "UTOPIA", "expectedArtistContains": "Travis Scott", "allowTopResult": true},
+  {"id": "alb_02", "category": "album", "query": "After Hours", "tab": "albums", "expectedType": "album", "expectedTitleContains": "After Hours", "expectedArtistContains": "The Weeknd", "allowTopResult": false},
+  {"id": "alb_03", "category": "album", "query": "Random Access Memories", "tab": "albums", "expectedType": "album", "expectedTitleContains": "Random Access Memories", "expectedArtistContains": "Daft Punk", "allowTopResult": true},
+  {"id": "alb_04", "category": "album", "query": "1989 album", "tab": "albums", "expectedType": "album", "expectedTitleContains": "1989", "expectedArtistContains": "Taylor Swift", "allowTopResult": true},
+  {"id": "alb_05", "category": "album", "query": "Moosetape", "tab": "albums", "expectedType": "album", "expectedTitleContains": "Moosetape", "expectedArtistContains": "Sidhu Moose Wala", "allowTopResult": true},
+  {"id": "alb_06", "category": "album", "query": "Making Memories", "tab": "albums", "expectedType": "album", "expectedTitleContains": "Making Memories", "expectedArtistContains": "Karan Aujla", "allowTopResult": true},
+
+  {"id": "sng_01", "category": "single", "query": "Espresso", "tab": "songs", "expectedType": "track", "expectedTitleContains": "Espresso", "expectedArtistContains": "Sabrina Carpenter", "allowTopResult": true},
+  {"id": "sng_02", "category": "single", "query": "Die With A Smile", "tab": "songs", "expectedType": "track", "expectedTitleContains": "Die With A Smile", "expectedArtistContains": "Lady Gaga", "allowTopResult": true},
+  {"id": "sng_03", "category": "single", "query": "Not Like Us", "tab": "songs", "expectedType": "track", "expectedTitleContains": "Not Like Us", "expectedArtistContains": "Kendrick Lamar", "allowTopResult": true},
+  {"id": "sng_04", "category": "single", "query": "Birds of a Feather", "tab": "songs", "expectedType": "track", "expectedTitleContains": "BIRDS OF A FEATHER", "expectedArtistContains": "Billie Eilish", "allowTopResult": true},
+  {"id": "sng_05", "category": "single", "query": "APT.", "tab": "songs", "expectedType": "track", "expectedTitleContains": "APT.", "expectedArtistContains": "ROSÉ", "allowTopResult": true},
+
+  {"id": "ind_01", "category": "hindi_punjabi", "query": "tere liye", "tab": "songs", "expectedType": "track", "expectedTitleContains": "Tere Liye", "expectedArtistContains": "Atif Aslam", "allowTopResult": true},
+  {"id": "ind_02", "category": "hindi_punjabi", "query": "tum hi ho", "tab": "songs", "expectedType": "track", "expectedTitleContains": "Tum Hi Ho", "expectedArtistContains": "Arijit Singh", "allowTopResult": true},
+  {"id": "ind_03", "category": "hindi_punjabi", "query": "kesariya", "tab": "songs", "expectedType": "track", "expectedTitleContains": "Kesariya", "expectedArtistContains": "Arijit Singh", "allowTopResult": true},
+  {"id": "ind_04", "category": "hindi_punjabi", "query": "chaleya", "tab": "songs", "expectedType": "track", "expectedTitleContains": "Chaleya", "expectedArtistContains": "Arijit Singh", "allowTopResult": true},
+  {"id": "ind_05", "category": "hindi_punjabi", "query": "softly", "tab": "songs", "expectedType": "track", "expectedTitleContains": "Softly", "expectedArtistContains": "Karan Aujla", "allowTopResult": true},
+  {"id": "ind_06", "category": "hindi_punjabi", "query": "295", "tab": "songs", "expectedType": "track", "expectedTitleContains": "295", "expectedArtistContains": "Sidhu Moose Wala", "allowTopResult": true},
+  {"id": "ind_07", "category": "hindi_punjabi", "query": "tauba tauba", "tab": "songs", "expectedType": "track", "expectedTitleContains": "Tauba Tauba", "expectedArtistContains": "Karan Aujla", "allowTopResult": true},
+  {"id": "ind_08", "category": "hindi_punjabi", "query": "apna bana le", "tab": "songs", "expectedType": "track", "expectedTitleContains": "Apna Bana Le", "expectedArtistContains": "Arijit Singh", "allowTopResult": true},
+
+  {"id": "fet_01", "category": "feat", "query": "stay kid laroi", "tab": "songs", "expectedType": "track", "expectedTitleContains": "STAY", "expectedArtistContains": "The Kid LAROI", "allowTopResult": true},
+  {"id": "fet_02", "category": "feat", "query": "starboy daft punk", "tab": "songs", "expectedType": "track", "expectedTitleContains": "Starboy", "expectedArtistContains": "The Weeknd", "allowTopResult": true},
+  {"id": "fet_03", "category": "feat", "query": "senorita shawn mendes", "tab": "songs", "expectedType": "track", "expectedTitleContains": "Señorita", "expectedArtistContains": "Shawn Mendes", "allowTopResult": true},
+  {"id": "fet_04", "category": "feat", "query": "unholy sam smith", "tab": "songs", "expectedType": "track", "expectedTitleContains": "Unholy", "expectedArtistContains": "Sam Smith", "allowTopResult": true},
+  {"id": "fet_05", "category": "feat", "query": "timeless weeknd", "tab": "songs", "expectedType": "track", "expectedTitleContains": "Timeless", "expectedArtistContains": "The Weeknd", "allowTopResult": true},
+
+  {"id": "cov_01", "category": "cover_remix", "query": "despacito", "tab": "songs", "expectedType": "track", "expectedTitleContains": "Despacito", "expectedArtistContains": "Luis Fonsi", "allowTopResult": true},
+  {"id": "cov_02", "category": "cover_remix", "query": "numb linkin park", "tab": "songs", "expectedType": "track", "expectedTitleContains": "Numb", "expectedArtistContains": "Linkin Park", "allowTopResult": true},
+  {"id": "cov_03", "category": "cover_remix", "query": "creep radiohead", "tab": "songs", "expectedType": "track", "expectedTitleContains": "Creep", "expectedArtistContains": "Radiohead", "allowTopResult": true},
+  {"id": "cov_04", "category": "cover_remix", "query": "believer", "tab": "songs", "expectedType": "track", "expectedTitleContains": "Believer", "expectedArtistContains": "Imagine Dragons", "allowTopResult": true},
+  {"id": "cov_05", "category": "cover_remix", "query": "levitating", "tab": "songs", "expectedType": "track", "expectedTitleContains": "Levitating", "expectedArtistContains": "Dua Lipa", "allowTopResult": true},
+
+  {"id": "vid_01", "category": "videos", "query": "fein", "tab": "videos", "expectedType": "video", "expectedTitleContains": "FE!N", "expectedArtistContains": "Travis Scott", "allowTopResult": false},
+  {"id": "vid_02", "category": "videos", "query": "blinding lights", "tab": "videos", "expectedType": "video", "expectedTitleContains": "Blinding Lights", "expectedArtistContains": "The Weeknd", "allowTopResult": false}
+]

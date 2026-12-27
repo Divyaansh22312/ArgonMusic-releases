@@ -1,0 +1,22 @@
+[
+  {"id": "hld_01", "category": "stylised", "query": "p!nk just give me a reason", "tab": "songs", "expectedType": "track", "expectedTitleContains": "Just Give Me a Reason", "expectedArtistContains": "P!nk", "allowTopResult": true},
+  {"id": "hld_02", "category": "stylised", "query": "ke$ha tik tok", "tab": "songs", "expectedType": "track", "expectedTitleContains": "TiK ToK", "expectedArtistContains": "Ke$ha", "allowTopResult": true},
+  {"id": "hld_03", "category": "typo", "query": "kanye wset", "tab": "artists", "expectedType": "artist", "expectedTitleContains": "Kanye West", "expectedArtistContains": "Kanye West", "allowTopResult": true},
+  {"id": "hld_04", "category": "typo", "query": "save your teers", "tab": "songs", "expectedType": "track", "expectedTitleContains": "Save Your Tears", "expectedArtistContains": "The Weeknd", "allowTopResult": true},
+  {"id": "hld_05", "category": "partial", "query": "see you again wiz", "tab": "songs", "expectedType": "track", "expectedTitleContains": "See You Again", "expectedArtistContains": "Wiz Khalifa", "allowTopResult": true},
+  {"id": "hld_06", "category": "artist", "query": "Kendrick Lamar", "tab": "artists", "expectedType": "artist", "expectedTitleContains": "Kendrick Lamar", "expectedArtistContains": "Kendrick Lamar", "allowTopResult": true},
+  {"id": "hld_07", "category": "album", "query": "Graduation album", "tab": "albums", "expectedType": "album", "expectedTitleContains": "Graduation", "expectedArtistContains": "Kanye West", "allowTopResult": true},
+  {"id": "hld_08", "category": "album", "query": "Aashiqui 2", "tab": "albums", "expectedType": "album", "expectedTitleContains": "Aashiqui 2", "expectedArtistContains": "Mithoon", "allowTopResult": true},
+  {"id": "hld_09", "category": "single", "query": "bad guy", "tab": "songs", "expectedType": "track", "expectedTitleContains": "bad guy", "expectedArtistContains": "Billie Eilish", "allowTopResult": true},
+  {"id": "hld_10", "category": "feat", "query": "get lucky", "tab": "songs", "expectedType": "track", "expectedTitleContains": "Get Lucky", "expectedArtistContains": "Daft Punk", "allowTopResult": true},
+  {"id": "hld_11", "category": "hindi_punjabi", "query": "kun faya kun", "tab": "songs", "expectedType": "track", "expectedTitleContains": "Kun Faya Kun", "expectedArtistContains": "A.R. Rahman", "allowTopResult": true},
+  {"id": "hld_12", "category": "hindi_punjabi", "query": "brown munde", "tab": "songs", "expectedType": "track", "expectedTitleContains": "Brown Munde", "expectedArtistContains": "AP Dhillon", "allowTopResult": true},
+  {"id": "hld_13", "category": "hindi_punjabi", "query": "channa mereya", "tab": "songs", "expectedType": "track", "expectedTitleContains": "Channa Mereya", "expectedArtistContains": "Arijit Singh", "allowTopResult": true},
+  {"id": "hld_14", "category": "hindi_punjabi", "query": "excuses ap dhillon", "tab": "songs", "expectedType": "track", "expectedTitleContains": "Excuses", "expectedArtistContains": "AP Dhillon", "allowTopResult": true},
+  {"id": "hld_15", "category": "hindi_punjabi", "query": "pasoori", "tab": "songs", "expectedType": "track", "expectedTitleContains": "Pasoori", "expectedArtistContains": "Ali Sethi", "allowTopResult": true},
+  {"id": "hld_16", "category": "cover_remix", "query": "cruel summer", "tab": "songs", "expectedType": "track", "expectedTitleContains": "Cruel Summer", "expectedArtistContains": "Taylor Swift", "allowTopResult": true},
+  {"id": "hld_17", "category": "cover_remix", "query": "goosebumps", "tab": "songs", "expectedType": "track", "expectedTitleContains": "goosebumps", "expectedArtistContains": "Travis Scott", "allowTopResult": true},
+  {"id": "hld_18", "category": "cover_remix", "query": "faded alan walker", "tab": "songs", "expectedType": "track", "expectedTitleContains": "Faded", "expectedArtistContains": "Alan Walker", "allowTopResult": true},
+  {"id": "hld_19", "category": "cover_remix", "query": "humble kendrick", "tab": "songs", "expectedType": "track", "expectedTitleContains": "HUMBLE.", "expectedArtistContains": "Kendrick Lamar", "allowTopResult": true},
+  {"id": "hld_20", "category": "videos", "query": "gangnam style", "tab": "videos", "expectedType": "video", "expectedTitleContains": "Gangnam Style", "expectedArtistContains": "PSY", "allowTopResult": false}
+]

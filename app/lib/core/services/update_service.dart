@@ -218,8 +218,8 @@ class UpdateCheckResult {
 class UpdateService {
   UpdateService._();
 
-  static const String currentAppVersion = '3.9.39';
-  static const int currentBuildNumber = 106;
+  static const String currentAppVersion = '3.9.40';
+  static const int currentBuildNumber = 107;
 
   /// Embedded Ed25519 master public key used to verify release manifests.
   static const String embeddedMasterPublicKeyHex =
