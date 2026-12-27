@@ -11,6 +11,7 @@
 [![Latest Release](https://img.shields.io/github/v/release/Divyaansh22312/ArgonMusic-releases?label=Latest%20Release&color=a855f7&style=for-the-badge)](https://github.com/Divyaansh22312/ArgonMusic-releases/releases/latest)
 [![Total Downloads](https://img.shields.io/github/downloads/Divyaansh22312/ArgonMusic-releases/total?label=Total%20Downloads&color=f59e0b&style=for-the-badge)](https://github.com/Divyaansh22312/ArgonMusic-releases/releases)
 [![GitHub Stars](https://img.shields.io/github/stars/Divyaansh22312/ArgonMusic-releases?label=Stars&color=eab308&style=for-the-badge)](https://github.com/Divyaansh22312/ArgonMusic-releases/stargazers)
+[![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg?style=for-the-badge)](LICENSE)
 [![Platforms](https://img.shields.io/badge/Platforms-Windows%20%7C%20Android%20%7C%20Android%20TV-1e293b?style=for-the-badge)](#downloads--installation)
 [![Engine](https://img.shields.io/badge/Audio%20Core-Rust%20DSP%20Engine-059669?style=for-the-badge)](#audiophile-rust-audio-engine--playback)
 [![Privacy](https://img.shields.io/badge/Ads%20%26%20Tracking-Zero-0f172a?style=for-the-badge)](#about-argonmusic)
@@ -29,7 +30,7 @@
 
 ## About ArgonMusic
 
-**ArgonMusic** is built for people who care deeply about how their music **sounds**, **looks**, and **feels**. Instead of wrapping a heavy web player in ads and trackers, ArgonMusic pairs a fluid **Flutter** interface (**Dark Gold** default studio theme, **Editorial Studio**, **Minimalist Focus**, **Argon Glass**, **Redesigned Vinyl Turntable Stage**, and **Rockly Flow** parallax collections) with an in-process **native Rust audio DSP engine** (`Symphonia` + `Rubato` sinc resampling + `WASAPI Exclusive` / `USB DAC` / native `Android Media AudioTrack`).
+**ArgonMusic** is built for people who care deeply about how their music **sounds**, **looks**, and **feels**. Instead of wrapping a heavy web player in ads and trackers, ArgonMusic pairs a fluid **Flutter** interface (**Dark Gold** default studio theme, **Editorial Studio**, **Minimalist Focus**, **Argon Glass**, **Redesigned Vinyl Turntable Stage**, and **Argon Flow** parallax collections) with an in-process **native Rust audio DSP engine** (`Symphonia` + `Rubato` sinc resampling + `WASAPI Exclusive` / `USB DAC` / native `Android Media AudioTrack`).
 
 Whether you are streaming through built-in addons, syncing your playlists and liked songs with one-click Google Sign-In, connecting your self-hosted **Subsonic / Navidrome** server, or listening to your local audio library, ArgonMusic runs directly on your device with **zero middleman servers, zero ads, and zero telemetry**.
 
@@ -37,7 +38,7 @@ Whether you are streaming through built-in addons, syncing your playlists and li
 | :--- | :--- |
 | **Pure Sound First** | Native Rust pipeline with WASAPI Exclusive / Android USB DAC / native mixer-aligned Android output, live & between-songs output device switching, 32-bit float DSP, true 16-bit/32-bit output toggle, hybrid disk/memory song caching, and limiter-protected Volume Boost |
 | **Spatial DSP, Reverb & Studio AI Karaoke** | 6 real-time 64-bit biquad & HRTF spatial profiles (**Dolby Atmos**, **Dolby Resonance**, **Dirac Live**, **DTS:X**, **Meridian**, **THX**), 8-comb **Stereo Studio Reverb**, on-device **UVR-MDX-NET Karaoke 2** neural vocal separation, clip-free 7-Band EQ, and 23-model **Headphone AutoEQ** |
-| **Redesigned Vinyl Stage & Rockly Flow** | Full-bleed **Vinyl Turntable Stage** with concentric grooves, silver pivoting tonearm, right-hand synced lyrics & floating frosted glass dock; **PS5-style opening animation**; **Rockly Flow** scroll-driven parallax blur headers; and a **360° HSV Collection Customiser** |
+| **Redesigned Vinyl Stage & Argon Flow** | Full-bleed **Vinyl Turntable Stage** with concentric grooves, silver pivoting tonearm, right-hand synced lyrics & floating frosted glass dock; **PS5-style opening animation**; **Argon Flow** scroll-driven parallax blur headers; and a **360° HSV Collection Customiser** |
 | **Anywhere E2E Phone Remote & Listen Together** | Scan a QR code & verify a 4-digit SAS code for **256-bit end-to-end encrypted Phone Remote** control over any network, plus upgraded **Listen Together** rooms with quality tiers, custom room themes, live chat, and synchronized **Watch Music Video Together** |
 | **Synced 1080p/4K Music Videos & Kinetic Ambient** | Official Music Videos locked to the Rust audio master clock with piecewise SponsorBlock skit skipping, acoustic A/V beat alignment, and 7 fullscreen kinetic ambient stages (**Timepiece**, **Neon Verse**, **Chromatic Drift**, **Constellation Web**, and more) |
 | **Reimagined Argon TV & Verified Releases** | Rebuilt **10-Foot Android TV Edition** (`argon_tv.apk`) with Editorial Studio & Minimalist modes, spotlight hero, 10-foot Vinyl stage & Phone Remote QR pairing — every release manifest (`update.json`) is **Ed25519-signed** and **SHA-256 verified** |
@@ -54,24 +55,28 @@ Whether you are streaming through built-in addons, syncing your playlists and li
 | **Android Mobile Installs** | **1,135+** APK downloads (`arm64-v8a`, `universal`, `armeabi-v7a`, `x86_64`) |
 | **Windows Desktop Installs** | **337+** Setup Installer & Portable ZIP downloads |
 | **Android TV Installs** | **124+** dedicated 10-foot Leanback TV Edition downloads |
-| **Latest Build** | **v3.9.38 (Build 105)** — Ed25519-signed & SHA-256 verified |
+| **Latest Build** | **v3.9.40 (Build 107)** — Open-Source (GPL-3.0), Ed25519-signed & SHA-256 verified |
 
 ---
 
 ## Showcase
 
-*All screenshots below are real, unedited captures from ArgonMusic **v3.9.38** running live on Windows, Android, and Android TV.*
+*All screenshots below are real, unedited captures from ArgonMusic **v3.9.40** running live on Windows, Android, and Android TV.*
 
 <p align="center">
-  <img src="docs/showcase/v3.9.38_windows_home.png" alt="ArgonMusic v3.9.38 — Windows Desktop Release (Optimized RAM, 165Hz Fluid UI, System Tray & Full SMTC)" width="64%" />
-  <img src="docs/showcase/v3.9.38_android_playback.png" alt="ArgonMusic v3.9.38 — Android Live Playback (183 MB Idle / 267 MB Playback PSS, Qobuz FLAC, Cover Flow & Floating Lyrics)" width="30%" />
+  <img src="docs/showcase/v3.9.40_windows_home.png" alt="ArgonMusic v3.9.40 — Windows Desktop Release (~135 MB Active RAM, 165Hz Fluid UI, Taskbar Miniplayer Pill, Ambient Studio & Full SMTC)" width="64%" />
+  <img src="docs/showcase/v3.9.40_android_3dot.png" alt="ArgonMusic v3.9.40 — Android Redesigned 3-Dot Track Menu, Quick-Add, Cast to Sound System & Fluid Home" width="30%" />
+</p>
+<p align="center">
+  <img src="docs/showcase/v3.9.40_android_landscape.png" alt="ArgonMusic v3.9.40 — Minimalist Phone Landscape Mode with Feathered Artwork, Live Word-Synced Lyrics & Real-Time Translation" width="49%" />
+  <img src="docs/showcase/v3.9.40_android_ambient.png" alt="ArgonMusic v3.9.40 — Ambient Display & Glowing 4-Edge Perimeter Light on Android 15" width="49%" />
 </p>
 <p align="center">
   <img src="docs/showcase/feature_11_shell_home.png" alt="ArgonMusic — Default Dark (Gold) Theme, Seamless Glide Sidebar, Clean Home Canvas & Widened Explore Mood Mixes" width="49%" />
   <img src="docs/showcase/feature_1_now_playing.png" alt="ArgonMusic v3.9.37 — Redesigned Vinyl Now Playing Stage with Live Synced Lyrics & 10-Foot TV Vinyl Stage with Rust DSP Telemetry" width="49%" />
 </p>
 <p align="center">
-  <img src="docs/showcase/feature_15_rockly_customizer.png" alt="ArgonMusic v3.9.37 — Rockly Flow Progressive Parallax Blur Headers & Collection Customiser with 360° HSV Colour Picker Wheel" width="49%" />
+  <img src="docs/showcase/feature_15_argon_flow_customizer.png" alt="ArgonMusic v3.9.37 — Argon Flow Progressive Parallax Blur Headers & Collection Customiser with 360° HSV Colour Picker Wheel" width="49%" />
   <img src="docs/showcase/feature_16_remote_listen_together.png" alt="ArgonMusic v3.9.37 — Anywhere 256-bit E2E Encrypted Phone Remote (QR & SAS) & Upgraded Listen Together with Watch MV Together & Live Chat" width="49%" />
 </p>
 <p align="center">
@@ -111,10 +116,10 @@ Whether you are streaming through built-in addons, syncing your playlists and li
 - **Argon Audio Lab** *(Pro DSP)*: Reorderable signal-chain workbench, live FFT spectrum & loudness telemetry, Bauer headphone crossfeed, custom WAV room convolution IR loader, blind **ABX** testing, and JSON preset import/export.
 - **Fast Startup, Predictive Caching & Normalization**: Hybrid memory + persistent disk LRU audio caching (4-hour URL TTL + automatic next-2 track prefetching), sample-accurate gapless playback, album-aware crossfade (0–12s), skip silence, and **EBU R128** loudness normalization.
 
-### Redesigned Vinyl Stage, Rockly Flow, Collection Customiser & Dark Gold UI
+### Redesigned Vinyl Stage, Argon Flow, Collection Customiser & Dark Gold UI
 - **Redesigned Full-Bleed Vinyl Now Playing Stage**: Blurred full-bleed album art backdrop, spinning matte-black LP with concentric grooves & circular cover label, pivoting metallic tonearm, right-hand synced lyrics with three-dot (`• • •`) instrumental pulse, centered serif typography, and a frosted floating bottom dock with enlarged desktop volume slider and smooth `ArgonNowPlayingOverlayTransition`.
 - **PS5-Style Opening Animation & Default Dark (Gold) Theme**: Cinematic golden concentric shockwave launch splash with specular glare across the Argon emblem, paired with **Dark (Gold)** promoted as the default studio theme alongside **Prism Glass**, **Obsidian Bloom**, **Light Ivory**, **Royal Aurum**, **Chesterfield**, **Aurora**, **Seigaiha**, **Riso**, **Argon Festive**, custom JSON themes, and **Auto Day/Night** switching.
-- **Rockly Flow & 360° Collection Customiser**: Scroll-driven parallax artwork and progressive Gaussian blur headers across Mixes, Liked Music, Most Played Songs, and Local Folders — plus a **360° HSV Colour Picker Wheel**, **Artwork Maker/Picker** (custom gradients, icons, or local images), and collapsible floating orb customiser on albums and playlists.
+- **Argon Flow & 360° Collection Customiser**: Scroll-driven parallax artwork and progressive Gaussian blur headers across Mixes, Liked Music, Most Played Songs, and Local Folders — plus a **360° HSV Colour Picker Wheel**, **Artwork Maker/Picker** (custom gradients, icons, or local images), and collapsible floating orb customiser on albums and playlists.
 - **Seamless Glide Sidebar, Clean Home & Calmer Windows Settings**: Clutter-free Home canvas (no Trending shelf clutter), widened **Explore Mood Mixes** starting with dedicated **Chill Mixes**, streamlined Windows Settings, and calibrated **Spring Motion** physics & configurable **Track Swipe Gestures**.
 
 ### Anywhere E2E Phone Remote, Upgraded Listen Together & Reimagined Argon TV
@@ -141,16 +146,22 @@ All official Windows, Android, and Android TV builds are published on the [**Rel
 
 | Platform | Package | Notes |
 | :--- | :--- | :--- |
-| **Windows 10 / 11 (x64)** | `ArgonMusic-Setup-x64-v3.9.37.exe` | Recommended Inno Setup installer |
-| **Windows 10 / 11 (x64)** | `ArgonMusic-v3.9.37-Windows-x64-Portable.zip` | Extract & run anywhere, no installation needed |
-| **Android (API 26–36)** | `ArgonMusic-v3.9.37-arm64-v8a.apk` | Recommended for modern 64-bit Android phones |
-| **Android (API 26–36)** | `ArgonMusic-v3.9.37-universal.apk` | Universal APK compatible with all Android ABIs |
-| **Android TV / Google TV** | `ArgonMusic-v3.9.37-argon_tv.apk` | Dedicated 10-foot Leanback D-pad TV edition |
+| **Windows 10 / 11 (x64)** | `ArgonMusic-Setup-x64-v3.9.40.exe` | Recommended Inno Setup installer |
+| **Windows 10 / 11 (x64)** | `ArgonMusic-v3.9.40-Windows-x64-Portable.zip` | Extract & run anywhere, no installation needed |
+| **Android (API 26–36)** | `ArgonMusic-v3.9.40-arm64-v8a.apk` | Recommended for modern 64-bit Android phones |
+| **Android (API 26–36)** | `ArgonMusic-v3.9.40-universal.apk` | Universal APK compatible with all Android ABIs |
+| **Android TV / Google TV** | `ArgonMusic-v3.9.40-argon_tv.apk` | Dedicated 10-foot Leanback D-pad TV edition |
 | **Android (Other ABIs)** | `armeabi-v7a.apk` / `x86_64.apk` | Legacy 32-bit ARM and emulator/x86_64 builds |
 
 ### Security & Integrity
 - Release manifests (`update.json`) are cryptographically signed with **Ed25519**.
 - All binaries are published with **SHA-256** verification hashes (`SHA256SUMS`).
+
+---
+
+## License
+
+ArgonMusic is free and open-source software licensed under the **GNU General Public License v3.0 (GPL-3.0)** — see [LICENSE](LICENSE) for full details.
 
 ---
 

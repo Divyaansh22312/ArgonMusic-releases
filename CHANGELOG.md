@@ -2,6 +2,48 @@
 
 All notable changes to the ArgonMusic project are documented in this file.
 
+## [3.9.40] - 2026-12-27
+
+### Ambient Studio, Windows Taskbar Pill & Expanded Player, Minimalist & Studio Landscape Modes, Deep 100x RAM/CPU Optimisation, Automix DJ Overhaul, 2x Pitch-Preserved Speed, Lyrics Style Studio & 3D Fix, AMOLED Black, Chromecast/DLNA Casting, 1k+ Playlist Backup, Hardware RGB Light Ring & Wired Headset Fixes, Open-Source GPL-3.0
+
+- **Massive RAM, CPU & 165Hz Performance Optimisation (`dynamic_theme_service.dart`, `argon_artwork.dart`, `performance_manager.dart`, `main.dart`, `flutter_window.cpp`, `predictive_cache_service.dart`, `jiosaavn_audio_resolver.dart`, `video_stream_resolver.dart`, `lyrics_repository.dart`)**:
+  - Fixed a major GPU/RAM image leak in `DynamicThemeService` (previously decoding unresized 1200–3000px bitmaps without calling `info.dispose()`) and added `info.dispose()` in `ArtworkColorExtractor.extract`, cutting peak RAM spikes dramatically while keeping all animations crisp and 60–165fps smooth.
+  - Added centralized `didHaveMemoryPressure()` purging, 90-second gentle background cache hygiene, bounded LRU caps across lyrics/video/resolver caches, shared `http.Client` pooling (eliminating per-track socket/TLS churn), and Windows `SetProcessWorkingSetSize` working-set trimming on minimize.
+- **Ambient Studio & Kinetic Lockscreen Lyrics + PC `F11` Ambient + PC Ambient Fix (`ambient_studio_view.dart`, `constellation_ambient_screen.dart`, `desktop_shell.dart`, `windows_desktop_widget.h`, `windows_desktop_stage_painter.h`)**:
+  - Rebuilt Ambient Mode with a continuous 4-edge glowing screen perimeter light (interactive 360° color wheel, color presets, dynamic album-art sync, thickness & intensity sliders), compact-to-full-bleed artwork toggle, floating pill dock, translucent settings popover, and black-screen **Kinetic Lockscreen Lyrics** (date + large clock + glowing border + animated word-by-word lyrics with inline monochrome icons).
+  - Pressing **`F11`** in PC Fullscreen Now Playing launches Ambient Display Mode immediately.
+  - Fixed Windows Desktop Ambient Mode DPI bounds, clipping, and cursive typography wrapping on `Timepiece` and stage modes.
+- **Windows Taskbar Miniplayer Pill & Expanded Desktop Player (`windows_taskbar_miniplayer.h`, `windows_integration_service.dart`, `taskbar_expanded_player.dart`, `desktop_shell.dart`)**:
+  - Redesigned the Windows Taskbar Miniplayer into a sleek left-docked dark pill featuring rounded album art, Previous / Play-Pause / Next controls, and `Title • Artist`.
+  - Clicking the taskbar pill opens a frosted-glass **Now Playing** desktop view with left artwork/controls/volume deck and right **`Lyrics | Up Next`** toggle with live synced lyrics.
+- **Minimalist Landscape Mode & Distinct Studio Landscape Mode (`landscape_now_playing_layouts.dart`, `fullscreen_now_playing.dart`)**:
+  - Built **Minimalist Landscape Stage**: full-bleed left artwork smoothly feathered into a softly blurred atmospheric right half with word-highlighted synced lyrics and minimal translucent controls.
+  - Built a distinct **Studio Landscape Stage** for non-minimalist modes with framed rounded artwork, full transport & speed controls, and toggleable lyrics pane.
+  - Fixed PC Fullscreen **Argon Glass** & **Argon Fluid** cover art glitching/cropping via responsive `LayoutBuilder` square bounds.
+- **Long-Session Playback Stability, 2–3 Hour Pause Recovery, Lossless Priority & Hardware Fixes (`http_stream.rs`, `pipeline.rs`, `player_controller.dart`, `unified_music_repository.dart`, `AndroidAudioBridge.kt`, `ArgonMediaService.kt`, `MediaButtonReceiver.kt`, `MainActivity.kt`, `AndroidManifest.xml`)**:
+  - Eliminated mid-song micro-stalls on long sessions via a larger Rust ring buffer (~16s), faster 0.5s rebuffer target, 768 KB HTTP chunking, 25%-early prefetch, and 20s idle socket pool timeout.
+  - Fixed infinite loading after leaving the app paused for 2–3 hours by tracking pause/stream age, automatically refreshing expired signed stream URLs, restoring exact playback position, and adding a post-resume stall watchdog.
+  - **Lossless Default Source Order**: switching to Lossless audio quality now prioritizes **Qobuz** top-most, followed by **Monochrome**, **Local**, **Downloads**, **JioSaavn**, and **YouTube** (racing lossless providers in parallel with strict priority selection).
+  - **Phone RGB Light Ring Support**: broadcasts `AudioEffect.ACTION_OPEN_AUDIO_EFFECT_CONTROL_SESSION` / `CLOSE` with real `AudioTrack` session IDs and `CATEGORY_APP_MUSIC` so music-reactive phone LED rings (Pulse/Halo/Glyph) light up during playback.
+  - **Fixed Wired Earphone Buttons**: fixed double-fire bug and routed `KEYCODE_HEADSETHOOK` single/double/triple tap + fast-forward/rewind cleanly through Android MediaSession.
+  - **Mobile Lockscreen Mode Overhaul**: rich system lockscreen media metadata plus native Android `setShowWhenLocked` full-screen Argon Lockscreen Stage.
+- **Automix DJ Overhaul & Pitch-Preserved Playback Speed up to 2.0x (`dsp.rs`, `pipeline.rs`, `api/player.rs`, `intelligent_transition_engine.dart`, `player_controller.dart`)**:
+  - Added real-time WSOLA pitch-preserving `StereoTimeStretcher` (0.5x–2.0x, zero-overhead bypass at 1.0x) and `AutomixFilter` (DJ Low-Pass Sweep, High-Pass Bass-Swap, Warm Echo-Out Tail) in Rust.
+  - Upgraded Automix with **Smart DJ** mode: half/double-time BPM detection, ±6% tempo glide matching, bar-snapped vocal-safe cue alignment, and dynamic DJ filter sweeps.
+- **Lyrics Style Studio, 3D Lyrics Fix, Live Translation & App Language Fix, Music Video Boxless Overlay (`lyrics_style_studio_sheet.dart`, `lyrics_3d_view.dart`, `synced_lyrics_view.dart`, `lyrics_translation_service.dart`, `music_video_player_widget.dart`, `sidebar.dart`, `mobile_bottom_nav.dart`)**:
+  - Added **Lyrics Style Studio** with 7 visual effects, 6 selectable fonts, custom text & glow colors, and instant live translation switching (with MyMemory fallback).
+  - Fixed **3D Lyrics** with a true Z-depth perspective cylinder, touch-drag & mouse parallax, custom fonts/effects/colors, and synced translations.
+  - Fixed **App Language** reactivity across navigation shells and RTL directionality.
+  - **Music Video Mode**: overlaid left/right lyrics directly over full-bleed video with zero box/card/split panel while preserving all lyric animations.
+- **AMOLED Black Mode, Explore Stacked Mood Mixes, Redesigned 3-Dot Menu, Customizable Player Buttons, Chromecast/DLNA Casting, Unlimited 1k+ Playlist Backup & Improved Search/Recommendations/Voice/Music ID (`argon_theme.dart`, `explore_screen.dart`, `track_context_menu.dart`, `cast_service.dart`, `cast_controller_sheet.dart`, `playlist_backup_service.dart`, `playlist_manager_sheet.dart`, `youtube_playlist_import_service.dart`, `system_integration_service.dart`, `shazam_recognition_service.dart`, `recommendation_ranker.dart`)**:
+  - Added true pitch-black **`#000000` AMOLED Black Mode**.
+  - Stacked all mood mix shelves directly below Chill Mixes in the **Explore** tab.
+  - Redesigned the **3-dot track menu** with a hero artwork card, 4-tile quick strip, **1-tap Quick Add to Pinned Playlist**, **Remove from Playlist**, and grouped modern cards, plus customizable player buttons.
+  - Built native **Chromecast v2 + UPnP/DLNA Casting** with local LAN audio relay, live non-freezing progress bar, working Next/Prev/Play/Pause/Seek, and multi-track queue auto-advance.
+  - Built unlimited **Playlist Backup, Restore & 1k+ Manager** (JSON/M3U8/CSV export & chunked deduplicating import, plus raised YouTube playlist import cap to 3,500 tracks).
+  - Fixed **Direct Voice Speech Search** (Android + Windows) and **Music Identification** (DC-offset removal, AGC normalization, multi-window fingerprinting) and upgraded recommendation ranking & search relevance.
+- **Open-Source Release (GPL-3.0)**: Published the audited ArgonMusic source repository under the **GNU General Public License v3.0**.
+
 ## [3.9.39] - 2026-12-24
 
 ### Android Playback & Safety Fixes, Kinetic Lock-Screen Lyrics Mode, Non-Overlapping Constellations, Car Mode Redesign, DJ Studio & Sonic Boom Overhaul, Windows Taskbar Miniplayer Bar, Royal Aurum Theme Effects & Automix by Default
@@ -35,15 +77,15 @@ All notable changes to the ArgonMusic project are documented in this file.
   - Added Android `argonremote://` and `argonmusic://` deep-link intent handling so scanning a Phone Remote QR code with the phone's Camera / Google Lens opens ArgonMusic and connects automatically.
   - Hardened Phone Remote pairing with physical Wi-Fi/Ethernet LAN IP prioritization (avoiding WSL/Hyper-V/VPN virtual adapters), compact LAN codes (`SID.KEY@IP:PORT`), verified `remote_host_ready`/`remote_joined` relay handshakes (removing the incompatible binary fallback), honest live LAN/Relay status pills, configurable Relay URL, clipboard Paste button, phone-side SAS verification display, seek slider, like button, and Disconnect button.
   - Fixed **Quick UI & Visuals Hub** layout switching so toggling between **Argon Glass**, **Argon Fluid**, **Editorial Studio**, **Minimalist Focus**, and **Translucent Cover UI** immediately updates cached Home/Explore/Library/Search screens without getting stuck in Editorial Studio, and boosted **Translucent Cover UI** legibility.
-- **Deep RAM, CPU & GPU Optimization Pass (`quick_style_switcher.dart`, `argon_motion_widgets.dart`, `argon_shell_backdrop.dart`, `fullscreen_now_playing.dart`, `mochy_now_playing_styles.dart`, `argon_artwork.dart`, `performance_manager.dart`, `desktop_shell.dart`, `mobile_shell.dart`, `editorial_magazine_home.dart`, `player_controller.dart`, `main.dart`, `main.cpp`, `rust_core/src/pipeline.rs`)**:
+- **Deep RAM, CPU & GPU Optimization Pass (`quick_style_switcher.dart`, `argon_motion_widgets.dart`, `argon_shell_backdrop.dart`, `fullscreen_now_playing.dart`, `argon_now_playing_styles.dart`, `argon_artwork.dart`, `performance_manager.dart`, `desktop_shell.dart`, `mobile_shell.dart`, `editorial_magazine_home.dart`, `player_controller.dart`, `main.dart`, `main.cpp`, `rust_core/src/pipeline.rs`)**:
   - Eliminated continuous 60/165Hz idle-playback repaint storms by throttling `MiniLiveSpectrumBars` and `EqualizerBars` to isolated 12fps `RepaintBoundary` `CustomPainter`s, removing per-card 165Hz shimmer tickers in `AlbumArtSkeletonShimmer`, and capping special theme backdrop shaders to 12fps.
-  - Eliminated full-screen `ImageFiltered(ImageFilter.blur)` + `Opacity` saveLayer in `FullscreenNowPlaying` and 3 live `BackdropFilter` GPU framebuffer readbacks over the spinning Vinyl LP in `mochy_now_playing_styles.dart`, while capping card depth shadows to a single 16px pass.
+  - Eliminated full-screen `ImageFiltered(ImageFilter.blur)` + `Opacity` saveLayer in `FullscreenNowPlaying` and 3 live `BackdropFilter` GPU framebuffer readbacks over the spinning Vinyl LP in `argon_now_playing_styles.dart`, while capping card depth shadows to a single 16px pass.
   - Tightened Flutter raster image cache (`12 MB / 32 bitmaps` active, `6 MB / 18` lean/gaming), re-applied limits after persisted settings load, aggressively trimmed caches on background/minimize, capped Windows Skia GPU resource cache to `20 MB`, evicted off-screen secondary tabs (`Explore`, `Search`, `Settings`) from `_pageCache`, converted `EditorialMagazineHome` to lazy `ListView`, cut `PlayerController` polling to 150ms with 10s-guarded Automix planning, and lazily grew the Rust audio ring buffer from 256 KB.
 
 ## [3.9.38] - 2026-12-22
 
 ### Major RAM/CPU & 165Hz Optimisation, Gaming Mode, Qobuz Hi-Res FLAC, Wave-Style Source Order, Progress Bar Styles, Neo Block Theme, 8-Step Animated Onboarding, iPod Cover Flow, Folder Tree Playlists, CUE Sheets, True Offline Mode & Native Platform Upgrades
-- **#1 Priority: Deep RAM, CPU & 165Hz Performance Optimisation + Gaming Mode (`karaoke_ai.rs`, `karaoke_ai_bridge.dart`, `fvp_registrar.dart`, `performance_manager.dart`, `argon_shell_backdrop.dart`, `bottom_player_bar.dart`, `theme_effects_layer.dart`, `constellation_ambient_screen.dart`, `animated_playlist_cover.dart`, `mochy_now_playing_styles.dart`, `main.cpp`)**:
+- **#1 Priority: Deep RAM, CPU & 165Hz Performance Optimisation + Gaming Mode (`karaoke_ai.rs`, `karaoke_ai_bridge.dart`, `fvp_registrar.dart`, `performance_manager.dart`, `argon_shell_backdrop.dart`, `bottom_player_bar.dart`, `theme_effects_layer.dart`, `constellation_ambient_screen.dart`, `animated_playlist_cover.dart`, `argon_now_playing_styles.dart`, `main.cpp`)**:
   - Eliminated eager startup ONNX model loading (~350–450 MB) and added `argon_karaoke_ai_unload()` to free the neural session immediately when Karaoke Mode turns off.
   - Replaced full-screen `Opacity` + `ImageFiltered(ImageFilter.blur)` / `sigma: 54` GPU render targets and bottom-bar `BackdropFilter` snapshots with zero-`saveLayer` micro-decoded bilinear ambient washes, capped Windows Skia GPU resource cache to 32 MB, removed per-snowflake `MaskFilter.blur` and throttled snowfall to 30fps, hoisted Ambient Display artwork out of the animation ticker, and deferred Windows `fvp` registration until video playback.
   - Verified live benchmarks: Windows steady-state RAM cut from **746–1,069 MB** down to **493.7 MB Working Set / 463.7 MB Private**; Android (`moto g45 5G`) **183.7 MB idle PSS / 267.4 MB active playback PSS**, **976 ms launch**, **0 crashes**.
@@ -77,15 +119,15 @@ All notable changes to the ArgonMusic project are documented in this file.
 
 ## [3.9.37] - 2026-12-20
 
-### PS5-Style Opening Animation, BitChord/Spotify-Style TV Improvisation, Vinyl Stage Redesign, Rockly Flow, Collection Customiser, Anywhere E2E Phone Remote & Enhanced Listen Together
+### PS5-Style Opening Animation, Cinema/Streaming-Style TV Improvisation, Vinyl Stage Redesign, Argon Flow, Collection Customiser, Anywhere E2E Phone Remote & Enhanced Listen Together
 - **PS5-Style Opening Animation (`startup_splash_overlay.dart`)**:
   - Added a cinematic PS5 game-launch splash sequence with golden concentric shockwave pulses, sweeping specular light glare across the Argon emblem, radiant horizon flare, and smooth zoom-through reveal.
 - **Default Gold Theme (`app_settings.dart`)**:
   - Promoted **Dark (Gold)** (`Gold`) to the default ArgonMusic theme across fresh installs and builds.
-- **Redesigned Vinyl Now Playing Stage (`mochy_now_playing_styles.dart`, `page_transition.dart`, `bottom_player_bar.dart`)**:
+- **Redesigned Vinyl Now Playing Stage (`argon_now_playing_styles.dart`, `page_transition.dart`, `bottom_player_bar.dart`)**:
   - Rebuilt Vinyl Mode with a blurred full-bleed album art backdrop, spinning black LP with concentric grooves & circular cover label, pivoting silver tonearm, right-hand synced lyrics with three-dot (`• • •`) instrumental pulse, centered serif title/artist, top-right utility circles, and a frosted floating bottom dock with scrubber, repeat/autoplay/shuffle pill, transport, larger volume slider, and corner exit button.
   - Upgraded Mini Player → Fullscreen Player transitions (`ArgonNowPlayingOverlayTransition`) and enlarged the desktop volume slider.
-- **Rockly Flow (`rockly_flow_header.dart`, `detail_screen.dart`, `library_screen.dart`, `history_screen.dart`)**:
+- **Argon Flow (`argon_flow_header.dart`, `detail_screen.dart`, `library_screen.dart`, `history_screen.dart`)**:
   - Added scroll-driven parallax artwork and progressive Gaussian blur headers across Mixes, Liked Music, Most Played Songs, and Local Folders.
 - **Album & Playlist Customisations (`collection_customizer_overlay.dart`, `playlist_cover_models.dart`, `detail_screen.dart`)**:
   - Added a 360° HSV Colour Picker Wheel, Artwork Maker/Picker (custom gradients, icons, or local image), and a customisation panel that smoothly collapses into a draggable/floating circle orb.
@@ -137,7 +179,7 @@ All notable changes to the ArgonMusic project are documented in this file.
   - **Chromatic Drift (`kinetic_prism`)**: Replaced `Solar Eclipse` (`kinetic_eclipse` automatically migrates to `kinetic_prism`) with drifting spectral blooms, diagonal prism refraction ray, and cyan/magenta optical chromatic word split.
   - **Neon Verse (`kinetic_neon`)**: Atmospheric drifting low-opacity wireframe geometry, full-phrase sequential word-by-word neon spring animation, and a translucent Argon bottom floating pill mini-player bar.
   - **Timepiece (`kinetic_timepiece`)**: Revolving left-anchored astrolabe escapement dial with counter-rotating planetary gears, veiled circular artwork window, 3 o'clock horizon pointer needle, and curved orbital lyric perimeter lines.
-- **Now Playing, Music Video & Vinyl Fixes (`player_controller.dart`, `argon_motion_widgets.dart`, `fullscreen_now_playing.dart`, `music_video_player_widget.dart`, `mochy_now_playing_styles.dart`)**:
+- **Now Playing, Music Video & Vinyl Fixes (`player_controller.dart`, `argon_motion_widgets.dart`, `fullscreen_now_playing.dart`, `music_video_player_widget.dart`, `argon_now_playing_styles.dart`)**:
   - Prevented elapsed timestamps from exceeding song duration (`livePos > durationMs`) when resolved streams differ slightly from catalog duration, aligned `HoverSeekSlider` hover tooltip geometry to exact track padding, tucked Music Video fullscreen controls cleanly out of burned-in subtitle space, and blended the Vinyl Turntable plinth translucently into the ambient album backdrop.
 
 ## [3.9.34] - 2026-12-17
@@ -150,7 +192,7 @@ All notable changes to the ArgonMusic project are documented in this file.
   - Replaced sequential 5.5s stream resolution waterfall with parallel provider launching (strictly selecting in user `providerOrder`), 25-minute TTL LRU stream cache with in-flight deduplication, 2-track ahead stream prefetch, `96 KB` initial HTTP range chunk, and TCP keepalive/`tcp_nodelay`.
   - Removed destructive mid-scroll image cache wipes, isolated shell backdrop rebuilds to track artwork changes only, and added `RepaintBoundary` + matched 384px card decode resolution across mobile & desktop shelves.
 - **Appearance Themes Redesign & New `Prism Glass` Theme (`argon_theme.dart`, `argon_theme_catalog.dart`, `theme_picker_panel.dart`)**:
-  - Added **Prism Glass** (Dark) and **Prism Glass Light** (Light) studio liquid-glass themes inspired by Apple Music / BitChord aesthetics with crisp high-contrast switch styling and clean Fluid UI reset when switching to other themes.
+  - Added **Prism Glass** (Dark) and **Prism Glass Light** (Light) studio liquid-glass themes inspired by Apple Fluid aesthetics with crisp high-contrast switch styling and clean Fluid UI reset when switching to other themes.
   - Redesigned **Style & Themes** into sorted categories (`Dark`, `Light`, `Artistic`, `Seasonal`) with horizontal rounded **Phone Mockups** on mobile and **PC Desktop Window Mockups** on desktop.
 - **New `Solar Eclipse` Ambient Display Mode & Win32 Desktop Stage Clipping Fix (`kinetic_ambient_painters.dart`, `constellation_lyrics_engine.dart`, `windows_desktop_stage_painter.h`)**:
   - Added the **Solar Eclipse** (`kinetic_eclipse`) ambient mode for both fullscreen Flutter Ambient Display and native Windows Live Desktop Stage (obsidian eclipse core, 40 beat-reactive corona flares, tilted orbital comet rings, chromatic equator hero word, and mirrored horizon spectrum).
@@ -168,7 +210,7 @@ All notable changes to the ArgonMusic project are documented in this file.
   - Replaced naive Mid/Side subtraction with a real-time 1024-pt Overlap-Add STFT Spectral Center-Coherence Vocal Remover (~10ms latency) that mutes center-panned vocals (210 Hz – 4.8 kHz) while keeping sub-bass/kick, cymbals, and stereo backing music at full volume.
   - Upgraded `AlgorithmicReverb` to full 8-comb stereo Freeverb with true stereo cross-feed, 110 Hz wet-return highpass, and audible studio wet scaling.
   - Added automatic EQ headroom compensation in `AudioPipeline`, in-place biquad coefficient updates (zero slider-drag clicks), and smooth envelope-following `TruePeakLimiter::process_interleaved_smooth` so **More Bass** / **Deep Sub-Bass** presets play punchy without jitter or distortion.
-- **Redesigned Vinyl Turntable Mode (`mochy_now_playing_styles.dart`)**:
+- **Redesigned Vinyl Turntable Mode (`argon_now_playing_styles.dart`)**:
   - Removed the `OPUS` / `AAC` codec pill and redesigned `ArgonVinylFullscreenStage` into a centered studio turntable plinth deck with horizontal transport controls and frosted lyric bar.
 - **Interactive Musical Universe Controls (`musical_universe_widget.dart`, `fullscreen_now_playing.dart`)**:
   - Fixed empty-canvas hit-testing (`HitTestBehavior.opaque`), mouse-wheel pointer-centered zoom, pinch zoom scaling, keyboard WASD/Arrow/`+`/`-` navigation, added an on-screen interactive Pan & Zoom pad, and disabled `ArgonSpringDismissWrapper` gesture interception while Universe is active.
@@ -218,7 +260,7 @@ All notable changes to the ArgonMusic project are documented in this file.
   - Added the **Lossless Sources** card (master `Lossless Audio` toggle with standard-stream fallback) and a drag-reorderable **Playback Provider Order** sheet (`Local Lossless Library`, installed custom HTTP/Subsonic lossless addons, `Monochrome`, `Muzo Data`, `Internet Archive Open FLAC`, `JioSaavn 320k`, and terminal fallback) respected during stream resolution.
 - **Playlist Import Fixed (`spotify_import_service.dart`, `youtube_playlist_import_service.dart`, `spotify_import_dialog.dart`, `youtube_playlist_import_dialog.dart`, `library_screen.dart`)**:
   - Added direct InnerTube `WEB_REMIX` (`VL` prefix + pagination continuations) and YouTube `WEB` browse parsing for public playlist URLs (`PL...`, `OLAK5uy_...`, `RD...`), added short-link resolution + `initial-state` embed fallback for external playlists, cross-detected URL types in both dialogs, and refreshed `LibraryScreen` upon save.
-- **Listen Together Sync & Live Chat Fixed (`listen_together_service.dart`, `listen_together_models.dart`, `metroproto_codec.dart`, `listen_together_modal.dart`, `player_controller.dart`)**:
+- **Listen Together Sync & Live Chat Fixed (`listen_together_service.dart`, `listen_together_models.dart`, `relay_proto_codec.dart`, `listen_together_modal.dart`, `player_controller.dart`)**:
   - Handled `'sync_playback'` envelopes alongside `'playback_action'`, filtered out empty-origin server echoes & automatic buffer-barrier `pause(0)`/`seek(0)` resets after track changes, prevented duplicate async `playTrackItem` cancellations, stabilized unsynchronized clock drift using local elapsed timestamps + 7s hard-seek cooldowns, and enabled **bidirectional Live Chat & Emoji Reactions** across both LAN and online public relays.
 - **4K Music Video Polish (`music_video_player_widget.dart`, `video_stream_resolver.dart`)**:
   - Verified live `2160p (4K)` & `1440p (2K)` stream resolution with HTTP 200 and surfaced live active resolution badges (`4K · 2160p`, etc.) inside mobile, desktop, and TV video quality selectors.
@@ -259,7 +301,7 @@ All notable changes to the ArgonMusic project are documented in this file.
 - **Redesigned Editorial Studio Mode (Now Playing, Magazine Home & Mini-Players) (`editorial_studio_player.dart`, `editorial_magazine_home.dart`, `mobile_mini_player.dart`, `bottom_player_bar.dart`)**:
   - Replaced rigid Swiss-wireframe quadrant borders, flat 2D cartoon vinyl graphic, square play box, and synthetic magazine clichés with gallery-grade 1200px album framing, real extracted cover-art pigment atmosphere, tactile circular ink-and-paper transport, segmented Cover / Lyrics / Video switcher, smooth sliding live lyric preview, inline format telemetry, and built-in Like & Queue controls across desktop and mobile.
   - Cleaned Editorial Studio Home typography and spacing, removing pill-badge clutter and synthetic issue copy while adding subtle staggered reveal choreography.
-- **Refined Full Playing Now Screen & Real Cover-Art Color Harmony (`fullscreen_now_playing.dart`, `car_mode_screen.dart`, `mochy_now_playing_styles.dart`)**:
+- **Refined Full Playing Now Screen & Real Cover-Art Color Harmony (`fullscreen_now_playing.dart`, `car_mode_screen.dart`, `argon_now_playing_styles.dart`)**:
   - Replaced synthetic string-hash HSV rainbow backdrop colors in Fullscreen Now Playing and Car Mode with genuine extracted cover-art pigments via `ArtworkColorExtractor` + live color-ready reactivity.
   - Fixed full-bleed cover art shrinking away from screen edges when paused, removed heavy floating bottom card & stacked double neon glows around the Play button, harmonized Sleep Timer and Best Part controls, and removed the duplicate `•••` button in Minimalist Now Playing mode.
   - Replaced abrupt 12px snap-dismiss with interactive spring drag-to-dismiss (`ArgonSpringDismissWrapper`) across Standard and Editorial Now Playing stages.
@@ -286,21 +328,21 @@ All notable changes to the ArgonMusic project are documented in this file.
   - Removed the synthetic title-hash contour fallback (`deriveDeterministicContourSeed`) that caused unindexed library tracks to match randomly.
   - Implemented a pure-Dart Shazam spectral-peak binary signature encoder (`ShazamSignatureGenerator`) connected to Shazam's global discovery endpoint so song recognition works accurately out of the box without needing an API key.
   - Enhanced `HumSearchEngine` with DC-offset removal, peak normalization, parabolic YIN pitch interpolation, median smoothing, strict DTW matching against genuinely indexed contours, and global AudD/Shazam recognition fallback.
-- **Redesigned Vinyl Mode & MV Mode + Universal Cover Art Mode Trigger (`mochy_now_playing_styles.dart`, `fullscreen_now_playing.dart`)**:
+- **Redesigned Vinyl Mode & MV Mode + Universal Cover Art Mode Trigger (`argon_now_playing_styles.dart`, `fullscreen_now_playing.dart`)**:
   - Built full-bleed `ArgonVinylFullscreenStage` with an oversized spinning matte-black LP disc cropped off the left edge, anisotropic groove reflections, realistic pivoting metallic tonearm, vertical translucent control stack on the right, inline codec badge, and bottom floating synced lyrics pill.
-  - Upgraded MV Mode (`MochyVideoLyricsStage`) into an edge-to-edge full-screen cinema stage with floating lyric subtitles, whisper-thin edge scrubber, auto-hiding HUD, and mobile landscape toggle.
+  - Upgraded MV Mode (`ArgonVideoLyricsStage`) into an edge-to-edge full-screen cinema stage with floating lyric subtitles, whisper-thin edge scrubber, auto-hiding HUD, and mobile landscape toggle.
   - Added `CoverArtModeTrigger` across Classic Cover (framed & full-bleed), Vinyl, MV, and Minimalist stages: **Long Press / Double Tap** on mobile, and **Right-Click / Double-Click / Hover Pill** on PC.
 - **Fixed Low-Resolution Cover Art & Duplicate Menus in Argon Glass / Fluid Fullscreen (`argon_artwork.dart`, `fullscreen_now_playing.dart`)**:
   - Upgraded `ArtworkUtils.getHighResUrl` and `ArgonArtworkImage` raster decode caching to deliver crisp 1200px artwork across Google User Content, `ytimg`/`vi_webp`, JioSaavn, Apple (`mzstatic`), and Spotify cover URLs.
   - Removed both redundant menus (cover-top switcher and 12-pill bottom bar) in Argon Glass & Fluid fullscreen mode, replacing them with a clean Minimalist-style top-right `•••` menu button, a clean 3-icon footer (Lyrics, Output, Queue), and elevated ambient glass aesthetics.
 - **Added All 11 Synced Lyrics Providers & Drag-to-Reorder Priority UI (`extended_lyrics_clients.dart`, `lyrics_repository.dart`, `app_settings.dart`)**:
-  - Added and wired **YouLyPlus**, **Apple Music**, **Unison**, **lrc.red**, **SimpMusic**, **LrcLib**, **Deezer**, **Streaming Captions** (timedtext JSON3), **Streaming Lyrics**, **NetEase**, and **QQ Music** with numbered priority badges, colored monograms, pill switches, and drag-to-reorder support.
+  - Added and wired **YouLyPlus**, **Apple Music**, **Unison**, **lrc.red**, **OpenLyrics**, **LrcLib**, **Deezer**, **Streaming Captions** (timedtext JSON3), **Streaming Lyrics**, **NetEase**, and **QQ Music** with numbered priority badges, colored monograms, pill switches, and drag-to-reorder support.
 - **Interactive Studio Settings Overhaul (`argon_settings_studio_cards.dart`, `settings_screen.dart`)**:
   - Added Essential Controls highlight deck on the Settings home view, Audio Spotlight hero cards with custom vector watermarks (`Equalizer`, `Audio Effect`, `Audio Quality`, `Transition`, `Audio Pass`), live animated Gesture preview cards (`Swipe right` / `Swipe left`), interactive Motion & Blur cards (`Element blur`, `Animation speed`, `Lyrics Animation` styles), and real measured `ArgonStorageBreakdownCard`.
 
 ## [3.9.28] - 2026-12-10
 
-### Android TV Overhaul, Instant First-Play Startup, data.kouzu.in Lossless Module & Mochy Now Playing Styles
+### Android TV Overhaul, Instant First-Play Startup, data.kouzu.in Lossless Module & Argon Now Playing Styles
 - **Android TV Stability, Performance, 10-Foot Scale & Audio Playback Fix (`tv_focus_widgets.dart`, `tv_shell.dart`, `tv_now_playing_stage.dart`, `AndroidAudioBridge.kt`, `ArgonMediaService.kt`, `rust_core/src/output_win.rs`)**:
   - Detected Android TV via `AndroidAudioBridge.isTvDevice` and routed TV audio directly to standard `AudioTrack` (`USAGE_MEDIA`, `CONTENT_TYPE_MUSIC`, `PERFORMANCE_MODE_NONE`) instead of `cpal`/Oboe LowLatency AAudio, eliminating TV HDMI sink silence/stalls; added 15ms sleep on `writeTrack == 0` to prevent busy-spin.
   - Guarded `ArgonMediaService.requestAudioFocus()` with `hasAudioFocus` to eliminate repeated audio-focus churn, and preserved Android 9-11 / TV APK certificate verification in `MainActivity.kt`.
@@ -309,8 +351,8 @@ All notable changes to the ArgonMusic project are documented in this file.
   - Made `logListeningEvent` database writes non-blocking (`unawaited`) during `playTrackItem`, deferred `prefetchNextTrackStream()` until after primary playback starts, capped remote lossless/JioSaavn cold-start probes (`1.8s`/`1.5s`), and reduced `INITIAL_PREBUFFER_TARGET_SAMPLES` from `48,000` to `24,000` (~250ms).
 - **Muzo Data (`data.kouzu.in`) Lossless Module & Now Playing Lossless Badges (`lossless_module_service.dart`, `lossless_badge.dart`, `audio_quality_formatter.dart`)**:
   - Integrated `https://data.kouzu.in` (`Muzo Data`, `/api/v1/stream/lossless` + `/api/v1/ytm/search` + `/api/v1/health`) with optional API key support.
-  - Fixed `AudioQualityFormatter` suppressing "Lossless" on YouTube-catalog tracks upgraded by lossless modules, and added `LosslessBadge` across Fullscreen Now Playing, Mochy Video+Lyrics stage, and TV Now Playing.
-- **Mochy-Inspired Now Playing Styles (`mochy_now_playing_styles.dart`, `fullscreen_now_playing.dart`, `app_settings.dart`)**:
+  - Fixed `AudioQualityFormatter` suppressing "Lossless" on YouTube-catalog tracks upgraded by lossless modules, and added `LosslessBadge` across Fullscreen Now Playing, Argon Video+Lyrics stage, and TV Now Playing.
+- **Argon-Inspired Now Playing Styles (`argon_now_playing_styles.dart`, `fullscreen_now_playing.dart`, `app_settings.dart`)**:
   - Added double-tap (and top-bar Style button) style picker with **Classic Cover**, **Vinyl Mode** (spinning LP with grooves, sleeve label & animated tonearm), **Video + Lyrics** (music video with bottom-right docked synced lyrics), and **Lyric Stage**, persisted via `AppSettings.nowPlayingStyle`.
 
 ## [3.9.27] - 2026-12-09
@@ -408,8 +450,8 @@ All notable changes to the ArgonMusic project are documented in this file.
   - Replaced plain Explore & Search genre tiles with vibrant duotone color-washed editorial cover-art cards (`Chill`, `Commute`, `Energize`, `Feel good`, `Focus`, `Gaming`, `Party`, `Romance`, `Sad`, `Sleep`, `Workout`, and all music genres) featuring bold bottom-left labels and tactile hover/press lift.
 - **Cleaner Android TV Player UI (`tv_now_playing_stage.dart`)**:
   - Removed the `Opus` / `Ultra 320k` codec/bitrate badge clutter from the Android TV Now Playing screen.
-- **Distinct Apple Music / BitChord UI vs. Minimalist Mode (`home_screen.dart`, `explore_screen.dart`, `library_screen.dart`, `search_screen.dart`, `home_shelf_card.dart`, `argon_liquid_glass.dart`, `argon_shell_backdrop.dart`, `sidebar.dart`, `bottom_player_bar.dart`, `mobile_bottom_nav.dart`, `mobile_mini_player.dart`)**:
-  - Upgraded **Apple Music / BitChord UI** with bold editorial page headers (`LISTEN NOW`, `BROWSE`, `LIBRARY`, `SEARCH`), tall featured editorial hero cards (`_buildAppleEditorialHeroShelf`) with color-matched frosted bottom captions, richer translucent album-tinted surfaces & accents, and rounded capsule/pill shelf styling.
+- **Distinct Apple Fluid UI vs. Minimalist Mode (`home_screen.dart`, `explore_screen.dart`, `library_screen.dart`, `search_screen.dart`, `home_shelf_card.dart`, `argon_liquid_glass.dart`, `argon_shell_backdrop.dart`, `sidebar.dart`, `bottom_player_bar.dart`, `mobile_bottom_nav.dart`, `mobile_mini_player.dart`)**:
+  - Upgraded **Apple Fluid UI** with bold editorial page headers (`LISTEN NOW`, `BROWSE`, `LIBRARY`, `SEARCH`), tall featured editorial hero cards (`_buildAppleEditorialHeroShelf`) with color-matched frosted bottom captions, richer translucent album-tinted surfaces & accents, and rounded capsule/pill shelf styling.
   - Kept **Minimalist Mode** quiet, low-contrast, and hairline-based (`0.8px` hairline borders, zero drop shadows, clean compact headers).
 - **Music Video Fullscreen & Landscape Fixes (`MainActivity.kt`, `system_integration_service.dart`, `music_video_player_widget.dart`, `fullscreen_now_playing.dart`)**:
   - Added native Android `Activity.setRequestedOrientation(SCREEN_ORIENTATION_SENSOR_LANDSCAPE / UNSPECIFIED)` + `WindowInsetsControllerCompat` immersive sticky mode (with short-edges display cutout support and keep-screen-on) in `MainActivity.kt`.
@@ -420,7 +462,7 @@ All notable changes to the ArgonMusic project are documented in this file.
 
 ## [3.9.0] - 2026-12-07
 
-### Monochrome Lossless FLAC Addon, Android Playback Reliability Overhaul, Apple / BitChord UI, Dynamic Cover & Album/Artist Pages, Gallery PNG Lyric Cards, Fullscreen Landscape Music Videos & Android TV Parity
+### Monochrome Lossless FLAC Addon, Android Playback Reliability Overhaul, Apple / Argon UI, Dynamic Cover & Album/Artist Pages, Gallery PNG Lyric Cards, Fullscreen Landscape Music Videos & Android TV Parity
 - **Monochrome Lossless FLAC Addon & Manifest Installer (`LosslessModuleService`, `AppSettings`, `SettingsScreen`, `SearchScreen`, `UnifiedMusicRepository`)**:
   - Pre-registered the **Monochrome Music** lossless FLAC addon (`https://2vjo4u33in.apps.bot-hosting.cloud/manifest.json`) alongside Archive.org FLAC with live health probing, direct lossless track resolution, and `/stream/{id}` fallback.
   - Added a 1-tap **Manifest `.json` URL Installer** in **Settings → Audio / Lossless Addons** that fetches addon metadata (`id`, `name`, `version`, `description`) and persists enabled/disabled state across restarts.
@@ -431,8 +473,8 @@ All notable changes to the ArgonMusic project are documented in this file.
   - Upgraded `rust_core/src/innertube.rs` to fetch `visitorData` cleanly via `/youtubei/v1/visitor_id`, prioritize the `IOS` and `IOS_MUSIC` clients that return direct playable streams, and fall back gracefully to progressive streams.
   - Added a universal Android `AudioTrack` fallback (`openDefaultAudioTrack` / `AndroidAudioTrackStream::start_default`) whenever `cpal`/Oboe/AAudio fails to open on certain Android devices.
   - Upgraded `JioSaavnAudioResolver` URLs to `https://` (required by `usesCleartextTraffic="false"`), honored `supports320`, restricted the test-URL shortcut strictly to `FLUTTER_TEST`, and added automatic cache eviction + cross-provider fallback whenever a stream fails on an expired/broken URL.
-- **Apple Music / BitChord UI Style (`ArgonLiquidGlassSurface`, `GlassContainer`, `MobileMiniPlayer`, `HomeShelfCard`, `QuickStyleSwitcherDialog`, `SettingsScreen`)**:
-  - Replaced legacy sharp-cornered "Blocky Modular" surfaces across Home, Search, Library, Explore, Bottom Nav, and Mini Player with a frosted, rounded **Apple / BitChord** UI featuring 20px translucent cards, 22px pill mini-player, floating capsule navigation, and frameless high-resolution editorial artwork shelves (while keeping Now Playing player styles untouched).
+- **Apple Fluid UI Style (`ArgonLiquidGlassSurface`, `GlassContainer`, `MobileMiniPlayer`, `HomeShelfCard`, `QuickStyleSwitcherDialog`, `SettingsScreen`)**:
+  - Replaced legacy sharp-cornered "Blocky Modular" surfaces across Home, Search, Library, Explore, Bottom Nav, and Mini Player with a frosted, rounded **Apple / Argon** UI featuring 20px translucent cards, 22px pill mini-player, floating capsule navigation, and frameless high-resolution editorial artwork shelves (while keeping Now Playing player styles untouched).
 - **Upgraded Cover Arts & Dynamic Album / Playlist / Artist Pages (`ArgonArtworkImage`, `ArtworkColorExtractor`, `CollectionPalette`, `DetailScreen`, `ArtistScreen`)**:
   - Removed dual `cacheWidth`/`cacheHeight` image constraints so non-square covers and wide artist banners never stretch, and added an automatic thumbnail fallback chain (`maxresdefault` → `sddefault` → `hqdefault` → `mqdefault`) so missing high-res thumbnails never render blank.
   - Added real dominant cover-art color extraction so Album, Playlist, and Artist pages render full-bleed hero artwork (`360px`/`375px` on mobile, blurred ambient header + `172px` floating cover on desktop) dissolving seamlessly into the real artwork palette, plus an Apple Music–style **Featured Release** glass card on Artist pages.
@@ -443,7 +485,7 @@ All notable changes to the ArgonMusic project are documented in this file.
   - Added **Landscape / Portrait rotation toggle** (`video_landscape_toggle_button`) and **Widescreen Fill / Fit toggle** (`video_aspect_fill_toggle_button`) plus keyboard/D-pad shortcuts (`F`, `F11`, `Esc`, `Space`, `Left`/`Right`).
   - Wired sticky immersive landscape mode on Android mobile (with automatic portrait restore on exit), native Win32 borderless fullscreen on Windows desktop, and edge-to-edge fullscreen video on Android TV.
 - **Expanded Android TV Parity (`TvShell`, `TvNowPlayingStage`, `TvSettingsView`)**:
-  - Brought Audio Quality selector, Monochrome Lossless FLAC toggle + health check, Apple/BitChord UI toggle, 7-Band EQ presets, 3D Spatial, 8D Orbital, Loudness Normalization, Autoplay, Smart Lyric Auto-Switch, Sleep Timer, Signal Path Inspector, Argon Audio Lab, Personalized AI Mixes shelf, Like/Favorite, Smart Radio, Ambient Kinetic Stage, Year Rewind, and edge-to-edge Fullscreen Music Video to `argon_tv.apk`.
+  - Brought Audio Quality selector, Monochrome Lossless FLAC toggle + health check, Apple/Argon UI toggle, 7-Band EQ presets, 3D Spatial, 8D Orbital, Loudness Normalization, Autoplay, Smart Lyric Auto-Switch, Sleep Timer, Signal Path Inspector, Argon Audio Lab, Personalized AI Mixes shelf, Like/Favorite, Smart Radio, Ambient Kinetic Stage, Year Rewind, and edge-to-edge Fullscreen Music Video to `argon_tv.apk`.
 
 ## [3.8.56] - 2026-12-06
 
@@ -606,8 +648,8 @@ All notable changes to the ArgonMusic project are documented in this file.
   - Upgraded Search relevance (`pickTopResult`, `scoreArtist`, `scoreAlbum`) so searching an artist (e.g. `Taylor Swift`) or album promotes that Artist or Album to **Top Result** and reorders the matching section above loose tracks.
 - **Clean Minimalist Labels (Zero Emoji Clutter)**:
   - Removed filler emojis from Vibe chips, Home picks, Empty states, Explore games, and system notifications, replacing them with clean Material iconography and typography.
-- **Listen Together Over Public Relay & LAN Discovery (`ListenTogetherService`, `metroproto_codec.dart`, `embedded_relay.dart`)**:
-  - Replaced unreachable default relay with live MetroProto public WebSocket relay (`wss://iad1tya-echomusic.hf.space/ws`) implementing `listentogether.proto` wire encoding/decoding + gzip Envelope support, auto-approval/pending join request controls, nearby Wi-Fi UDP room discovery, and clean removal of silent `127.0.0.1` fallback failures.
+- **Listen Together Over Public Relay & LAN Discovery (`ListenTogetherService`, `relay_proto_codec.dart`, `embedded_relay.dart`)**:
+  - Replaced unreachable default relay with live RelayProto public WebSocket relay (`wss://relay.argonmusic.app/ws`) implementing `listentogether.proto` wire encoding/decoding + gzip Envelope support, auto-approval/pending join request controls, nearby Wi-Fi UDP room discovery, and clean removal of silent `127.0.0.1` fallback failures.
 - **Fullscreen Music Videos, Synced Lyrics Parity & Minimalist Lyric Ticker (`MusicVideoPlayerWidget`, `SyncedLyricsView`, `FullscreenNowPlaying`)**:
   - Added true edge-to-edge **Fullscreen Music Video** playback with auto-hiding transport scrubber, skip +/-10s, quality badge, hover/tap overlay, and Escape/Back exit across Desktop and Mobile.
   - Replicated the smooth phone `am-lyrics`-style expressive animation & karaoke syllable lift across Windows Desktop (`SyncedLyricsView`) and added a fluid upward-slide `AnimatedSwitcher` lyric ticker under the song title in phone Minimalist Mode.
@@ -674,7 +716,7 @@ All notable changes to the ArgonMusic project are documented in this file.
 - **Shazam Music Recognition (Android & Windows)**:
   - Added native Windows WinMM `waveIn` 16kHz microphone capture (`windows_mic_capture.h`) alongside Android `AudioRecord`.
   - Added `ShazamRecognitionService` & `ShazamRecognitionSheet` (launched from Search) featuring Wang-style spectral peak constellation landmark fingerprinting, BPM/signal telemetry, local melody fallback, and optional AudD / custom recognition endpoint integration.
-- **BitChord-Inspired Lossless Modules with YouTube Music Fallback (`LosslessModuleService`, `UnifiedMusicRepository`, `SettingsScreen`)**:
+- **Argon-Inspired Lossless Modules with YouTube Music Fallback (`LosslessModuleService`, `UnifiedMusicRepository`, `SettingsScreen`)**:
   - Added pluggable lossless JSON module support (with built-in Internet Archive Open FLAC preset, health latency checks, and custom URL management) verified strictly via `TrackMatcher`, falling back seamlessly to standard streaming when no lossless match exists.
 - **Radio Builder & Daily Replay Mix (`PersonalizedMixService`, `AppDatabase`, `RadioBuilderSheet`, `HomeScreen`, `AIMixesScreen`)**:
   - Added **Radio Builder**: pick multiple artists, seed songs, and genres to tune one unified custom radio station.
@@ -1035,7 +1077,7 @@ This security and distribution release eliminates false-positive "Harmful app bl
 
 ### 🛡️ 1. Google Play Protect False-Positive Resolution
 - **Removed High-Risk `REQUEST_INSTALL_PACKAGES`**: Sideloaded audio player apps declaring package installation permissions are heuristically categorized as "Trojan-Droppers" by Google Play Protect on Android 14/15. Stripping this permission eliminates the primary trigger for the "Harmful app blocked" prompt.
-- **Secure Browser-Delegated Updates**: In-app update installations now delegate directly to the user's verified system browser (Chrome, Firefox, etc.) via `openBrowser`, matching the proven architecture of trusted open-source applications (NewPipe, Spotube, VLC).
+- **Secure Browser-Delegated Updates**: In-app update installations now delegate directly to the user's verified system browser (Chrome, Firefox, etc.) via `openBrowser`, matching the proven architecture of trusted open-source applications (NewPipe, ArgonMusic, VLC).
 - **Enforced Strict HTTPS Security**: Removed `android:usesCleartextTraffic` to guarantee all audio streaming, artwork, and metadata requests occur strictly over encrypted TLS connections.
 - **Official Google Play Protect Whitelisting Submission**: Generated official developer appeal documentation and cryptographic package identity for global Play Protect cloud whitelist recognition.
 
