@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="argon_widget_description">ArgonMusic Now Playing bar with artwork &amp; track controls</string>
+    <string name="argon_widget_compact_description">ArgonMusic Compact Pill mini player</string>
+    <string name="argon_widget_expanded_description">ArgonMusic Stage large artwork card with playback controls</string>
+    <string name="argon_widget_lyrics_description">ArgonMusic Live Lyrics real-time synced lyrics card with playback controls</string>
+    <string name="argon_widget_ambient_description">ArgonMusic Ambient Display with lock-style clock, dynamic album glow, live synced lyrics &amp; frosted glass controls</string>
+</resources>

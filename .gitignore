@@ -1,0 +1,53 @@
+# Database
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+/app/argonmusic/
+
+# Build and cache
+/app/build/
+/rust_core/target/
+/dist/
+!dist/update.json
+!dist/SHA256SUMS
+/app/android/app/src/main/jniLibs/
+.dart_tool/
+.gradle/
+*.iml
+.idea/
+
+# Secret & keys
+**/*.keystore
+**/*.jks
+key.properties
+local.properties
+
+# Logs
+logs/
+**/logs/
+*.log
+
+# secrets and build output
+*.jks
+*.keystore
+key.properties
+local.properties
+.env
+build/
+dist/
+!dist/update.json
+!dist/SHA256SUMS
+target/
+.dart_tool/
+logs/
+*.apk
+
+# Proprietary Discord Social SDK binaries (local build only, never commit)
+third_party/discord_social_sdk/
+third_party/onnxruntime/
+
+# Argon-Lite build artifacts & dependencies
+lite/node_modules/
+lite/dist/
+lite/src-tauri/target/
+lite/src-tauri/gen/
