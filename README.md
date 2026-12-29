@@ -6,13 +6,13 @@
 
 # ArgonMusic
 
-**A fast, distraction-free, ad-free music player for Windows, Android & Android TV — powered by a custom native Rust audio engine.**
+**A fast, distraction-free, ad-free music player for Windows, Linux, Android & Android TV — powered by a custom native Rust audio engine.**
 
 [![Latest Release](https://img.shields.io/github/v/release/Divyaansh22312/ArgonMusic-releases?label=Latest%20Release&color=a855f7&style=for-the-badge)](https://github.com/Divyaansh22312/ArgonMusic-releases/releases/latest)
 [![Total Downloads](https://img.shields.io/github/downloads/Divyaansh22312/ArgonMusic-releases/total?label=Total%20Downloads&color=f59e0b&style=for-the-badge)](https://github.com/Divyaansh22312/ArgonMusic-releases/releases)
 [![GitHub Stars](https://img.shields.io/github/stars/Divyaansh22312/ArgonMusic-releases?label=Stars&color=eab308&style=for-the-badge)](https://github.com/Divyaansh22312/ArgonMusic-releases/stargazers)
 [![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg?style=for-the-badge)](LICENSE)
-[![Platforms](https://img.shields.io/badge/Platforms-Windows%20%7C%20Android%20%7C%20Android%20TV-1e293b?style=for-the-badge)](#downloads--installation)
+[![Platforms](https://img.shields.io/badge/Platforms-Windows%20%7C%20Linux%20%7C%20Android%20%7C%20Android%20TV-1e293b?style=for-the-badge)](#downloads--installation)
 [![Engine](https://img.shields.io/badge/Audio%20Core-Rust%20DSP%20Engine-059669?style=for-the-badge)](#audiophile-rust-audio-engine--playback)
 [![Privacy](https://img.shields.io/badge/Ads%20%26%20Tracking-Zero-0f172a?style=for-the-badge)](#about-argonmusic)
 [![Website](https://img.shields.io/badge/Website-argonmusic.vercel.app-6366f1?style=for-the-badge)](https://argonmusic.vercel.app)
@@ -47,25 +47,32 @@ Whether you are streaming through built-in addons, syncing your playlists and li
 
 ## Community & Release Stats
 
-> Thank you to everyone testing, sharing feedback, and listening on ArgonMusic across Windows, Android, and Android TV!
+> **Thank you for 2,000+ Downloads!** Thank you to everyone testing, sharing feedback, and listening on ArgonMusic across Windows, Linux, Android, and Android TV!
 
 | Metric | Count |
 | :--- | :--- |
-| **Total GitHub Downloads** | **1,729+** across **61 releases** *(live count in badge above)* |
-| **Android Mobile Installs** | **1,135+** APK downloads (`arm64-v8a`, `universal`, `armeabi-v7a`, `x86_64`) |
-| **Windows Desktop Installs** | **337+** Setup Installer & Portable ZIP downloads |
-| **Android TV Installs** | **124+** dedicated 10-foot Leanback TV Edition downloads |
-| **Latest Build** | **v3.9.40 (Build 107)** — Open-Source (GPL-3.0), Ed25519-signed & SHA-256 verified |
+| **Total GitHub Downloads** | **2,055+** across **64 releases** *(live count in badge above)* |
+| **Platforms Supported** | **Windows (x64)**, **Linux (x86_64 `.deb` & `.tar.gz`)**, **Android (API 26–36)**, **Android TV** |
+| **Android Verified Perf** | **261 ms** first frame · **199.7 MB** idle PSS · **253.6 MB** active playback PSS |
+| **Latest Build** | **v3.9.41 (Build 108 — 2K Downloads Year-End Special)** — Open-Source (GPL-3.0), Ed25519-signed & SHA-256 verified |
 
 ---
 
 ## Showcase
 
-*All screenshots below are real, unedited captures from ArgonMusic **v3.9.40** running live on Windows, Android, and Android TV.*
+*All screenshots below are real, unedited captures from ArgonMusic **v3.9.41** and recent builds running live on Windows, Android, and Android TV.*
 
 <p align="center">
-  <img src="docs/showcase/v3.9.40_windows_home.png" alt="ArgonMusic v3.9.40 — Windows Desktop Release (~135 MB Active RAM, 165Hz Fluid UI, Taskbar Miniplayer Pill, Ambient Studio & Full SMTC)" width="64%" />
-  <img src="docs/showcase/v3.9.40_android_3dot.png" alt="ArgonMusic v3.9.40 — Android Redesigned 3-Dot Track Menu, Quick-Add, Cast to Sound System & Fluid Home" width="30%" />
+  <img src="docs/showcase/v3.9.41_windows_home.png" alt="ArgonMusic v3.9.41 — Windows Desktop Release with Party DJ Tab, Ambient Studio & Taskbar Widget Controls, and Clean Home Canvas" width="58%" />
+  <img src="docs/showcase/v3.9.41_android_home.png" alt="ArgonMusic v3.9.41 — Fast, Decluttered Android Home with 6-Tab Navigation & 261ms Cold First Frame" width="22%" />
+</p>
+<p align="center">
+  <img src="docs/showcase/v3.9.41_android_party_dj.png" alt="ArgonMusic v3.9.41 — REA-Engineered Party DJ, Shaadi Mode & New Year's Eve Countdown in Holo Funk Theme" width="49%" />
+  <img src="docs/showcase/v3.9.41_android_holo_funk.png" alt="ArgonMusic v3.9.41 — Holo Funk Iridescent Cylindrical Theme on Android 15 (219 MB PSS RAM)" width="49%" />
+</p>
+<p align="center">
+  <img src="docs/showcase/v3.9.41_android_explore.png" alt="ArgonMusic v3.9.41 — Explore Mood Mixes & Genres on Android 15" width="32%" />
+  <img src="docs/showcase/v3.9.40_android_3dot.png" alt="ArgonMusic — Android Redesigned 3-Dot Track Menu & Quick-Add" width="32%" />
 </p>
 <p align="center">
   <img src="docs/showcase/v3.9.40_android_landscape.png" alt="ArgonMusic v3.9.40 — Minimalist Phone Landscape Mode with Feathered Artwork, Live Word-Synced Lyrics & Real-Time Translation" width="49%" />
@@ -142,15 +149,17 @@ Whether you are streaming through built-in addons, syncing your playlists and li
 
 ## Downloads & Installation
 
-All official Windows, Android, and Android TV builds are published on the [**Releases page**](https://github.com/Divyaansh22312/ArgonMusic-releases/releases/latest):
+All official Windows, Linux, Android, and Android TV builds are published on the [**Releases page**](https://github.com/Divyaansh22312/ArgonMusic-releases/releases/latest):
 
 | Platform | Package | Notes |
 | :--- | :--- | :--- |
-| **Windows 10 / 11 (x64)** | `ArgonMusic-Setup-x64-v3.9.40.exe` | Recommended Inno Setup installer |
-| **Windows 10 / 11 (x64)** | `ArgonMusic-v3.9.40-Windows-x64-Portable.zip` | Extract & run anywhere, no installation needed |
-| **Android (API 26–36)** | `ArgonMusic-v3.9.40-arm64-v8a.apk` | Recommended for modern 64-bit Android phones |
-| **Android (API 26–36)** | `ArgonMusic-v3.9.40-universal.apk` | Universal APK compatible with all Android ABIs |
-| **Android TV / Google TV** | `ArgonMusic-v3.9.40-argon_tv.apk` | Dedicated 10-foot Leanback D-pad TV edition |
+| **Windows 10 / 11 (x64)** | `ArgonMusic-Setup-x64-v3.9.41.exe` | Recommended Inno Setup installer |
+| **Windows 10 / 11 (x64)** | `ArgonMusic-v3.9.41-Windows-x64-Portable.zip` | Extract & run anywhere, no installation needed |
+| **Linux (x86_64)** | `ArgonMusic-v3.9.41-linux-amd64.deb` | Full desktop parity Debian/Ubuntu installer |
+| **Linux (x86_64)** | `ArgonMusic-v3.9.41-linux-x86_64.tar.gz` | Portable Linux bundle with native `librust_core.so` |
+| **Android (API 26–36)** | `ArgonMusic-v3.9.41-arm64-v8a.apk` | Recommended for modern 64-bit Android phones |
+| **Android (API 26–36)** | `ArgonMusic-v3.9.41-universal.apk` | Universal APK compatible with all Android ABIs |
+| **Android TV / Google TV** | `ArgonMusic-v3.9.41-argon_tv.apk` | Dedicated 10-foot Leanback D-pad TV edition |
 | **Android (Other ABIs)** | `armeabi-v7a.apk` / `x86_64.apk` | Legacy 32-bit ARM and emulator/x86_64 builds |
 
 ### Security & Integrity
