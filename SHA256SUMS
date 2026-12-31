@@ -497,3 +497,5 @@ a5e909028a9ce435ab719288bf4994ce9161c3296e20e1285761081bf5efb087  android/ArgonM
 f6323e2cbc03471345e5cb488a1bb550ccab5777fb6ebb74c9367d1f1359ae64  android/ArgonMusic-v3.9.42-armeabi-v7a.apk
 629400435e24cbcc78964ccbcb62d841483e3b196dc2510fee8f5009f57779e6  android/ArgonMusic-v3.9.42-universal.apk
 fc0a57c1fc9edc2e4d8001cc9bc90257c337d1302f685376c88fdcd4c41518bb  android/ArgonMusic-v3.9.42-x86_64.apk
+2511b2391ab5e6dc6b51a7556e8210ff17ae8940174c405d506ec43230635a1d  linux/ArgonMusic-v3.9.42-linux-amd64.deb
+ac89f27ce83126381a486bbed4cb4c343c73e4b5785f464fc06f49f4575d7c2d  linux/ArgonMusic-v3.9.42-linux-x86_64.tar.gz
