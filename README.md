@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="docs/showcase/hero_banner.png" alt="ArgonMusic v3.9.37 — Default Dark (Gold) Desktop Home, Redesigned Vinyl Turntable Stage with Live Synced Lyrics, and Reimagined Argon TV Editorial Studio Edition." width="100%" />
+<img src="docs/showcase/hero_banner.png" alt="ArgonMusic v3.9.42 — Multi-Theme Etherflow Organic UI, Widescreen Cinematic Mode, Custom Holo Color Wheel Studio & Native Rust Mastering DSP." width="100%" />
 
 <br />
 
@@ -30,18 +30,18 @@
 
 ## About ArgonMusic
 
-**ArgonMusic** is built for people who care deeply about how their music **sounds**, **looks**, and **feels**. Instead of wrapping a heavy web player in ads and trackers, ArgonMusic pairs a fluid **Flutter** interface (**Dark Gold** default studio theme, **Editorial Studio**, **Minimalist Focus**, **Argon Glass**, **Redesigned Vinyl Turntable Stage**, and **Argon Flow** parallax collections) with an in-process **native Rust audio DSP engine** (`Symphonia` + `Rubato` sinc resampling + `WASAPI Exclusive` / `USB DAC` / native `Android Media AudioTrack`).
+**ArgonMusic** is built for people who care deeply about how their music **sounds**, **looks**, and **feels**. Instead of wrapping a heavy web player in ads and trackers, ArgonMusic pairs a fluid **Flutter** interface (**Etherflow** experimental organic shape-freedom UI across every theme, **Widescreen Cinematic Mode**, **Dark Gold**, **Editorial Studio**, **Minimalist Focus**, **Argon Glass**, **Holo Color Wheel Studio**, and **Redesigned Vinyl Turntable Stage**) with an in-process **native Rust audio DSP engine** (`Symphonia` + `Rubato` sinc resampling + `WASAPI Exclusive` / `USB DAC` / native `Android Media AudioTrack` + built-in **Studio Mastering DSP Chain**).
 
-Whether you are streaming through built-in addons, syncing your playlists and liked songs with one-click Google Sign-In, connecting your self-hosted **Subsonic / Navidrome** server, or listening to your local audio library, ArgonMusic runs directly on your device with **zero middleman servers, zero ads, and zero telemetry**.
+Whether you are streaming through built-in addons, syncing your playlists and liked songs with one-click Google Sign-In, connecting your self-hosted **Subsonic / Navidrome / Jellyfin** server, or listening to your local audio library, ArgonMusic runs directly on your device with **zero middleman servers, zero ads, and zero telemetry** — engineered to stay **strictly under 400 MB RAM** on both Windows and Android.
 
 | Pillar | What It Means for You |
 | :--- | :--- |
-| **Pure Sound First** | Native Rust pipeline with WASAPI Exclusive / Android USB DAC / native mixer-aligned Android output, live & between-songs output device switching, 32-bit float DSP, true 16-bit/32-bit output toggle, hybrid disk/memory song caching, and limiter-protected Volume Boost |
-| **Spatial DSP, Reverb & Studio AI Karaoke** | 6 real-time 64-bit biquad & HRTF spatial profiles (**Dolby Atmos**, **Dolby Resonance**, **Dirac Live**, **DTS:X**, **Meridian**, **THX**), 8-comb **Stereo Studio Reverb**, on-device **UVR-MDX-NET Karaoke 2** neural vocal separation, clip-free 7-Band EQ, and 23-model **Headphone AutoEQ** |
-| **Redesigned Vinyl Stage & Argon Flow** | Full-bleed **Vinyl Turntable Stage** with concentric grooves, silver pivoting tonearm, right-hand synced lyrics & floating frosted glass dock; **PS5-style opening animation**; **Argon Flow** scroll-driven parallax blur headers; and a **360° HSV Collection Customiser** |
-| **Anywhere E2E Phone Remote & Listen Together** | Scan a QR code & verify a 4-digit SAS code for **256-bit end-to-end encrypted Phone Remote** control over any network, plus upgraded **Listen Together** rooms with quality tiers, custom room themes, live chat, and synchronized **Watch Music Video Together** |
-| **Synced 1080p/4K Music Videos & Kinetic Ambient** | Official Music Videos locked to the Rust audio master clock with piecewise SponsorBlock skit skipping, acoustic A/V beat alignment, and 7 fullscreen kinetic ambient stages (**Timepiece**, **Neon Verse**, **Chromatic Drift**, **Constellation Web**, and more) |
-| **Reimagined Argon TV & Verified Releases** | Rebuilt **10-Foot Android TV Edition** (`argon_tv.apk`) with Editorial Studio & Minimalist modes, spotlight hero, 10-foot Vinyl stage & Phone Remote QR pairing — every release manifest (`update.json`) is **Ed25519-signed** and **SHA-256 verified** |
+| **Pure Sound & Native Studio Mastering Chain** | Native Rust pipeline with JamesDSP/EasyEffects-ordered Studio Mastering (**7-Band EQ + AutoEQ -> Soft-Knee Compressor -> Analog Tube Warmth -> Sub-Bass Enhancer -> Mid/Side Stereo Width -> BS2B Headphone Crossfeed -> Stereo Reverb / 6 Spatial Profiles -> True-Peak Limiter -> TPDF Dither**), WASAPI Exclusive / Android USB DAC output, and live device switching |
+| **Etherflow Organic UI & Widescreen Cinematic Mode** | **Etherflow** brings genuinely irregular, continuously morphing organic silhouettes, flowing silk ribbons, wavy docks & blob play/pause controls that honor **all 35+ ArgonMusic themes**; **Cinematic Mode** delivers an edge-to-edge widescreen Cinema Billboard hero, 16:10 filmstrip shelves, pull-out left edge bar & rising floating Now Playing pill |
+| **Seamless 30-Language Party DJ & Crossmix** | True dual-stream Rust **Automix** (5.5s equal-power crossfade tail with zero abrupt cuts or silence gaps), **30 languages**, **10 moods**, **300+ verified cues**, plus real multi-band spectral-flux **BPM & Goertzel/Krumhansl Key Detection** in Crossmix |
+| **Live-Preview Player Customizer & Smart Lyrics** | Customize Cover Fill & Zoom, place every player feature (`On Player`, `In 3-Dot Menu`, or `Off`) with live preview, Android **Floating Lyrics** over other apps & iPhone Dynamic Island bridge, **AI Missing Lyrics** (Gemini / Groq / ChatGPT with your own API key), **Hold-to-Repeat** lyric line, and **per-Bluetooth-headset lyrics delay** |
+| **Stutter-Free Argon TV & Full-App Car Mode** | Anonymous-first multi-client stream resolver + playback-priority TV sync gate fixes signed-in YouTube TV audio stutters, fixed Jellyfin TV D-pad scrolling & expanded TV Phone Remote; **Car Mode** features a Minimalist Landscape fullscreen player plus full Search, Theme Switcher, Playlists & Mixes |
+| **Strict Sub-400 MB Optimisation & Native Setup** | Verified **127.8–182.3 MB Windows WS** & **177.2–205.3 MB Android PSS** (zero 170-song playlist scroll lag), fixed Android Home Widgets & Windows Taskbar Miniplayer, and a brand-new **60fps Argon-Crimson standalone custom Windows `.exe` installer** |
 
 ---
 
@@ -51,24 +51,31 @@ Whether you are streaming through built-in addons, syncing your playlists and li
 
 | Metric | Count |
 | :--- | :--- |
-| **Total GitHub Downloads** | **2,055+** across **64 releases** *(live count in badge above)* |
+| **Total GitHub Downloads** | **2,100+** across **65 releases** *(live count in badge above)* |
 | **Platforms Supported** | **Windows (x64)**, **Linux (x86_64 `.deb` & `.tar.gz`)**, **Android (API 26–36)**, **Android TV** |
-| **Android Verified Perf** | **261 ms** first frame · **199.7 MB** idle PSS · **253.6 MB** active playback PSS |
-| **Latest Build** | **v3.9.41 (Build 108 — 2K Downloads Year-End Special)** — Open-Source (GPL-3.0), Ed25519-signed & SHA-256 verified |
+| **Live Verified Perf (< 400 MB)** | **Windows**: **127.8–182.3 MB** WS (2560×1440) · **Android**: **177.2 MB** startup PSS / **205.3 MB** settled PSS / **0 crashes** |
+| **Latest Build** | **v3.9.42 (Build 109 — Etherflow Organic UI, Widescreen Cinematic, 30-Language DJ Automix, Studio DSP & Sub-400 MB Overhaul)** — Open-Source (GPL-3.0), Ed25519-signed & SHA-256 verified |
 
 ---
 
 ## Showcase
 
-*All screenshots below are real, unedited captures from ArgonMusic **v3.9.41** and recent builds running live on Windows, Android, and Android TV.*
+*All screenshots below are real, unedited captures from ArgonMusic **v3.9.42** and recent builds running live on Windows, Android, and Android TV.*
 
 <p align="center">
-  <img src="docs/showcase/v3.9.41_windows_home.png" alt="ArgonMusic v3.9.41 — Windows Desktop Release with Party DJ Tab, Ambient Studio & Taskbar Widget Controls, and Clean Home Canvas" width="58%" />
-  <img src="docs/showcase/v3.9.41_android_home.png" alt="ArgonMusic v3.9.41 — Fast, Decluttered Android Home with 6-Tab Navigation & 261ms Cold First Frame" width="22%" />
+  <img src="docs/showcase/feature_17_etherflow_organic.png" alt="ArgonMusic v3.9.42 — Etherflow Experimental Organic UI with Continuously Morphing Irregular Silhouettes Across Midnight and Dark Gold Themes" width="49%" />
+  <img src="docs/showcase/feature_18_cinematic_installer.png" alt="ArgonMusic v3.9.42 — Widescreen Cinematic Mode with 16:10 Filmstrips and Custom 60fps Argon-Crimson Standalone Windows Installer (.exe)" width="49%" />
 </p>
 <p align="center">
-  <img src="docs/showcase/v3.9.41_android_party_dj.png" alt="ArgonMusic v3.9.41 — REA-Engineered Party DJ, Shaadi Mode & New Year's Eve Countdown in Holo Funk Theme" width="49%" />
-  <img src="docs/showcase/v3.9.41_android_holo_funk.png" alt="ArgonMusic v3.9.41 — Holo Funk Iridescent Cylindrical Theme on Android 15 (219 MB PSS RAM)" width="49%" />
+  <img src="docs/showcase/feature_19_android_etherflow_dj.png" alt="ArgonMusic v3.9.42 Android — Etherflow Crimson Mobile UI, 30-Language Party DJ Automix, Mood Mixes & Studio Audio FX at 177 MB Startup PSS" width="98%" />
+</p>
+<p align="center">
+  <img src="docs/showcase/v3.9.42_windows_etherflow.png" alt="ArgonMusic v3.9.42 — Windows Etherflow Organic Mode Live Capture (182.3 MB WS at 2560x1440)" width="49%" />
+  <img src="docs/showcase/v3.9.42_windows_cinematic.png" alt="ArgonMusic v3.9.42 — Windows Widescreen Cinematic Mode with Cinema Billboard Hero & Floating Pill Bar (127.8 MB WS)" width="49%" />
+</p>
+<p align="center">
+  <img src="docs/showcase/v3.9.42_windows_holo_custom.png" alt="ArgonMusic v3.9.42 — Holo / Gradient 360° Color Wheel Custom Studio Theme on Windows" width="49%" />
+  <img src="docs/showcase/v3.9.42_windows_installer.png" alt="ArgonMusic v3.9.42 — Custom 60fps Animated Argon-Crimson Standalone Self-Extracting Windows Installer" width="49%" />
 </p>
 <p align="center">
   <img src="docs/showcase/v3.9.41_android_explore.png" alt="ArgonMusic v3.9.41 — Explore Mood Mixes & Genres on Android 15" width="32%" />
@@ -153,13 +160,13 @@ All official Windows, Linux, Android, and Android TV builds are published on the
 
 | Platform | Package | Notes |
 | :--- | :--- | :--- |
-| **Windows 10 / 11 (x64)** | `ArgonMusic-Setup-x64-v3.9.41.exe` | Recommended Inno Setup installer |
-| **Windows 10 / 11 (x64)** | `ArgonMusic-v3.9.41-Windows-x64-Portable.zip` | Extract & run anywhere, no installation needed |
-| **Linux (x86_64)** | `ArgonMusic-v3.9.41-linux-amd64.deb` | Full desktop parity Debian/Ubuntu installer |
-| **Linux (x86_64)** | `ArgonMusic-v3.9.41-linux-x86_64.tar.gz` | Portable Linux bundle with native `librust_core.so` |
-| **Android (API 26–36)** | `ArgonMusic-v3.9.41-arm64-v8a.apk` | Recommended for modern 64-bit Android phones |
-| **Android (API 26–36)** | `ArgonMusic-v3.9.41-universal.apk` | Universal APK compatible with all Android ABIs |
-| **Android TV / Google TV** | `ArgonMusic-v3.9.41-argon_tv.apk` | Dedicated 10-foot Leanback D-pad TV edition |
+| **Windows 10 / 11 (x64)** | `ArgonMusic-Setup-x64-v3.9.42.exe` | Custom 60fps Argon-Crimson standalone self-extracting installer |
+| **Windows 10 / 11 (x64)** | `ArgonMusic-v3.9.42-Windows-x64-Portable.zip` | Extract & run anywhere, no installation needed |
+| **Linux (x86_64)** | `ArgonMusic-v3.9.42-linux-amd64.deb` | Full desktop parity Debian/Ubuntu installer |
+| **Linux (x86_64)** | `ArgonMusic-v3.9.42-linux-x86_64.tar.gz` | Portable Linux bundle with native `librust_core.so` |
+| **Android (API 26–36)** | `ArgonMusic-v3.9.42-arm64-v8a.apk` | Recommended for modern 64-bit Android phones |
+| **Android (API 26–36)** | `ArgonMusic-v3.9.42-universal.apk` | Universal APK compatible with all Android ABIs |
+| **Android TV / Google TV** | `ArgonMusic-v3.9.42-argon_tv.apk` | Dedicated 10-foot Leanback D-pad TV edition |
 | **Android (Other ABIs)** | `armeabi-v7a.apk` / `x86_64.apk` | Legacy 32-bit ARM and emulator/x86_64 builds |
 
 ### Security & Integrity

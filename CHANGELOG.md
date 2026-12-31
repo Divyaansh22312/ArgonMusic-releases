@@ -2,6 +2,44 @@
 
 All notable changes to the ArgonMusic project are documented in this file.
 
+## [3.9.42] - 2026-12-31
+
+### ArgonMusic Etherflow Experimental Organic UI, Widescreen Cinematic Mode, Seamless 30-Language Party DJ Automix, Native Rust Studio Mastering Chain, TV Signed-In Stutter Fix, Car Mode Full-App Upgrade, Live-Preview Player Customizer, Smart Lyrics Suite, Custom 60fps Standalone Windows Installer & Strict Sub-400 MB RAM Optimisation
+
+- **ArgonMusic Etherflow — Experimental Organic / Fluid UI Mode (`etherflow_ui.dart`, `etherflow_home_view.dart`, `argon_theme.dart`, `desktop_shell.dart`, `mobile_shell.dart`, `mobile_bottom_nav.dart`)**:
+  - Built a brand-new minimal **Etherflow** UI mode powered by **Shape Freedom**: genuinely irregular, continuously morphing cubic-Bezier organic cards & pods, flowing silk-ribbon backdrops, undulating wave bottom dock & mobile nav bar, and a redesigned multi-theme **Fullscreen Etherflow Stage** (floating morphing blob cover art with triple liquid distortion halos, curved-baseline song title, interactive flowing wave progress bar, morphing blob Play/Pause button, organic translucent control island, floating live synced lyrics, and liquid-fill volume bar).
+  - Works seamlessly across **ALL 35+ ArgonMusic themes** (Midnight Etherflow, Dark Gold, Crimson, Emerald, Holo, Light Ivory, etc.) with zero marketing clutter.
+- **Widescreen Cinematic Mode Overhaul (`cinematic_home_view.dart`, `desktop_shell.dart`, `quick_style_switcher.dart`, `home_screen.dart`)**:
+  - Added **Cinematic Mode** directly to the quickbar style switcher with a distinct full-bleed widescreen home layout (**Cinema Billboard Hero** + **16:10 filmstrip poster shelves**, zero permanent left sidebar or right panel).
+  - Added a tiny left-edge pull-out handle to open Search, Settings & Navigation on demand, plus a sleek rising floating Now Playing pill bar that opens the Minimalist Landscape Fullscreen player.
+- **Seamless Party DJ Automix + 30 Languages, 10 Moods & 300+ Verified Cues (`pipeline.rs`, `party_dj_service.dart`, `party_dj_catalog.dart`, `party_dj_fallback_data.dart`, `party_dj_screen.dart`)**:
+  - Implemented **true dual-stream Rust `crossfade_tail`** (capturing up to 5.5s of decoded outgoing PCM, streaming cleanly during Deck B prebuffering with zero silence gap, and performing equal-power `sin`/`cos` overlap into Deck B) — completely eliminating abrupt DJ song cuts.
+  - Enabled Automix by default in Party DJ and expanded the DJ catalog to **30 languages** (adding Italian, Russian, Indonesian, Vietnamese, Thai, Filipino/OPM, Nepali, Persian, and more), **10 moods**, and **300+ verified playable cues**.
+- **Built-In Native Rust Studio Mastering Audio Processing Chain (`dsp.rs`, `pipeline.rs`, `effects_chain_service.dart`, `effects_rack_sheet.dart`)**:
+  - Wired a full JamesDSP/EasyEffects-ordered 32-bit float Rust DSP mastering chain (**7-Band EQ + AutoEQ -> Soft-Knee Dynamic Compressor -> Analog Tube Warmth -> Sub-Bass Enhancer -> Mid/Side Stereo Width -> BS2B Headphone Crossfeed -> Stereo Reverb / 6 Spatial Profiles -> True-Peak Limiter -> TPDF Dither**) with live presets (`Argon Reference`, `TV Cinema`, `Analog Warmth`, `Bass Studio`, etc.) and zero FRB ABI breakage.
+- **Android TV Overhaul: Signed-In YouTube Stutter Fix, Jellyfin Remote Scroll Fix & Expanded TV Remote (`innertube.rs`, `http_stream.rs`, `youtube_library_sync_service.dart`, `player_controller.dart`, `tv_shell.dart`, `tv_now_playing_stage.dart`, `tv_settings_view.dart`, `custom_addon_dialogs.dart`, `phone_remote_service.dart`, `phone_remote_sheet.dart`)**:
+  - Eliminated the TV audio stutter that started immediately after signing in to YouTube or pairing a phone (even on Google Streamer) by enforcing anonymous-first playback resolution across all InnerTube clients (`VISIONOS` -> `ANDROID_VR` -> `IOS_MUSIC` -> `IOS` -> `ANDROID`), 4-chunk read-ahead + `< 28 KB/s` throttle refresh, and a playback-priority TV sync gate (`yieldIfTvPlaying`) so background library sync never contends with active playback.
+  - Fixed Jellyfin server dialog D-pad scrolling on TV past the server name field, simplified TV fullscreen remote navigation, and expanded TV Phone Remote options (Quick EQ/Audio FX, Sleep Timer, Quality, Spatial, Repeat/Shuffle, Lyrics, Queue & Mode toggles).
+- **Car Mode Minimalist Fullscreen + Full-App Access (`car_mode_screen.dart`)**:
+  - Rebuilt Car Mode's fullscreen player modeled after ArgonMusic Phone Landscape Minimalist Mode, and added in-car **Search**, **Theme Switcher**, and **Playlists & Mixes** browser tabs with overflow-safe portrait & landscape headers.
+- **Crossmix Real BPM & Musical Key Detection (`audio_feature_extractor.dart`)**:
+  - Upgraded Crossmix with multi-band spectral flux BPM estimation and Goertzel chromagram + Krumhansl-Schmuckler tonal profile key detection.
+- **Cover Fill Modes, Live-Preview Player Customizer & Fullscreen Fluid/Glass Fix (`player_customizer_sheet.dart`, `fullscreen_now_playing.dart`, `argon_now_playing_styles.dart`, `app_settings.dart`)**:
+  - Added Cover Fill modes (`Contain`, `Cover`, `Edge Fade`, `Full Bleed`) + Zoom slider, and a live-preview Player Customizer letting users place each player feature **On Player**, **In 3-Dot Menu**, or **Off**.
+  - Fixed Argon Fluid and Argon Glass fullscreen cover art cutting off halfway.
+- **Smart Lyrics Upgrades (`FloatingMiniPlayerService.kt`, `dynamic_island_lyrics_service.dart`, `ai_lyrics_service.dart`, `synced_lyrics_view.dart`, `sync_offset_dialog.dart`)**:
+  - Added Android **Floating Lyrics** over other apps, iPhone **Dynamic Island** Live Activity bridge/Swift scaffold, **AI Missing Lyrics** generator supporting **Gemini, Groq, and ChatGPT** (BYOK API key), **Hold-a-Lyric-Line to Repeat**, and **per-Bluetooth-headset lyrics sync delay**.
+- **Holo / Gradient 360° Color Wheel Studio & Curated Notifications (`holo_color_wheel_studio.dart`, `theme_picker_panel.dart`, `system_integration_service.dart`, `update_prompt_dialog.dart`)**:
+  - Added a 360° HSV Color Wheel inside Holo/Gradient Mode to pick custom Primary, Secondary, Accent, and Glow colors and generate a live custom holographic theme.
+  - Added 16 curated Aesthetic & Playful listening notifications plus 5 Developer / Update release notifications.
+- **Custom 60fps Argon-Crimson Standalone Windows Installer, Fixed Android Widgets, Fixed PiP & Fixed Windows Taskbar Miniplayer (`packaging/windows/custom_installer/`, `ArgonWidgetProvider.kt`, `pip_now_playing_view.dart`, `windows_taskbar_miniplayer.h`, `app_settings.dart`)**:
+  - Built a custom native Rust Win32 **1040×620 60fps animated Argon-Crimson standalone self-extracting `.exe` installer** (`ARGONSFX` — single `.exe`, Desktop & Start Menu shortcuts, Add/Remove Programs uninstall registration, zero Inno Setup required).
+  - Fixed Android 12+ widget `ForegroundServiceStartNotAllowedException` (switched to broadcast PendingIntents) & Binder `TransactionTooLargeException` (capped artwork bitmaps + disk cache).
+  - Fixed Picture-in-Picture layout & auto-enabled the repaired Windows Taskbar Miniplayer pill on upgrade.
+- **Strict Sub-400 MB RAM Optimisation & 170-Song Playlist Scroll Lag Fix (`detail_screen.dart`, `startup_splash_overlay.dart`, `desktop_shell.dart`, `argon_shell_backdrop.dart`, `etherflow_ui.dart`, `main.dart`, `main.cpp`, `flutter_window.cpp`, `performance_manager.dart`)**:
+  - Eliminated 170-song playlist playing+scrolling lag by clamping `DetailScreen` header scroll notifications to `-80..360`, tightening offscreen `cacheExtent`, and removing per-row shadow blurs (`targetResolution: 96`).
+  - Eliminated ~600 MB of Windows 2560×1440 full-window `RepaintBoundary` & `Clip.antiAlias` alpha-mask GPU allocations, bringing live Windows Working Set down to **127.8–182.3 MB** and live Android Moto g45 5G RAM down to **177.2 MB startup PSS / 205.3 MB settled PSS** (0 crashes/fatals).
+
 ## [3.9.41] - 2026-12-29
 
 ### 2K Downloads Special & Year-End Major Update — Immersive Party DJ & New Year's Eve DJ Mode, Native Linux Desktop Port, Holo Funk & Match Phone UI Themes, BitChord Lockscreen & Auto-Lyrics Ambient Studio, Cylindrical Wavy & Circular Android Widgets, MetroServer v2 Listen Together Compatibility, Car Mode USB Stereo Scanner & Typography, Deep UI/Scroll Optimisation, Argon TV Stutter Fix & Playback Accuracy Overhaul
